@@ -24,6 +24,23 @@ class T(unittest.TestCase):
         self.assertEqual(len(agent.select(items + items, [])), 1)
         self.assertEqual(agent.select(items, items), [])
 
+    def test_topic_classification(self):
+        item = {"title": "A regulation for medical robotics", "what": "", "how": "", "why": ""}
+        topics = agent.classify_topics(item)
+        self.assertIn("Regulation", topics)
+        self.assertIn("Robotics", topics)
+        self.assertIn("Health", topics)
+
+    def test_usage_cost_estimate_requires_pricing(self):
+        usage = {"prompt_tokens": 1000000, "candidates_tokens": 500000}
+        with mock.patch.dict("os.environ", {}, clear=True):
+            self.assertIsNone(agent.estimated_cost(usage))
+        with mock.patch.dict("os.environ", {
+            "GEMINI_INPUT_COST_PER_1M": "0.10",
+            "GEMINI_OUTPUT_COST_PER_1M": "0.40",
+        }, clear=True):
+            self.assertEqual(agent.estimated_cost(usage), 0.3)
+
     def run_main(self, fetch, key=None):
         with tempfile.TemporaryDirectory() as d:
             out = pathlib.Path(d) / "news.json"

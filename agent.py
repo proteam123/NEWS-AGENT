@@ -145,16 +145,23 @@ def ask_gemini(batch, key):
     body = {"contents": [{"parts": [{"text": prompt}]}],
             "generationConfig": {"temperature": 0.1, "responseMimeType": "application/json"}}
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent"
+    usage = {"calls": 0, "prompt_tokens": 0, "candidates_tokens": 0, "total_tokens": 0}
     for attempt in range(3):
         try:
             raw = fetch(url, json.dumps(body).encode(),
                         {"Content-Type": "application/json", "x-goog-api-key": key}, 90)
-            out = json.loads(json.loads(raw)["candidates"][0]["content"]["parts"][0]["text"])
-            return {int(r["id"]): r for r in out}
+            response = json.loads(raw)
+            out = json.loads(response["candidates"][0]["content"]["parts"][0]["text"])
+            metadata = response.get("usageMetadata", {})
+            usage["calls"] = 1
+            usage["prompt_tokens"] = int(metadata.get("promptTokenCount", 0))
+            usage["candidates_tokens"] = int(metadata.get("candidatesTokenCount", 0))
+            usage["total_tokens"] = int(metadata.get("totalTokenCount", 0))
+            return {int(r["id"]): r for r in out}, usage
         except Exception as e:
             print(f"summary attempt {attempt + 1} failed: {e}", file=sys.stderr)
             time.sleep(20 * (attempt + 1))
-    return {}
+    return {}, usage
 
 
 def explain(items, key):
@@ -167,9 +174,15 @@ def explain(items, key):
                     i["text"] = body[:6000]
             except Exception:
                 pass
+    usage = {"calls": 0, "prompt_tokens": 0, "candidates_tokens": 0, "total_tokens": 0}
     for start in range(0, len(items), BATCH):
         batch = items[start:start + BATCH]
-        answers = ask_gemini(batch, key) if key else {}
+        if key:
+            answers, batch_usage = ask_gemini(batch, key)
+        else:
+            answers, batch_usage = {}, usage.copy()
+        for field in ("calls", "prompt_tokens", "candidates_tokens", "total_tokens"):
+            usage[field] += batch_usage[field]
         for n, i in enumerate(batch):
             a, src = answers.get(n), i["title"] + " " + i["text"]
             if a:
@@ -181,7 +194,61 @@ def explain(items, key):
             time.sleep(8)  # stay under free-tier rate limits
     for i in items:
         i.pop("text", None)
-    return items
+    return items, usage
+
+
+TOPICS = {
+    "Models": (r"\b(models?|GPT|Claude|Gemini|Llama|multimodal|LLMs?|transformers?)\b",),
+    "Robotics": (r"\b(robots?|robotics|humanoid|drones?)\b",),
+    "Regulation": (r"\b(regulation|policy|laws?|governments?|congress|privacy|copyright|EU AI Act)\b",),
+    "Image & Video": (r"\b(images?|video|diffusion|generative media|text-to-image|text-to-video)\b",),
+    "Business": (r"\b(startups?|funding|fundraised|valuation|acquisition|revenue|enterprise|business)\b",),
+    "Research": (r"\b(research|study|paper|scientists?|benchmark|model)\b",),
+    "Health": (r"\b(health|medical|medicine|biology|protein|clinical)\b",),
+    "Security": (r"\b(security|safety|cyber|prompt injection|alignment|misinformation)\b",),
+}
+
+
+def classify_topics(item):
+    text = " ".join((item.get("title", ""), item.get("text", ""), item.get("what", ""),
+                     item.get("how", ""), item.get("why", "")))
+    found = []
+    for topic, patterns in TOPICS.items():
+        if any(re.search(pattern, text, re.I) for pattern in patterns):
+            found.append(topic)
+    return found[:4]
+
+
+def estimated_cost(usage):
+    input_cost = os.getenv("GEMINI_INPUT_COST_PER_1M")
+    output_cost = os.getenv("GEMINI_OUTPUT_COST_PER_1M")
+    if not input_cost or not output_cost:
+        return None
+    try:
+        return round(usage["prompt_tokens"] * float(input_cost) / 1_000_000 +
+                     usage["candidates_tokens"] * float(output_cost) / 1_000_000, 6)
+    except (TypeError, ValueError):
+        return None
+
+
+def send_telegram(items):
+    token = os.getenv("TELEGRAM_BOT_TOKEN")
+    chat_id = os.getenv("TELEGRAM_CHAT_ID")
+    if not token or not chat_id or not items:
+        return
+    lines = ["AI Daily - latest brief", ""]
+    for item in items[:5]:
+        lines.append(f"{item['title']}\n{item['url']}")
+    page_url = os.getenv("PAGE_URL")
+    if page_url:
+        lines.extend(["", f"Full briefing: {page_url}"])
+    body = json.dumps({"chat_id": chat_id, "text": "\n\n".join(lines),
+                       "disable_web_page_preview": True}).encode()
+    try:
+        fetch(f"https://api.telegram.org/bot{token}/sendMessage", body,
+              {"Content-Type": "application/json"}, 30)
+    except Exception as e:
+        print(f"Telegram notification failed: {type(e).__name__}", file=sys.stderr)
 
 
 def main():
@@ -196,15 +263,24 @@ def main():
     key = os.getenv("GEMINI_API_KEY")
     # excerpt-only stories get retried once a key works
     done = [i for i in old["items"] if not (key and i.get("mode") == "excerpt")]
-    new = explain(select(recent, done), key)
+    new, usage = explain(select(recent, done), key)
+    for item in new:
+        item["topics"] = classify_topics(item)
     cutoff = now - dt.timedelta(days=KEEP_DAYS)
     urls = {i["url"] for i in new}
     keep = [i for i in old["items"] if i["url"] not in urls and parse_date(i["published"]) >= cutoff]
+    for item in keep:
+        if "topics" not in item:
+            item["topics"] = classify_topics(item)
     items = sorted(new + keep, key=lambda x: x["published"], reverse=True)
     OUT.parent.mkdir(exist_ok=True)
     tmp = OUT.with_suffix(".tmp")
-    tmp.write_text(json.dumps({"updated": now.isoformat(), "sources": status, "items": items}, indent=1))
+    gemini_usage = dict(usage)
+    gemini_usage["estimated_cost_usd"] = estimated_cost(usage)
+    tmp.write_text(json.dumps({"updated": now.isoformat(), "sources": status,
+                               "gemini_usage": gemini_usage, "items": items}, indent=1))
     tmp.replace(OUT)
+    send_telegram(new)
     print(f"{len(new)} new, {len(items)} total, {ok}/{len(FEEDS)} sources ok")
 
 

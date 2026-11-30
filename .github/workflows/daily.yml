@@ -28,6 +28,10 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          GEMINI_INPUT_COST_PER_1M: ${{ vars.GEMINI_INPUT_COST_PER_1M }}
+          GEMINI_OUTPUT_COST_PER_1M: ${{ vars.GEMINI_OUTPUT_COST_PER_1M }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
       - name: Save history
         run: |
           git config user.name "news-agent"

@@ -1,44 +1,216 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>AI Daily</title>
-<style>
-:root{--bg:#fafaf8;--fg:#1b1b1a;--mut:#6b6b66;--line:#e3e3dd;--acc:#1d5fd1}
-@media(prefers-color-scheme:dark){:root{--bg:#141413;--fg:#ececea;--mut:#9a9a94;--line:#2c2c29;--acc:#7fa9ff}}
-body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,sans-serif}
-main{max-width:680px;margin:auto;padding:32px 16px}
-h1{font-size:24px;margin:0}h2{font-size:17px;margin:4px 0 8px}
-.m{color:var(--mut);font-size:13px}.warn{color:#c0561b}
-input{box-sizing:border-box;width:100%;margin:18px 0 4px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:transparent;color:inherit;font:inherit}
-article{border-top:1px solid var(--line);padding:18px 0}a{color:var(--acc)}p{margin:6px 0;overflow-wrap:anywhere}
-</style>
-<main><h1>AI Daily</h1><div id="meta" class="m">Loading…</div>
-<input id="q" type="search" placeholder="Search" aria-label="Search stories"><div id="list"></div></main>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>AI Daily</title>
+  <style>
+    :root{--bg:#f7f8f5;--panel:#fff;--fg:#20231f;--mut:#777d74;--line:#dde1d8;--accent:#53675a;--accent-soft:#edf1ec}
+    @media(prefers-color-scheme:dark){:root{--bg:#171916;--panel:#1d201b;--fg:#ecefe9;--mut:#a2a79e;--line:#343830;--accent:#aebdac;--accent-soft:#292e28}}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.62 Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    main{max-width:760px;margin:auto;padding:48px 24px 80px}
+    header{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:24px}
+    h1{font-family:Georgia,"Times New Roman",serif;font-size:38px;line-height:1.05;letter-spacing:-1.5px;margin:0}
+    .status{display:flex;flex-direction:column;align-items:flex-end;text-align:right;gap:7px}
+    .status-actions{display:flex;align-items:center;gap:8px}
+    .refresh{border:1px solid var(--line);border-radius:999px;background:var(--panel);color:var(--fg);padding:5px 10px;font:12px inherit;cursor:pointer}
+    .refresh:hover{border-color:var(--accent)}.refresh:disabled{opacity:.55;cursor:wait}
+    .refresh.loading{animation:pulse 1s ease-in-out infinite}
+    @keyframes pulse{50%{opacity:.5}}
+    h2{font-size:16px;line-height:1.35;margin:7px 0 10px}
+    .m{color:var(--mut);font-size:12px}.warn{color:#a66038}
+    .toolbar{display:grid;gap:12px;margin-bottom:24px}
+    .search-wrap{position:relative}
+    .search-wrap:before{content:"";position:absolute;left:14px;top:12px;width:10px;height:10px;border:1.5px solid var(--mut);border-radius:50%}
+    .search-wrap:after{content:"";position:absolute;left:23px;top:21px;width:5px;height:1.5px;background:var(--mut);transform:rotate(45deg)}
+    input{width:100%;padding:10px 14px 10px 36px;border:1px solid var(--line);border-radius:999px;background:var(--panel);color:inherit;font:inherit;outline:none}
+    input:focus{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+    .topics{display:flex;gap:7px;overflow-x:auto;padding:2px 0}
+    .topic{border:1px solid var(--line);border-radius:999px;padding:5px 10px;background:transparent;color:var(--mut);font:12px inherit;white-space:nowrap;cursor:pointer}
+    .topic.on{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+    .group{margin-top:28px}.group-title{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--mut);border-bottom:1px solid var(--line);padding-bottom:8px}
+    article{display:grid;grid-template-columns:84px 1fr;gap:16px;padding:20px 0;border-bottom:1px solid var(--line)}
+    .story-meta{display:flex;flex-direction:column;gap:4px}.source-tag{color:var(--accent);font-weight:650}
+    .story-body p{margin:5px 0}.story-body p strong{color:var(--mut);font-weight:650}
+    a{color:var(--accent);text-decoration:none;border-bottom:1px solid transparent}a:hover{border-bottom-color:currentColor}
+    @media(max-width:560px){main{padding:28px 16px 56px}header{align-items:start}h1{font-size:32px}article{grid-template-columns:1fr;gap:5px}.story-meta{flex-direction:row}}
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>AI Daily</h1>
+    <div class="status">
+      <div id="meta" class="m">Loading…</div>
+      <div class="status-actions">
+        <div id="countdown" class="m"></div>
+        <button id="refresh" class="refresh" type="button" aria-label="Refresh news">Refresh</button>
+      </div>
+    </div>
+  </header>
+  <div class="toolbar">
+    <div class="search-wrap"><input id="q" type="search" placeholder="Search stories" aria-label="Search stories"></div>
+    <div id="topics" class="topics" aria-label="Topic subscriptions"></div>
+  </div>
+  <div id="list"></div>
+</main>
 <script>
 const $=id=>document.getElementById(id);
 const el=(tag,text,cls)=>{const e=document.createElement(tag);if(text)e.textContent=text;if(cls)e.className=cls;return e};
 let items=[];
+let activeTopics=new Set(JSON.parse(localStorage.getItem('ai-daily-topics')||'[]'));
+let lastUpdated=null;
+
+function nextScheduledRun(){
+  const parts=new Intl.DateTimeFormat('en-CA',{
+    timeZone:'Asia/Dubai',year:'numeric',month:'2-digit',day:'2-digit',
+    hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23'
+  }).formatToParts(new Date()).reduce((acc,p)=>{acc[p.type]=p.value;return acc},{});
+  const nowDubai=Date.UTC(+parts.year,+parts.month-1,+parts.day,+parts.hour,+parts.minute,+parts.second);
+  const today=Date.UTC(+parts.year,+parts.month-1,+parts.day);
+  const schedule=[7*60+17,11*60+17];
+  let nextMinutes=schedule.find(minutes=>{
+    const run=today+(minutes*60000);
+    return run>nowDubai;
+  });
+  let next;
+  if(nextMinutes===undefined){
+    next=today+24*60*60*1000+schedule[0]*60*1000;
+  }else{
+    next=today+nextMinutes*60*1000;
+  }
+  return next;
+}
+
+function updateCountdown(){
+  if(!lastUpdated)return;
+  const parts=new Intl.DateTimeFormat('en-CA',{
+    timeZone:'Asia/Dubai',hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23'
+  }).formatToParts(new Date()).reduce((acc,p)=>{acc[p.type]=p.value;return acc},{});
+  const nowDubai=new Date();
+  const next=nextScheduledRun();
+  const displayNow=Date.UTC(
+    nowDubai.getUTCFullYear(),nowDubai.getUTCMonth(),nowDubai.getUTCDate(),
+    +parts.hour,+parts.minute,+parts.second
+  );
+  let remaining=Math.max(0,next-displayNow);
+  const hours=Math.floor(remaining/3600000);
+  remaining-=hours*3600000;
+  const minutes=Math.floor(remaining/60000);
+  remaining-=minutes*60000;
+  const seconds=Math.floor(remaining/1000);
+  $('countdown').textContent=`Next update in ${String(hours).padStart(2,'0')}:${String(minutes).padStart(2,'0')}:${String(seconds).padStart(2,'0')}`;
+}
+
+function inferTopics(item){
+  if(item.topics)return item.topics;
+  const text=[item.title,item.what,item.how,item.why].join(' ').toLowerCase();
+  const topics=[];
+  if(/model|gpt|claude|gemini|llm|transformer/.test(text))topics.push('Models');
+  if(/robot|robotics|humanoid|drone/.test(text))topics.push('Robotics');
+  if(/regulation|policy|law|government|privacy|copyright/.test(text))topics.push('Regulation');
+  if(/image|video|diffusion|generative media/.test(text))topics.push('Image & Video');
+  if(/startup|fund|valuation|acquisition|revenue|enterprise|business/.test(text))topics.push('Business');
+  if(/research|study|paper|scientist|benchmark/.test(text))topics.push('Research');
+  if(/health|medical|medicine|biology|protein|clinical/.test(text))topics.push('Health');
+  if(/security|safety|cyber|alignment|misinformation/.test(text))topics.push('Security');
+  return topics;
+}
+
+function dateGroup(published){
+  const date=new Date(published), today=new Date();
+  const day=value=>new Date(value.getFullYear(),value.getMonth(),value.getDate()).getTime();
+  const diff=Math.round((day(today)-day(date))/86400000);
+  if(diff<=0)return 'Today';
+  if(diff===1)return 'Yesterday';
+  if(diff<7)return 'Earlier this week';
+  return date.toLocaleDateString(undefined,{month:'long',year:'numeric'});
+}
+
+function topicControls(){
+  const names=['All',...new Set(items.flatMap(i=>inferTopics(i)))];
+  $('topics').replaceChildren(...names.map(name=>{
+    const b=el('button',name,'topic');
+    b.type='button';
+    b.classList.toggle('on',name==='All'?activeTopics.size===0:activeTopics.has(name));
+    b.addEventListener('click',()=>{
+      if(name==='All')activeTopics.clear();
+      else activeTopics.has(name)?activeTopics.delete(name):activeTopics.add(name);
+      localStorage.setItem('ai-daily-topics',JSON.stringify([...activeTopics]));
+      topicControls();draw();
+    });
+    return b;
+  }));
+}
+
 function draw(){
   const q=$('q').value.toLowerCase();
-  const shown=items.filter(i=>[i.title,i.source,i.what,i.how,i.why].join(' ').toLowerCase().includes(q));
-  $('list').replaceChildren(...shown.map(i=>{
-    const a=el('article');
-    a.append(el('div',`${i.published.slice(0,10)} · ${i.source}${i.official?' (official)':''}`,'m'),el('h2',i.title));
-    for(const [label,key] of [[i.mode==='excerpt'?'Excerpt':'What','what'],['How','how'],['Why','why']]){
-      if(!i[key])continue;
-      const p=el('p');p.append(el('strong',label+': '),i[key]);a.append(p);
+  const shown=items.filter(i=>{
+    const searchable=[i.title,i.source,i.what,i.how,i.why,inferTopics(i).join(' ')].join(' ').toLowerCase();
+    const topics=inferTopics(i);
+    const topicMatch=!activeTopics.size||topics.some(topic=>activeTopics.has(topic));
+    return searchable.includes(q)&&topicMatch;
+  });
+  const groups=new Map();
+  shown.forEach(i=>{const name=dateGroup(i.published);if(!groups.has(name))groups.set(name,[]);groups.get(name).push(i)});
+  const nodes=[];
+  for(const [name,stories] of groups){
+    const section=el('section','','group');
+    section.append(el('div',name,'group-title'));
+    for(const i of stories){
+      const a=el('article');
+      const meta=el('div','','story-meta');
+      meta.append(el('div',new Date(i.published).toLocaleTimeString([],{hour:'numeric',minute:'2-digit'}),'m'),
+                  el('div',i.source,'source-tag'),el('div',i.official?'Official source':'Coverage','m'));
+      const body=el('div','','story-body');body.append(el('h2',i.title));
+      for(const [label,key] of [[i.mode==='excerpt'?'Excerpt':'What','what'],['How','how'],['Why','why']]){
+        if(!i[key])continue;
+        const p=el('p');p.append(el('strong',label+': '),i[key]);body.append(p);
+      }
+      const link=el('a','Read source');
+      if(/^https:\/\//.test(i.url))link.href=i.url;
+      link.target='_blank';link.rel='noopener';
+      body.append(link);a.append(meta,body);section.append(a);
     }
-    const link=el('a','Read the source');if(/^https:\/\//.test(i.url))link.href=i.url;link.target='_blank';link.rel='noopener';
-    a.append(link);return a;
-  }));
-  if(!shown.length)$('list').append(el('p','No stories match.','m'));
+    nodes.push(section);
+  }
+  $('list').replaceChildren(...nodes);
+  if(!shown.length)$('list').append(el('p','No stories match your search or topics.','m'));
 }
+
 const embedded=window.NEWS;
 (embedded?Promise.resolve(embedded):fetch('news.json',{cache:'no-store'}).then(r=>r.json())).then(d=>{
   items=d.items;
+  lastUpdated=d.updated;
   const stale=Date.now()-new Date(d.updated)>36*3600e3;
   const bad=Object.entries(d.sources||{}).filter(([,v])=>v!=='ok').map(([k])=>k);
-  $('meta').textContent=`Updated ${new Date(d.updated).toLocaleString()} · ${items.length} stories`+(bad.length?` · unavailable: ${bad.join(', ')}`:'');
+  const updated=new Date(d.updated);
+  $('meta').textContent=`Updated ${updated.toLocaleString()} · ${items.length} stories`+(bad.length?` · unavailable: ${bad.join(', ')}`:'');
   if(stale)$('meta').append(el('div','This briefing is more than 36 hours old. Check the daily run.','warn'));
+  topicControls();
   draw();
 }).catch(()=>$('meta').textContent='Could not load news.json. Run agent.py, then serve this folder.');
 $('q').addEventListener('input',draw);
-</script></html>
+$('refresh').addEventListener('click',async()=>{
+  const button=$('refresh');
+  button.disabled=true;button.classList.add('loading');button.textContent='Refreshing';
+  try{
+    const response=await fetch(`news.json?refresh=${Date.now()}`,{cache:'no-store'});
+    if(!response.ok)throw new Error(`HTTP ${response.status}`);
+    const d=await response.json();
+    items=d.items||[];lastUpdated=d.updated;
+    const updated=new Date(d.updated);
+    $('meta').textContent=`Updated ${updated.toLocaleString()} · ${items.length} stories`;
+    topicControls();draw();
+  }catch(e){
+    $('meta').textContent='Refresh failed. Please try again.';
+  }finally{
+    button.disabled=false;button.classList.remove('loading');button.textContent='Refresh';
+  }
+});
+setInterval(updateCountdown,1000);
+updateCountdown();
+</script>
+</body>
+</html>
