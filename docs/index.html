@@ -1,0 +1,44 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Daily</title>
+<style>
+:root{--bg:#fafaf8;--fg:#1b1b1a;--mut:#6b6b66;--line:#e3e3dd;--acc:#1d5fd1}
+@media(prefers-color-scheme:dark){:root{--bg:#141413;--fg:#ececea;--mut:#9a9a94;--line:#2c2c29;--acc:#7fa9ff}}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,sans-serif}
+main{max-width:680px;margin:auto;padding:32px 16px}
+h1{font-size:24px;margin:0}h2{font-size:17px;margin:4px 0 8px}
+.m{color:var(--mut);font-size:13px}.warn{color:#c0561b}
+input{box-sizing:border-box;width:100%;margin:18px 0 4px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:transparent;color:inherit;font:inherit}
+article{border-top:1px solid var(--line);padding:18px 0}a{color:var(--acc)}p{margin:6px 0;overflow-wrap:anywhere}
+</style>
+<main><h1>AI Daily</h1><div id="meta" class="m">Loading…</div>
+<input id="q" type="search" placeholder="Search" aria-label="Search stories"><div id="list"></div></main>
+<script>
+const $=id=>document.getElementById(id);
+const el=(tag,text,cls)=>{const e=document.createElement(tag);if(text)e.textContent=text;if(cls)e.className=cls;return e};
+let items=[];
+function draw(){
+  const q=$('q').value.toLowerCase();
+  const shown=items.filter(i=>[i.title,i.source,i.what,i.how,i.why].join(' ').toLowerCase().includes(q));
+  $('list').replaceChildren(...shown.map(i=>{
+    const a=el('article');
+    a.append(el('div',`${i.published.slice(0,10)} · ${i.source}${i.official?' (official)':''}`,'m'),el('h2',i.title));
+    for(const [label,key] of [[i.mode==='excerpt'?'Excerpt':'What','what'],['How','how'],['Why','why']]){
+      if(!i[key])continue;
+      const p=el('p');p.append(el('strong',label+': '),i[key]);a.append(p);
+    }
+    const link=el('a','Read the source');if(/^https:\/\//.test(i.url))link.href=i.url;link.target='_blank';link.rel='noopener';
+    a.append(link);return a;
+  }));
+  if(!shown.length)$('list').append(el('p','No stories match.','m'));
+}
+const embedded=window.NEWS;
+(embedded?Promise.resolve(embedded):fetch('news.json',{cache:'no-store'}).then(r=>r.json())).then(d=>{
+  items=d.items;
+  const stale=Date.now()-new Date(d.updated)>36*3600e3;
+  const bad=Object.entries(d.sources||{}).filter(([,v])=>v!=='ok').map(([k])=>k);
+  $('meta').textContent=`Updated ${new Date(d.updated).toLocaleString()} · ${items.length} stories`+(bad.length?` · unavailable: ${bad.join(', ')}`:'');
+  if(stale)$('meta').append(el('div','This briefing is more than 36 hours old. Check the daily run.','warn'));
+  draw();
+}).catch(()=>$('meta').textContent='Could not load news.json. Run agent.py, then serve this folder.');
+$('q').addEventListener('input',draw);
+</script></html>

@@ -1,0 +1,42 @@
+name: Daily AI news
+on:
+  schedule:
+    - cron: "17 3 * * *"   # 07:17 Dubai (UTC+4)
+    - cron: "17 7 * * *"   # backup run; already-seen stories are skipped
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: daily-news
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - run: python -m unittest discover -s tests
+      - run: python agent.py
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+      - name: Save history
+        run: |
+          git config user.name "news-agent"
+          git config user.email "news-agent@users.noreply.github.com"
+          git add docs/news.json
+          git diff --cached --quiet || { git commit -m "Daily briefing"; git push; }
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: docs
+      - uses: actions/deploy-pages@v5
+        id: deploy
