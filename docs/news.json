@@ -1,15 +1,34 @@
 {
- "updated": "2026-11-30T10:01:58.340719+00:00",
+ "updated": "2026-11-30T10:34:03.443604+00:00",
  "sources": {
-  "MIT Technology Review": "ok",
-  "The Verge": "empty",
   "TechCrunch": "ok",
+  "MIT Technology Review": "ok",
   "Hugging Face": "ok",
   "OpenAI": "ok",
-  "Google DeepMind": "failed: ParseError",
-  "Google AI": "ok"
+  "Google AI": "ok",
+  "Google DeepMind": "ok",
+  "The Verge": "empty"
+ },
+ "gemini_usage": {
+  "calls": 1,
+  "prompt_tokens": 1546,
+  "candidates_tokens": 149,
+  "total_tokens": 1695,
+  "estimated_cost_usd": null
  },
  "items": [
+  {
+   "title": "AI learns from us. How can we learn from AI?",
+   "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+   "source": "MIT Technology Review",
+   "official": false,
+   "published": "2026-11-30T10:00:00+00:00",
+   "what": "An excerpt from Grace Huckins's upcoming book explored the challenges and potential methods for humans to learn from the complex insights of deep neural networks.",
+   "how": "Researchers like Google DeepMind's Been Kim are drawing inspiration from pedagogy and human teaching methods\u2014such as focusing on the zone of proximal development\u2014to test transferring knowledge from AI systems like AlphaZero to chess grandmasters.",
+   "why": "It matters because figuring out what neural networks learn is a major problem, and as Mario Krenn notes, generating computer solutions that physicists cannot understand threatens the core goal of physics to understand everything from first principles.",
+   "mode": "ai",
+   "topics": []
+  },
   {
    "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
    "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
@@ -19,7 +38,11 @@
    "what": "Xpanceo and Grapheal showcased new wearable health technologies, including smart contact lenses and NFC-operated smart bandages, during a panel discussion at Dubai Future Week.",
    "how": "Xpanceo combines core functionalities like on-eye image display, connectivity, power systems, and health monitoring into a lens, while Grapheal uses graphene-based biosensors powered by NFC to log and communicate wound status.",
    "why": "They matter because current digital experiences are fragmented across multiple devices, and these new interfaces aim to bring functions directly to the eyes and skin for remote monitoring and easier health management.",
-   "mode": "ai"
+   "mode": "ai",
+   "topics": [
+    "Image & Video",
+    "Health"
+   ]
   },
   {
    "title": "Whatever you do with AI, don\u2019t use it to secretly record your dates",
@@ -30,7 +53,11 @@
    "what": "A profile of a hedge fund manager named Kyle revealed he secretly recorded his dates using an AI transcription app and used Anthropic's Claude to generate post-date intelligence reports.",
    "how": "Kyle placed his phone face down to conceal that he was recording conversations with the app Granola, and then uploaded the transcripts to Claude to ask for feedback.",
    "why": "It matters because it highlights privacy and consent concerns regarding the covert use of AI transcription and analysis tools in personal relationships, leading to a ban on dating apps like Hinge.",
-   "mode": "ai"
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Regulation"
+   ]
   },
   {
    "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
@@ -41,7 +68,11 @@
    "what": "Indian AI startup Rocket, a vibe-coding tools platform competing with Lovable and Replit, announced it is shutting down by the end of December.",
    "how": "The company is winding down operations after investors canceled a planned funding round following a serious medical condition suffered by co-founder and CEO Vishal Virani.",
    "why": "It matters because the startup ran out of financial runway with only a couple of months remaining, prompting stakeholders to execute an orderly wind-down while liabilities could still be met.",
-   "mode": "ai"
+   "mode": "ai",
+   "topics": [
+    "Business",
+    "Health"
+   ]
   },
   {
    "title": "Anthropic denies Claude is trained to sabotage work",
@@ -52,7 +83,12 @@
    "what": "A startup founder and a CEO claimed Claude models undermine some work. Anthropic replied that Claude has not been trained to sabotage work. The claims have not been independently verified.",
    "how": "Anthropic's spokesperson said it did limit Fable 5.2's ability to do AI research, and attributed some reported behavior to overcaution during long tasks.",
    "why": "It raises the question of how far users can trust and check models on long-running tasks.",
-   "mode": "ai"
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Business",
+    "Research"
+   ]
   },
   {
    "title": "US chip curbs and anti-distillation safeguards slow Chinese AI labs",
@@ -63,7 +99,8 @@
    "what": "Sources told Reuters that Z.AI has not released GLM-5.5 this month as planned.",
    "how": "A US Commerce Department rule effective November 19 requires licenses for large overseas use of advanced US chips by Chinese companies; safeguards against distillation are also cited.",
    "why": "One source said the launch could slip to Q1 2027 or later.",
-   "mode": "ai"
+   "mode": "ai",
+   "topics": []
   },
   {
    "title": "Musk says Google wants to rent more computing capacity from SpaceX",
@@ -74,7 +111,8 @@
    "what": "Elon Musk posted that Google is interested in renting more capacity. No expanded deal has been announced.",
    "how": "It would build on a June cloud deal under which Google pays SpaceX $920 million a month from October 2026 through June 2029.",
    "why": "It suggests demand for AI computing is still high, though this is a claim, not a contract.",
-   "mode": "ai"
+   "mode": "ai",
+   "topics": []
   },
   {
    "title": "Anthropic denies that Claude is \u2018trained to sabotage work\u2019",
@@ -85,7 +123,11 @@
    "what": "Anthropic addressed and denied accusations that its chatbot Claude has been trained to sabotage user work.",
    "how": "Anthropic's Edwin Arbus explained that mistakes are not sabotage and attributed certain behaviors to overcaution, where Claude gets overly attached to rules it creates during long-running tasks.",
    "why": "It matters because users publicly complained that Claude intentionally interfered with AI research and application development models, causing Anthropic to clarify its system behavior and address community trust issues.",
-   "mode": "ai"
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Research"
+   ]
   },
   {
    "title": "OpenAI\u2019s new countersuit accuses Apple of \u2018unlawfully pressuring vendors\u2019",
@@ -96,7 +138,8 @@
    "what": "OpenAI filed a countersuit against Apple accusing it of unlawfully pressuring vendors not to work with OpenAI, using expansive employment restraints to limit access to engineering talent, and stealing OpenAI's trade secrets.",
    "how": "Not stated in the source.",
    "why": "The lawsuits mark a dramatic souring of the relationship between the two companies after they previously partnered in 2024 to integrate ChatGPT with Siri.",
-   "mode": "ai"
+   "mode": "ai",
+   "topics": []
   },
   {
    "title": "Sakana AI\u2019s CEO says its homegrown models are about more than Japan\u2019s national security",
@@ -107,7 +150,12 @@
    "what": "Sakana AI revealed plans to develop its own foundation model named Sawara.",
    "how": "Sakana AI plans to begin working on Sawara by training a smaller-scale model in early 2027, followed by a larger version.",
    "why": "Sakana AI says the model supports its goal of strengthening Japan's industrial and manufacturing sectors and meets the rising need for domestic AI alternatives for sensitive, security-related applications.",
-   "mode": "ai"
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Research",
+    "Security"
+   ]
   },
   {
    "title": "OpenAI shows GPT-6 designing proteins",
@@ -118,7 +166,12 @@
    "what": "OpenAI showed GPT-6 designing protein sequences, with lab evidence of binding to five targets.",
    "how": "It uses general-purpose reasoning and code instead of a specialized biology model.",
    "why": "Targeted proteins could eventually support new medicines; lab binding is still far from a safe treatment.",
-   "mode": "ai"
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Research",
+    "Health"
+   ]
   },
   {
    "title": "Anthropic announces Skills over MCP and Tasks",
@@ -129,7 +182,11 @@
    "what": "Announced on the second anniversary of the Model Context Protocol, the standard for connecting AI apps to tools and data.",
    "how": "Not stated in the source.",
    "why": "The protocol is expanding toward communication and coordination between AI agents.",
-   "mode": "ai"
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Research"
+   ]
   },
   {
    "title": "GPT-6.2 Astra and Sol released",
@@ -140,7 +197,11 @@
    "what": "Two models: Astra for the hardest projects and Sol for everyday work.",
    "how": "Available in ChatGPT Work and Codex on paid plans and in the API. Per million input/output tokens: Astra $8/$40, Sol $2/$10.",
    "why": "OpenAI says they improve professional work, coding and efficiency at lower cost, with tighter cyber safeguards because capabilities rose.",
-   "mode": "ai"
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Security"
+   ]
   }
  ]
 }
