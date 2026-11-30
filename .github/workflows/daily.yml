@@ -37,7 +37,20 @@ jobs:
           git config user.name "news-agent"
           git config user.email "news-agent@users.noreply.github.com"
           git add docs/news.json
-          git diff --cached --quiet || { git commit -m "Daily briefing"; git push; }
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git commit -m "Daily briefing"
+          for attempt in 1 2 3; do
+            git pull --rebase origin main
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "Push attempt ${attempt} failed; retrying." >&2
+            sleep "$((attempt * 2))"
+          done
+          echo "Could not push briefing history after 3 attempts." >&2
+          exit 1
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:
