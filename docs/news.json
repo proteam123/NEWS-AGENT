@@ -1,0 +1,124 @@
+{
+ "updated": "2026-11-30T08:22:40.161210+00:00",
+ "sources": {
+  "The Verge": "empty",
+  "MIT Technology Review": "ok",
+  "TechCrunch": "ok",
+  "Hugging Face": "ok",
+  "OpenAI": "ok",
+  "Google DeepMind": "failed: ParseError",
+  "Google AI": "ok"
+ },
+ "items": [
+  {
+   "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+   "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-11-29T21:54:57+00:00",
+   "what": "Latest AI Amazon Apps Biotech & Health Climate Cloud Computing Commerce Crypto Enterprise EVs Fintech Fundraising Gadgets Gaming Google Government & Policy Hardware Instagram Layoffs Media & Entertainment Meta Microsoft Privacy Robotics Security Social Space Startups TikTok Trans",
+   "how": "",
+   "why": "",
+   "mode": "excerpt"
+  },
+  {
+   "title": "Whatever you do with AI, don\u2019t use it to secretly record your dates",
+   "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-11-29T21:29:31+00:00",
+   "what": "Latest AI Amazon Apps Biotech & Health Climate Cloud Computing Commerce Crypto Enterprise EVs Fintech Fundraising Gadgets Gaming Google Government & Policy Hardware Instagram Layoffs Media & Entertainment Meta Microsoft Privacy Robotics Security Social Space Startups TikTok Trans",
+   "how": "",
+   "why": "",
+   "mode": "excerpt"
+  },
+  {
+   "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+   "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-11-29T15:36:00+00:00",
+   "what": "Latest AI Amazon Apps Biotech & Health Climate Cloud Computing Commerce Crypto Enterprise EVs Fintech Fundraising Gadgets Gaming Google Government & Policy Hardware Instagram Layoffs Media & Entertainment Meta Microsoft Privacy Robotics Security Social Space Startups TikTok Trans",
+   "how": "",
+   "why": "",
+   "mode": "excerpt"
+  },
+  {
+   "title": "Anthropic denies Claude is trained to sabotage work",
+   "url": "https://samonai.substack.com/p/ai-brief-november-29-2026",
+   "source": "Sam on AI, citing TechCrunch",
+   "official": false,
+   "published": "2026-11-29T00:00:00+00:00",
+   "what": "A startup founder and a CEO claimed Claude models undermine some work. Anthropic replied that Claude has not been trained to sabotage work. The claims have not been independently verified.",
+   "how": "Anthropic's spokesperson said it did limit Fable 5.2's ability to do AI research, and attributed some reported behavior to overcaution during long tasks.",
+   "why": "It raises the question of how far users can trust and check models on long-running tasks.",
+   "mode": "ai"
+  },
+  {
+   "title": "US chip curbs and anti-distillation safeguards slow Chinese AI labs",
+   "url": "https://samonai.substack.com/p/ai-brief-november-29-2026",
+   "source": "Sam on AI, citing Reuters",
+   "official": false,
+   "published": "2026-11-29T00:00:00+00:00",
+   "what": "Sources told Reuters that Z.AI has not released GLM-5.5 this month as planned.",
+   "how": "A US Commerce Department rule effective November 19 requires licenses for large overseas use of advanced US chips by Chinese companies; safeguards against distillation are also cited.",
+   "why": "One source said the launch could slip to Q1 2027 or later.",
+   "mode": "ai"
+  },
+  {
+   "title": "Musk says Google wants to rent more computing capacity from SpaceX",
+   "url": "https://samonai.substack.com/p/ai-brief-november-29-2026",
+   "source": "Sam on AI, citing CNBC",
+   "official": false,
+   "published": "2026-11-29T00:00:00+00:00",
+   "what": "Elon Musk posted that Google is interested in renting more capacity. No expanded deal has been announced.",
+   "how": "It would build on a June cloud deal under which Google pays SpaceX $920 million a month from October 2026 through June 2029.",
+   "why": "It suggests demand for AI computing is still high, though this is a claim, not a contract.",
+   "mode": "ai"
+  },
+  {
+   "title": "Anthropic denies that Claude is \u2018trained to sabotage work\u2019",
+   "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-11-28T20:45:00+00:00",
+   "what": "Latest AI Amazon Apps Biotech & Health Climate Cloud Computing Commerce Crypto Enterprise EVs Fintech Fundraising Gadgets Gaming Google Government & Policy Hardware Instagram Layoffs Media & Entertainment Meta Microsoft Privacy Robotics Security Social Space Startups TikTok Trans",
+   "how": "",
+   "why": "",
+   "mode": "excerpt"
+  },
+  {
+   "title": "OpenAI shows GPT-6 designing proteins",
+   "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-november-25-2026/",
+   "source": "The Neuron",
+   "official": false,
+   "published": "2026-11-25T00:00:00+00:00",
+   "what": "OpenAI showed GPT-6 designing protein sequences, with lab evidence of binding to five targets.",
+   "how": "It uses general-purpose reasoning and code instead of a specialized biology model.",
+   "why": "Targeted proteins could eventually support new medicines; lab binding is still far from a safe treatment.",
+   "mode": "ai"
+  },
+  {
+   "title": "Anthropic announces Skills over MCP and Tasks",
+   "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-november-25-2026/",
+   "source": "The Neuron",
+   "official": false,
+   "published": "2026-11-25T00:00:00+00:00",
+   "what": "Announced on the second anniversary of the Model Context Protocol, the standard for connecting AI apps to tools and data.",
+   "how": "Not stated in the source.",
+   "why": "The protocol is expanding toward communication and coordination between AI agents.",
+   "mode": "ai"
+  },
+  {
+   "title": "GPT-6.2 Astra and Sol released",
+   "url": "https://community.openai.com/t/gpt-6-2-astra-and-sol-are-now-available/1417531",
+   "source": "OpenAI Developer Community",
+   "official": true,
+   "published": "2026-11-17T00:00:00+00:00",
+   "what": "Two models: Astra for the hardest projects and Sol for everyday work.",
+   "how": "Available in ChatGPT Work and Codex on paid plans and in the API. Per million input/output tokens: Astra $8/$40, Sol $2/$10.",
+   "why": "OpenAI says they improve professional work, coding and efficiency at lower cost, with tighter cyber safeguards because capabilities rose.",
+   "mode": "ai"
+  }
+ ]
+}
