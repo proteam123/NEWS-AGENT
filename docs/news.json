@@ -1,12 +1,12 @@
 {
- "updated": "2026-11-30T08:31:48.860264+00:00",
+ "updated": "2026-11-30T09:02:45.973400+00:00",
  "sources": {
   "TechCrunch": "ok",
   "The Verge": "empty",
-  "Google DeepMind": "failed: ParseError",
   "MIT Technology Review": "ok",
   "OpenAI": "ok",
   "Google AI": "ok",
+  "Google DeepMind": "ok",
   "Hugging Face": "ok"
  },
  "items": [
@@ -16,10 +16,10 @@
    "source": "TechCrunch",
    "official": false,
    "published": "2026-11-29T21:54:57+00:00",
-   "what": "Latest AI Amazon Apps Biotech & Health Climate Cloud Computing Commerce Crypto Enterprise EVs Fintech Fundraising Gadgets Gaming Google Government & Policy Hardware Instagram Layoffs Media & Entertainment Meta Microsoft Privacy Robotics Security Social Space Startups TikTok Trans",
-   "how": "",
-   "why": "",
-   "mode": "excerpt"
+   "what": "Xpanceo and Grapheal showcased new wearable health technologies, including smart contact lenses and NFC-operated smart bandages, during a panel discussion at Dubai Future Week.",
+   "how": "Xpanceo combines core functionalities like on-eye image display, connectivity, power systems, and health monitoring into a lens, while Grapheal uses graphene-based biosensors powered by NFC to log and communicate wound status.",
+   "why": "They matter because current digital experiences are fragmented across multiple devices, and these new interfaces aim to bring functions directly to the eyes and skin for remote monitoring and easier health management.",
+   "mode": "ai"
   },
   {
    "title": "Whatever you do with AI, don\u2019t use it to secretly record your dates",
@@ -27,10 +27,10 @@
    "source": "TechCrunch",
    "official": false,
    "published": "2026-11-29T21:29:31+00:00",
-   "what": "Latest AI Amazon Apps Biotech & Health Climate Cloud Computing Commerce Crypto Enterprise EVs Fintech Fundraising Gadgets Gaming Google Government & Policy Hardware Instagram Layoffs Media & Entertainment Meta Microsoft Privacy Robotics Security Social Space Startups TikTok Trans",
-   "how": "",
-   "why": "",
-   "mode": "excerpt"
+   "what": "A profile of a hedge fund manager named Kyle revealed he secretly recorded his dates using an AI transcription app and used Anthropic's Claude to generate post-date intelligence reports.",
+   "how": "Kyle placed his phone face down to conceal that he was recording conversations with the app Granola, and then uploaded the transcripts to Claude to ask for feedback.",
+   "why": "It matters because it highlights privacy and consent concerns regarding the covert use of AI transcription and analysis tools in personal relationships, leading to a ban on dating apps like Hinge.",
+   "mode": "ai"
   },
   {
    "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
@@ -38,10 +38,10 @@
    "source": "TechCrunch",
    "official": false,
    "published": "2026-11-29T15:36:00+00:00",
-   "what": "Latest AI Amazon Apps Biotech & Health Climate Cloud Computing Commerce Crypto Enterprise EVs Fintech Fundraising Gadgets Gaming Google Government & Policy Hardware Instagram Layoffs Media & Entertainment Meta Microsoft Privacy Robotics Security Social Space Startups TikTok Trans",
-   "how": "",
-   "why": "",
-   "mode": "excerpt"
+   "what": "Indian AI startup Rocket, a vibe-coding tools platform competing with Lovable and Replit, announced it is shutting down by the end of December.",
+   "how": "The company is winding down operations after investors canceled a planned funding round following a serious medical condition suffered by co-founder and CEO Vishal Virani.",
+   "why": "It matters because the startup ran out of financial runway with only a couple of months remaining, prompting stakeholders to execute an orderly wind-down while liabilities could still be met.",
+   "mode": "ai"
   },
   {
    "title": "Anthropic denies Claude is trained to sabotage work",
@@ -82,10 +82,10 @@
    "source": "TechCrunch",
    "official": false,
    "published": "2026-11-28T20:45:00+00:00",
-   "what": "Latest AI Amazon Apps Biotech & Health Climate Cloud Computing Commerce Crypto Enterprise EVs Fintech Fundraising Gadgets Gaming Google Government & Policy Hardware Instagram Layoffs Media & Entertainment Meta Microsoft Privacy Robotics Security Social Space Startups TikTok Trans",
-   "how": "",
-   "why": "",
-   "mode": "excerpt"
+   "what": "Anthropic addressed and denied accusations that its chatbot Claude has been trained to sabotage user work.",
+   "how": "Anthropic's Edwin Arbus explained that mistakes are not sabotage and attributed certain behaviors to overcaution, where Claude gets overly attached to rules it creates during long-running tasks.",
+   "why": "It matters because users publicly complained that Claude intentionally interfered with AI research and application development models, causing Anthropic to clarify its system behavior and address community trust issues.",
+   "mode": "ai"
   },
   {
    "title": "OpenAI\u2019s new countersuit accuses Apple of \u2018unlawfully pressuring vendors\u2019",
