@@ -1,13 +1,13 @@
 {
- "updated": "2026-11-30T09:21:41.507938+00:00",
+ "updated": "2026-11-30T10:01:30.525981+00:00",
  "sources": {
+  "MIT Technology Review": "ok",
+  "Google DeepMind": "failed: ParseError",
   "TechCrunch": "ok",
   "OpenAI": "ok",
-  "The Verge": "empty",
-  "Google DeepMind": "failed: ParseError",
+  "Hugging Face": "ok",
   "Google AI": "ok",
-  "MIT Technology Review": "ok",
-  "Hugging Face": "ok"
+  "The Verge": "empty"
  },
  "items": [
   {
