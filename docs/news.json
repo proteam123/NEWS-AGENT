@@ -1,12 +1,12 @@
 {
- "updated": "2026-11-30T09:02:45.973400+00:00",
+ "updated": "2026-11-30T09:21:41.507938+00:00",
  "sources": {
   "TechCrunch": "ok",
-  "The Verge": "empty",
-  "MIT Technology Review": "ok",
   "OpenAI": "ok",
+  "The Verge": "empty",
+  "Google DeepMind": "failed: ParseError",
   "Google AI": "ok",
-  "Google DeepMind": "ok",
+  "MIT Technology Review": "ok",
   "Hugging Face": "ok"
  },
  "items": [
@@ -93,10 +93,10 @@
    "source": "TechCrunch",
    "official": false,
    "published": "2026-11-28T17:46:47+00:00",
-   "what": "Latest AI Amazon Apps Biotech & Health Climate Cloud Computing Commerce Crypto Enterprise EVs Fintech Fundraising Gadgets Gaming Google Government & Policy Hardware Instagram Layoffs Media & Entertainment Meta Microsoft Privacy Robotics Security Social Space Startups TikTok Trans",
-   "how": "",
-   "why": "",
-   "mode": "excerpt"
+   "what": "OpenAI filed a countersuit against Apple accusing it of unlawfully pressuring vendors not to work with OpenAI, using expansive employment restraints to limit access to engineering talent, and stealing OpenAI's trade secrets.",
+   "how": "Not stated in the source.",
+   "why": "The lawsuits mark a dramatic souring of the relationship between the two companies after they previously partnered in 2024 to integrate ChatGPT with Siri.",
+   "mode": "ai"
   },
   {
    "title": "Sakana AI\u2019s CEO says its homegrown models are about more than Japan\u2019s national security",
@@ -104,10 +104,10 @@
    "source": "TechCrunch",
    "official": false,
    "published": "2026-11-28T14:00:00+00:00",
-   "what": "Latest AI Amazon Apps Biotech & Health Climate Cloud Computing Commerce Crypto Enterprise EVs Fintech Fundraising Gadgets Gaming Google Government & Policy Hardware Instagram Layoffs Media & Entertainment Meta Microsoft Privacy Robotics Security Social Space Startups TikTok Trans",
-   "how": "",
-   "why": "",
-   "mode": "excerpt"
+   "what": "Sakana AI revealed plans to develop its own foundation model named Sawara.",
+   "how": "Sakana AI plans to begin working on Sawara by training a smaller-scale model in early 2027, followed by a larger version.",
+   "why": "Sakana AI says the model supports its goal of strengthening Japan's industrial and manufacturing sectors and meets the rising need for domestic AI alternatives for sensitive, security-related applications.",
+   "mode": "ai"
   },
   {
    "title": "OpenAI shows GPT-6 designing proteins",
