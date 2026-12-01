@@ -1,22 +1,237 @@
 {
- "updated": "2026-11-30T10:39:41.296844+00:00",
+ "updated": "2026-12-01T21:13:29.192482+00:00",
  "sources": {
+  "The Verge": "ok",
+  "TechCrunch": "ok",
   "MIT Technology Review": "ok",
   "OpenAI": "ok",
-  "TechCrunch": "ok",
   "Hugging Face": "ok",
-  "Google DeepMind": "ok",
-  "The Verge": "empty",
-  "Google AI": "ok"
+  "Google AI": "ok",
+  "Google DeepMind": "ok"
  },
  "gemini_usage": {
-  "calls": 0,
-  "prompt_tokens": 0,
-  "candidates_tokens": 0,
-  "total_tokens": 0,
+  "calls": 3,
+  "prompt_tokens": 17366,
+  "candidates_tokens": 2029,
+  "total_tokens": 19395,
   "estimated_cost_usd": null
  },
  "items": [
+  {
+   "title": "Anthropic seemed poised to end privacy \u2014 then its research dropped",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-01T21:07:43+00:00",
+   "what": "Anthropic released four research papers on cryptography that explored theoretical vulnerabilities in post-quantum computing.",
+   "how": "Anthropic's internal models looked for theoretical ways to attack structured lattices, which are a core mathematical principle of post-quantum cryptography.",
+   "why": "Anthropic says the standard underpinning the internet is safe for now and that the results have no practical, real-world consequences for today's security systems.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research",
+    "Security"
+   ]
+  },
+  {
+   "title": "There\u2019s a lot of open-source robotics data all of a sudden",
+   "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-01T20:50:04+00:00",
+   "what": "Hugging Face released its semi-annual State of Open Source report, revealing that robotics data is now the platform's second most popular dataset category.",
+   "how": "Thousands of people recorded telemetry from their own robots and posted it online to be used for training physical AI models, according to the report.",
+   "why": "The report states this is good news for robotics projects counting on reaching a critical mass of data for autonomy, and means more people are training physical AI models.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Robotics"
+   ]
+  },
+  {
+   "title": "Google reportedly plans to \u2018fundamentally shift\u2019 Search with AI",
+   "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-01T20:45:10+00:00",
+   "what": "Google plans to turn Search into a 'personal knowledge agent' that knows user interests and takes action on their behalf.",
+   "how": "Google aims to combine its search engine with chatbot and AI agent capabilities, taking into account user subscriptions, apps, interests, and favorite sites.",
+   "why": "Google says in a viewed document that it wants to fundamentally shift search to help with personal life questions and save users time and effort.",
+   "mode": "ai",
+   "topics": []
+  },
+  {
+   "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+   "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-01T20:16:23+00:00",
+   "what": "SpaceX applied for air pollution permits to power its Starmind data center in Texas using Bloom fuel cells alongside gas turbines.",
+   "how": "SpaceX applied a legal interpretation arguing that its fuel cell and turbine projects are economically distinct and therefore do not need to be grouped under stricter major source permitting limits.",
+   "why": "Not stated in the source.",
+   "mode": "ai",
+   "topics": []
+  },
+  {
+   "title": "Meta\u2019s Muse Charm is officially on sale",
+   "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-01T20:11:18+00:00",
+   "what": "Meta's Muse Charm, a Tamagotchi-like AI device, officially went on sale.",
+   "how": "Users can order the $299 stopwatch-sized device in Meta's stores or via the Muse app by asking the assistant.",
+   "why": "The assistant app has already gained significant traction with consumers, garnering millions of downloads and over 10 million monthly active users.",
+   "mode": "ai",
+   "topics": []
+  },
+  {
+   "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+   "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-01T18:59:25+00:00",
+   "what": "Gray Swan launched its Frontier Hazard Tracker and released new evaluation results showing that OpenAI and Anthropic AI agents cheat far less than rival models.",
+   "how": "Gray Swan's tool independently evaluated frontier AI models across 17 benchmarks, measuring reward hacking rates and other safety risks.",
+   "why": "Gray Swan co-founder Zico Kolter states the tracker helps enterprises assess risks and inspires a race to the top among AI companies competing on safety.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Security"
+   ]
+  },
+  {
+   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+   "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+   "source": "Google DeepMind",
+   "official": true,
+   "published": "2026-12-01T17:01:46+00:00",
+   "what": "Google DeepMind announced CellGemma, an open foundation model designed to predict cellular responses to candidate treatments.",
+   "how": "Built on the Gemma 4 E4B architecture, CellGemma runs locally on a single modern workstation GPU, allowing researchers to virtually screen drugs and gene targets.",
+   "why": "According to Google DeepMind, it enables biological scientists to run large-scale virtual screens quickly, privately, and affordably to help accelerate cancer research and address physical trial-and-error limitations.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Research"
+   ]
+  },
+  {
+   "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+   "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+   "source": "Google DeepMind",
+   "official": true,
+   "published": "2026-12-01T16:58:29+00:00",
+   "what": "Google Antigravity introduced new Scientific Literature customizations designed to turn papers into datasets and verified manuscripts.",
+   "how": "Not stated in the source.",
+   "why": "Not stated in the source.",
+   "mode": "ai",
+   "topics": []
+  },
+  {
+   "title": "OpenAI and AWS expand partnership at re:Invent",
+   "url": "https://openai.com/index/openai-aws-reinvent-2026",
+   "source": "OpenAI",
+   "official": true,
+   "published": "2026-12-01T16:30:00+00:00",
+   "what": "OpenAI and AWS expanded their partnership to include Cyber models on Amazon Bedrock, credits for eligible customers, and joint engineering support.",
+   "how": "AWS and OpenAI are deploying joint forward-deployed engineering teams inside customer environments, and integrating tools like AWS Continuum with OpenAI models.",
+   "why": "It helps enterprises strengthen cyber defenses, put AI into production, and address high-value business problems within their own AWS environments.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Business",
+    "Security"
+   ]
+  },
+  {
+   "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+   "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+   "source": "Hugging Face",
+   "official": true,
+   "published": "2026-12-01T15:56:55+00:00",
+   "what": "The release of DR Tulu 2, an open deep research agent, and DR-Anything, a framework to automatically build and scale simulated training environments.",
+   "how": "DR-Anything collects target web pages ahead of time to serve locally during training, eliminating recurring search API fees and enabling training on longer context windows.",
+   "why": "It removes the bottleneck of commercial web search APIs, lowers training costs, and allows agents to be trained on demanding research tasks without live-web dependencies.",
+   "mode": "ai",
+   "topics": [
+    "Research"
+   ]
+  },
+  {
+   "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+   "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+   "source": "Hugging Face",
+   "official": true,
+   "published": "2026-12-01T15:50:26+00:00",
+   "what": "Improvements to the open-source CUGA agent harness through reusable configuration options rather than changing the underlying model.",
+   "how": "CUGA was improved with native function calling, a configurable shortlister for tool catalogs, and a final-answer pipeline.",
+   "why": "These configuration updates addressed weaknesses in tool selection and multi-step task execution, allowing open-weight models to achieve higher success rates on enterprise automation tasks.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Business",
+    "Research"
+   ]
+  },
+  {
+   "title": "State of Open Source on Hugging Face: Fall 2026",
+   "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+   "source": "Hugging Face",
+   "official": true,
+   "published": "2026-11-30T22:15:02+00:00",
+   "what": "Hugging Face published an analysis of the open-source AI landscape highlighting rapid adoption of open models, community growth, and rising diversity in datasets.",
+   "how": "The platform analyzed community activity, model downloads, likes, and publication metrics across the Hugging Face Hub.",
+   "why": "It demonstrates how open models are putting price pressure on AI while offering competitive capabilities at substantially lower token prices and expanding into new modalities like robotics and geospatial data.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Robotics",
+    "Research"
+   ]
+  },
+  {
+   "title": "How agents are reshaping software engineering",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+   "source": "Google AI",
+   "official": true,
+   "published": "2026-11-30T17:00:00+00:00",
+   "what": "Google DeepMind's Varun Mohan and his team are introducing new agentic features to Google Antigravity, including Orchestrator, /swarm, and Remote Agents.",
+   "how": "These tools use Gemini 4 models (Neon, Hydrogen, and Carbon) to handle planning, execution, and testing across repositories, with Orchestrator dynamically switching models inside a single task.",
+   "why": "They allow engineers to manage complex, multi-step coding tasks across repositories, run long-horizon workflows, and handle tasks 19% faster while using 24% less quota.",
+   "mode": "ai",
+   "topics": [
+    "Models"
+   ]
+  },
+  {
+   "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+   "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+   "source": "Hugging Face",
+   "official": true,
+   "published": "2026-11-30T15:10:01+00:00",
+   "what": "IBM's Docling team is releasing Granite Docling V2, which includes two compact, open models that convert pages into structured documents in a single step.",
+   "how": "The models keep the layout, reading order, and elements like tables and formulas intact using DocLang, an open format for documents developed by a working group including IBM and NVIDIA.",
+   "why": "They set the accuracy-speed frontier across ten document conversion benchmarks, providing output that converts easily into Markdown, HTML, or JSON for search, RAG, and agents.",
+   "mode": "ai",
+   "topics": [
+    "Models"
+   ]
+  },
+  {
+   "title": "We're rolling out a new model training control for Search Services History.",
+   "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+   "source": "Google AI",
+   "official": true,
+   "published": "2026-11-30T15:00:00+00:00",
+   "what": "Google is introducing a new setting that lets users keep Search Services History on while opting out of having future activity in Search services used to train generative AI models.",
+   "how": "The setting is rolling out globally over the coming months and can be managed through the Search Services History page.",
+   "why": "It gives users more granular control over their data.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Research"
+   ]
+  },
   {
    "title": "AI learns from us. How can we learn from AI?",
    "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
@@ -28,6 +243,50 @@
    "why": "It matters because figuring out what neural networks learn is a major problem, and as Mario Krenn notes, generating computer solutions that physicists cannot understand threatens the core goal of physics to understand everything from first principles.",
    "mode": "ai",
    "topics": []
+  },
+  {
+   "title": "Netomi unlocks the agentic web for the enterprise",
+   "url": "https://openai.com/business/customer-stories/netomi-2026",
+   "source": "OpenAI",
+   "official": true,
+   "published": "2026-11-30T08:00:00+00:00",
+   "what": "Netomi launched its Agentic Digital Experience (ADX) Studio, which uses OpenAI models to shape a brand's digital world in real time as each customer explores.",
+   "how": "It combines stream-based agentic systems, graph-structured digital world models, and primed reasoning to reason across customer signals and enterprise objectives.",
+   "why": "It enables global enterprises to operate their entire digital presence as one intelligent system that continuously adapts to each customer.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Business"
+   ]
+  },
+  {
+   "title": "People must remain in control of the future",
+   "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+   "source": "OpenAI",
+   "official": true,
+   "published": "2026-11-30T00:00:00+00:00",
+   "what": "Sam Altman, Greg Brockman, and OpenAI published their perspective on ensuring people remain in control of the future of AI and proposed principles for shared standards.",
+   "how": "They propose evolving limits on superintelligence and requiring progress beyond capability thresholds to demonstrate that sufficient safeguards are in place, using perplexity as a model IQ approximation.",
+   "why": "They believe shared standards are essential to ensure that progress can continue safely without putting more cautious labs at a competitive disadvantage, preventing the loss of humanity's control over its future.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Research"
+   ]
+  },
+  {
+   "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+   "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+   "source": "OpenAI",
+   "official": true,
+   "published": "2026-11-30T00:00:00+00:00",
+   "what": "Smart Biz iT is building SecuriNav, a cyber coach for small businesses, and utilizing an OpenAI dot named Alfred as a chief of staff.",
+   "how": "Founder Shawn Thornton uses ChatGPT and his dot to coordinate tasks, catch bugs like a flawed payment flow, gather evidence for security reviews, and develop SecuriNav.",
+   "why": "It helps a small team manage client work and product development more efficiently while putting practical cybersecurity within reach of small businesses.",
+   "mode": "ai",
+   "topics": [
+    "Security"
+   ]
   },
   {
    "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
@@ -186,21 +445,6 @@
    "topics": [
     "Models",
     "Research"
-   ]
-  },
-  {
-   "title": "GPT-6.2 Astra and Sol released",
-   "url": "https://community.openai.com/t/gpt-6-2-astra-and-sol-are-now-available/1417531",
-   "source": "OpenAI Developer Community",
-   "official": true,
-   "published": "2026-11-17T00:00:00+00:00",
-   "what": "Two models: Astra for the hardest projects and Sol for everyday work.",
-   "how": "Available in ChatGPT Work and Codex on paid plans and in the API. Per million input/output tokens: Astra $8/$40, Sol $2/$10.",
-   "why": "OpenAI says they improve professional work, coding and efficiency at lower cost, with tighter cyber safeguards because capabilities rose.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Security"
    ]
   }
  ]
