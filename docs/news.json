@@ -1,22 +1,107 @@
 {
- "updated": "2026-12-01T21:13:29.192482+00:00",
+ "updated": "2026-12-02T04:32:26.848814+00:00",
  "sources": {
-  "The Verge": "ok",
-  "TechCrunch": "ok",
   "MIT Technology Review": "ok",
+  "TechCrunch": "ok",
   "OpenAI": "ok",
   "Hugging Face": "ok",
   "Google AI": "ok",
+  "The Verge": "ok",
   "Google DeepMind": "ok"
  },
  "gemini_usage": {
-  "calls": 3,
-  "prompt_tokens": 17366,
-  "candidates_tokens": 2029,
-  "total_tokens": 19395,
+  "calls": 2,
+  "prompt_tokens": 12724,
+  "candidates_tokens": 1599,
+  "total_tokens": 14323,
   "estimated_cost_usd": null
  },
  "items": [
+  {
+   "title": "The unfolding Jensen Huang scandal: a timeline",
+   "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-01T23:45:58+00:00",
+   "what": "Nvidia co-founder and CEO Jensen Huang faced a scandal involving extramarital affairs and government investigations into chip exports to China, resulting in his temporary departure and subsequent reinstatement as CEO.",
+   "how": "Reports surfaced regarding affairs with an alleged Chinese spy at Megaspeed and Nvidia employees, leading to a Justice Department investigation, congressional testimony, and President Trump's intervention to advocate for Huang's return.",
+   "why": "U.S. officials and lawmakers investigate the situation due to national security concerns, potential export control violations, and the fierce technological arms race between the U.S. and China.",
+   "mode": "ai",
+   "topics": [
+    "Regulation",
+    "Security"
+   ]
+  },
+  {
+   "title": "You can now use Claude by talking to your Apple Watch",
+   "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-01T23:25:16+00:00",
+   "what": "Anthropic launched a dedicated Claude app for the Apple Watch, allowing users to communicate with the chatbot using voice commands.",
+   "how": "Users can talk directly to their Apple Watch running watchOS 26, provided they have a paired iPhone with the latest version of Claude.",
+   "why": "Anthropic says the app fulfills a feature that many Claude users have wanted for a while, as part of growing popularity for AI integrations in wearables.",
+   "mode": "ai",
+   "topics": [
+    "Models"
+   ]
+  },
+  {
+   "title": "Jensen Huang\u2019s congressional gauntlet is just getting started",
+   "url": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-01T22:53:54+00:00",
+   "what": "Nvidia CEO Jensen Huang began testifying before lawmakers on Capitol Hill regarding compliance with AI chip export controls and national security concerns.",
+   "how": "Huang appeared at a closed-door House briefing and prepared for a public hearing before the Senate Banking Committee while defending Nvidia's business strategies.",
+   "why": "Lawmakers are investigating whether Nvidia complied with U.S. export controls and what connections existed between Huang and an alleged Chinese intelligence asset.",
+   "mode": "ai",
+   "topics": [
+    "Business",
+    "Security"
+   ]
+  },
+  {
+   "title": "Google will allow you to opt out of AI training without losing your search history",
+   "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-01T22:15:33+00:00",
+   "what": "Google is rolling out a new setting that allows users to block generative AI models from training on their activity while keeping their search history turned on.",
+   "how": "Users will be able to adjust this setting from Google's Search Services History page once it rolls out in the coming months.",
+   "why": "Google states this update gives users more granular control over their data, reversing a previous policy that forced users to turn off search history to block AI training.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Regulation"
+   ]
+  },
+  {
+   "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+   "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-01T21:31:12+00:00",
+   "what": "Nvidia announced a new space-configured computer system called the Nvidia Kyber Galaxy, co-designed with SpaceX, while SpaceX plans to launch data center satellites and build a terrestrial data center in Texas.",
+   "how": "The Kyber Galaxy system includes 72 Vera Rubin GPUs and 36 Vera CPUs in a compact form-factor with additional radiation shielding and fault tolerance, with power requirements close to what SpaceX's Starmind spacecraft are designed to produce.",
+   "why": "It matters because SpaceX's planned constellation of up to one million data center satellites could require trillions of dollars in chip commitments and represents a major push toward deploying orbital computing infrastructure.",
+   "mode": "ai",
+   "topics": []
+  },
+  {
+   "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+   "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-01T21:21:29+00:00",
+   "what": "The bankrupt chatbot company Character.AI is putting data from 21 million US accounts up for auction, with an anonymous bidder offering $10 million.",
+   "how": "The data is being sold through bankruptcy proceedings, drawing objections from multiple state attorneys general regarding user privacy and the removal of protections.",
+   "why": "It matters because the data trove includes sensitive information such as conversations, location metadata, and internal risk scores from users including children, raising broad questions about how AI chatbot companies manage and protect user data.",
+   "mode": "ai",
+   "topics": [
+    "Regulation"
+   ]
+  },
   {
    "title": "Anthropic seemed poised to end privacy \u2014 then its research dropped",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
@@ -174,6 +259,63 @@
    ]
   },
   {
+   "title": "Building the next cognitive network",
+   "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+   "source": "MIT Technology Review",
+   "official": false,
+   "published": "2026-12-01T15:00:00+00:00",
+   "what": "Outshift by Cisco developed tools named ACCORD, CONCORD, and SCOPE, along with an open specification-driven environment called MAS-Lab, to address cognitive failures in multi-agent AI systems.",
+   "how": "The tools operate by establishing explicit intent contracts before agent actions, coordinating trade-offs during execution, and examining traces after work is complete to detect shared reasoning failures.",
+   "why": "It matters because multi-agent systems often suffer from silent cognitive failures where individual agents complete local tasks correctly while the group moves toward the wrong outcome.",
+   "mode": "ai",
+   "topics": []
+  },
+  {
+   "title": "Securing the enterprise with AI detection and response",
+   "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+   "source": "MIT Technology Review",
+   "official": false,
+   "published": "2026-12-01T13:00:00+00:00",
+   "what": "CrowdStrike highlighted the rise of computer-using AI agents that can access data, invoke tools, and act through user identities across operating systems.",
+   "how": "It works by using AI detection and response (AIDR) to discover AI, trace agent activity, enforce policy, and detect threats during execution using endpoint telemetry correlated with identity, SaaS, and cloud activity.",
+   "why": "It matters because AI agents introduce a fundamentally different risk model by turning a single user request into a chain of automated events that impact enterprise security.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Business",
+    "Research"
+   ]
+  },
+  {
+   "title": "Raising the stakes for enterprise networks with AI modernization",
+   "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+   "source": "MIT Technology Review",
+   "official": false,
+   "published": "2026-12-01T12:00:00+00:00",
+   "what": "Enterprise networks are facing severe strain and bandwidth bottlenecks as companies rush to deploy artificial intelligence and agentic AI.",
+   "how": "Agentic AI tasks generate an estimated 450% more network traffic than human tasks, and AI inference is shifting back to on-premises or near-premises infrastructure due to latency sensitivity.",
+   "why": "It matters because legacy underlay infrastructure struggles to handle AI's bandwidth and latency demands, requiring ongoing network modernization and new architectural approaches.",
+   "mode": "ai",
+   "topics": [
+    "Business"
+   ]
+  },
+  {
+   "title": "Anthropic\u2019s bombshell cryptography breakthrough is kind of fine, actually",
+   "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+   "source": "MIT Technology Review",
+   "official": false,
+   "published": "2026-12-01T10:25:16+00:00",
+   "what": "Anthropic published a breakthrough in lattice cryptography by discovering an algorithm that solves certain math problems underlying post-quantum standards faster than previously known methods for very large key sizes.",
+   "how": "It came about through AI accelerating cryptanalysis, though Anthropic states the attack requires galactic-scale computational power and large-scale quantum computation.",
+   "why": "Anthropic says the results lower long-term confidence in structured lattices, but the company and experts emphasize that the findings have no practical consequences for today's security systems and organizations should continue migrating to post-quantum cryptography.",
+   "mode": "ai",
+   "topics": [
+    "Security"
+   ]
+  },
+  {
    "title": "State of Open Source on Hugging Face: Fall 2026",
    "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
    "source": "Hugging Face",
@@ -230,6 +372,34 @@
    "topics": [
     "Models",
     "Research"
+   ]
+  },
+  {
+   "title": "AutoFA: Towards Targeted AI Improvement",
+   "url": "https://huggingface.co/blog/nvidia/autofa",
+   "source": "Hugging Face",
+   "official": true,
+   "published": "2026-11-30T13:56:10+00:00",
+   "what": "Nvidia announced AutoFA, a new open-source toolkit for failure analysis designed to move beyond aggregate scores and static taxonomies.",
+   "how": "AutoFA analyzes evaluation runs through top-down taxonomy classification using an agentic judge and bottom-up failure discovery via an auto research loop where a coding agent builds and evaluates Python detectors.",
+   "why": "Nvidia states that predefined categories obscure distinct underlying mechanisms, making it difficult to maintain a comprehensive taxonomy without continuous human oversight.",
+   "mode": "ai",
+   "topics": [
+    "Research"
+   ]
+  },
+  {
+   "title": "Edge AI in wonderland",
+   "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+   "source": "Hugging Face",
+   "official": true,
+   "published": "2026-11-30T11:16:32+00:00",
+   "what": "The author showcased edge AI capabilities, highlighting pre-optimized models like the Qwen3-TTS and Phonon-31M text-to-speech models running locally on devices.",
+   "how": "The models operate locally in real time on Arm CPUs and devices like the vivo X300 and Raspberry Pi 5 without needing an internet connection.",
+   "why": "The author states that edge AI ensures devices remain useful and intelligent even when connectivity is unreliable, slow, or non-existent.",
+   "mode": "ai",
+   "topics": [
+    "Models"
    ]
   },
   {
