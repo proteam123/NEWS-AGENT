@@ -1,22 +1,190 @@
 {
- "updated": "2026-12-02T04:32:26.848814+00:00",
+ "updated": "2026-12-03T02:25:57.419158+00:00",
  "sources": {
-  "MIT Technology Review": "ok",
   "TechCrunch": "ok",
-  "OpenAI": "ok",
-  "Hugging Face": "ok",
-  "Google AI": "ok",
   "The Verge": "ok",
-  "Google DeepMind": "ok"
+  "OpenAI": "ok",
+  "Google DeepMind": "failed: ParseError",
+  "MIT Technology Review": "ok",
+  "Hugging Face": "ok",
+  "Google AI": "ok"
  },
  "gemini_usage": {
   "calls": 2,
-  "prompt_tokens": 12724,
-  "candidates_tokens": 1599,
-  "total_tokens": 14323,
+  "prompt_tokens": 12486,
+  "candidates_tokens": 1336,
+  "total_tokens": 13822,
   "estimated_cost_usd": null
  },
  "items": [
+  {
+   "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+   "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-03T02:10:36+00:00",
+   "what": "OpenAI reversed its decision to cut off Cursor's access to its models following a new agreement with SpaceX.",
+   "how": "The companies reached a deal that keeps OpenAI models available in Grok Build (formerly Cursor) and expands access to Astra models with stronger use protections.",
+   "why": "OpenAI says the agreement puts stronger protections around how models and outputs are used alongside ongoing safeguard investments.",
+   "mode": "ai",
+   "topics": [
+    "Models"
+   ]
+  },
+  {
+   "title": "Bernie Sanders declares AI a \u2018national emergency\u2019 and calls upon Congress to \u2018prevent a catastrophe for humanity\u2019",
+   "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-02T20:46:53+00:00",
+   "what": "Senator Bernie Sanders declared AI a national emergency and called on Congress to pass legislation pausing advanced AI and banning superintelligence.",
+   "how": "Sanders made the declaration during a Senate speech where he cited warnings from AI pioneers and researchers.",
+   "why": "Sanders states that leading experts warn AI could potentially wipe out humanity and that Congress is allowing it to be developed without basic safeguards.",
+   "mode": "ai",
+   "topics": [
+    "Regulation"
+   ]
+  },
+  {
+   "title": "The demand for frontier intelligence",
+   "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+   "source": "OpenAI",
+   "official": true,
+   "published": "2026-12-02T20:00:00+00:00",
+   "what": "OpenAI published a research report analyzing how businesses use OpenAI's frontier reasoning models.",
+   "how": "OpenAI studied changes in business user behavior around the release of three new AI model families (GPT-5.5, GPT-5.6, and GPT-6) across technical and non-technical departments.",
+   "why": "According to OpenAI, studying new capabilities alongside how people use them helps understand how demand for frontier intelligence evolves at work.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Business",
+    "Research"
+   ]
+  },
+  {
+   "title": "How Leave a Nest\u2019s CIO caught an outdated slide with his dot",
+   "url": "https://openai.com/business/customer-stories/leave-a-nest",
+   "source": "OpenAI",
+   "official": true,
+   "published": "2026-12-02T20:00:00+00:00",
+   "what": "Leave a Nest's CIO George Yoshida shared how he uses OpenAI's dots (AI agents) and Codex in his daily work.",
+   "how": "Yoshida connected his dot to Slack, Gmail, Google Calendar, and Salesforce, allowing the AI to monitor tasks, flag outdated presentation slides, and manage ChatGPT usage limits in Slack.",
+   "why": "Yoshida states that their productivity depends on how much time people can spend creating new knowledge, and dots help handle recurring questions so teams can focus on new answers.",
+   "mode": "ai",
+   "topics": []
+  },
+  {
+   "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+   "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-02T19:29:16+00:00",
+   "what": "Perplexity fended off an autonomous AI-powered cyberattack that attempted to steal tokens and gain access to its Amazon Bedrock account.",
+   "how": "The attacker used an open-source harness called Cairn, and Perplexity located a publicly exposed command-and-control server directing the attack.",
+   "why": "Not stated in the source.",
+   "mode": "ai",
+   "topics": []
+  },
+  {
+   "title": "Google says its new Gemini 4 voice model is faster \u2014 and can speak before you do",
+   "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-02T19:01:43+00:00",
+   "what": "Google announced the launch of Gemini 4 Live, featuring faster response times, a proactive video option, and updated translation capabilities.",
+   "how": "It uses a proactive video option to analyze live camera feeds and allows developers to adjust thinking levels and choose from preset voices.",
+   "why": "Google says the updates help build real-time assistants that can step in at the right moment and reduce translation wait times.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Image & Video",
+    "Research"
+   ]
+  },
+  {
+   "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+   "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-02T17:02:00+00:00",
+   "what": "Sonar CEO Tariq Shaukat highlighted that AI software factories still require human help and rigorous verification processes.",
+   "how": "By analyzing how AI coding agents vary in finding issues across codebases and explaining how expertise must be encoded into harnesses.",
+   "why": "Shaukat states that while code is abundant, confidence in AI-generated code is scarce and verifying sprawling codebases requires human judgment.",
+   "mode": "ai",
+   "topics": []
+  },
+  {
+   "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+   "url": "https://huggingface.co/blog/allenai/molmoweb2",
+   "source": "Hugging Face",
+   "official": true,
+   "published": "2026-12-02T15:59:23+00:00",
+   "what": "MolmoWeb 2 was introduced as a new family of visual web agents that handle long-horizon browsing tasks.",
+   "how": "MolmoWeb 2 builds on the multimodal Qwen3.5 model using two stages of supervised training and reinforcement learning on live websites to improve task execution and safety refusals.",
+   "why": "The release aims to make the development of visual web agents more open, providing researchers and developers with training recipes, model weights, and code.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Research",
+    "Security"
+   ]
+  },
+  {
+   "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+   "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+   "source": "Hugging Face",
+   "official": true,
+   "published": "2026-12-02T15:06:47+00:00",
+   "what": "A multilingual extension of EVA-Bench called EVA-Multilingual was released, evaluating voice agents across nine languages.",
+   "how": "The benchmark covers 213 enterprise scenarios in English and eight other languages by localizing scenario data and adding language-aware judge guidance to metrics.",
+   "why": "Enterprise voice agents frequently serve callers in many languages and face challenges like entity recognition and grammatical agreement that English-only evaluations cannot measure.",
+   "mode": "ai",
+   "topics": [
+    "Business",
+    "Research"
+   ]
+  },
+  {
+   "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+   "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+   "source": "OpenAI",
+   "official": true,
+   "published": "2026-12-02T01:05:00+00:00",
+   "what": "OpenAI and Salesforce expanded their partnership to integrate Salesforce workflows into ChatGPT and dots, and to make ChatGPT Enterprise and Codex available to Salesforce developers and knowledge workers.",
+   "how": "Salesforce integrated an enhanced plugin supporting Marketing Cloud, Revenue Cloud, and Sales Cloud workflows, while OpenAI incorporated features like GPT-Live for voice capabilities.",
+   "why": "According to OpenAI, teams that use Salesforce can spend less time pulling together customer information and more time responding to customer needs without replacing existing processes.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Business"
+   ]
+  },
+  {
+   "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+   "url": "https://openai.com/business/customer-stories/godaddy",
+   "source": "OpenAI",
+   "official": true,
+   "published": "2026-12-02T00:00:00+00:00",
+   "what": "GoDaddy integrated OpenAI Daybreak into its security operations to automate penetration testing and code reviews.",
+   "how": "GoDaddy uses Daybreak Blue for code review and vulnerability triage and Daybreak Red for red teaming within an automated penetration-testing platform.",
+   "why": "GoDaddy states that engineers produce code and products at a pace manual security teams cannot match, and AI helps sustain delivery speed without increasing security risks.",
+   "mode": "ai",
+   "topics": [
+    "Security"
+   ]
+  },
+  {
+   "title": "Voice Code Bench joins the Open ASR Leaderboard",
+   "url": "https://huggingface.co/blog/voice-code-bench",
+   "source": "Hugging Face",
+   "official": true,
+   "published": "2026-12-02T00:00:00+00:00",
+   "what": "Voice Code Bench was added to Hugging Face\u2019s Open ASR Leaderboard to measure transcription errors for critical entities.",
+   "how": "It uses a pinned checkpoint of Qwen3.8-27B as a judge to evaluate 300 human-recorded English workplace clips containing 1,482 annotated values.",
+   "why": "Downstream systems need exact values for critical entities like email addresses and measurements, and traditional word error rates treat every word as equal.",
+   "mode": "ai",
+   "topics": []
+  },
   {
    "title": "The unfolding Jensen Huang scandal: a timeline",
    "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
