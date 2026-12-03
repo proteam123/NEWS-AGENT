@@ -1,22 +1,37 @@
 {
- "updated": "2026-12-03T02:25:57.419158+00:00",
+ "updated": "2026-12-03T09:05:28.688248+00:00",
  "sources": {
-  "TechCrunch": "ok",
   "The Verge": "ok",
+  "MIT Technology Review": "ok",
+  "TechCrunch": "ok",
   "OpenAI": "ok",
   "Google DeepMind": "failed: ParseError",
-  "MIT Technology Review": "ok",
   "Hugging Face": "ok",
   "Google AI": "ok"
  },
  "gemini_usage": {
   "calls": 2,
-  "prompt_tokens": 12486,
-  "candidates_tokens": 1336,
-  "total_tokens": 13822,
+  "prompt_tokens": 9324,
+  "candidates_tokens": 927,
+  "total_tokens": 10251,
   "estimated_cost_usd": null
  },
  "items": [
+  {
+   "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+   "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+   "source": "Hugging Face",
+   "official": true,
+   "published": "2026-12-03T05:01:31+00:00",
+   "what": "Tether AI Research announced VisionPsy2, a new family of lightweight, on-device multimodal models including VisionPsy2-850M and VisionPsy2-490M.",
+   "how": "The models are built on an enhanced post-training and failure-analysis pipeline combined with principled geometric depth and vocabulary pruning.",
+   "why": "Tether AI Research states that the models solve performance and overheating issues on edge devices while processing sensitive data locally without cloud uploads.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Research"
+   ]
+  },
   {
    "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
    "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
@@ -114,6 +129,34 @@
    "topics": []
   },
   {
+   "title": "Nvidia CEO Jensen Huang\u2019s hearing in a word: Yikes",
+   "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-02T16:55:23+00:00",
+   "what": "Nvidia CEO Jensen Huang testified behind closed doors before House lawmakers regarding chip diversion to China, his relationship with Alice Huang, and export compliance.",
+   "how": "Not stated in the source.",
+   "why": "According to U.S. officials cited, the investigation aims to determine how many advanced chips China obtained and how national security was impacted.",
+   "mode": "ai",
+   "topics": [
+    "Security"
+   ]
+  },
+  {
+   "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+   "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-02T16:00:00+00:00",
+   "what": "Instagram announced changes to designate realistic AI-generated content and restrict the reach of such content when it lacks proper disclosure.",
+   "how": "Instagram notifies creators before publication if files contain industry-standard AI signals and allows them to restore recommendation eligibility by adding a disclosure or requesting a review.",
+   "why": "The platform notes that AI-generated images are becoming harder to distinguish from real photos, raising questions about online authenticity.",
+   "mode": "ai",
+   "topics": [
+    "Image & Video"
+   ]
+  },
+  {
    "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
    "url": "https://huggingface.co/blog/allenai/molmoweb2",
    "source": "Hugging Face",
@@ -145,6 +188,48 @@
    ]
   },
   {
+   "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+   "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-02T14:35:00+00:00",
+   "what": "OpenAI announced that ChatGPT Plus subscribers can now use its Dots agent, which includes a virtual computer to fetch and execute tasks using context from previous conversations and over 10,000 plug-ins.",
+   "how": "Dots uses a virtual computer, context from previous conversations with ChatGPT and Codex, and more than 10,000 plug-ins like Slack, Google Drive, and Gmail to perform tasks on behalf of the user.",
+   "why": "It matters because Dots can automate everyday tasks for users\u2014such as booking tables, ordering groceries, drafting emails, and monitoring updates\u2014while expanding OpenAI's mobile experience and features.",
+   "mode": "ai",
+   "topics": []
+  },
+  {
+   "title": "AWS is making Anthropic Claude available on-premises for the first time",
+   "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-02T14:00:00+00:00",
+   "what": "Amazon Web Services and Anthropic announced that enterprise customers can run Anthropic's Claude in their own data centers for the first time.",
+   "how": "The offering is made available through AWS's AI Factories service and Bedrock, utilizing a new version of Amazon's Nitro v7 hardware that isolates workloads to keep enterprise data inaccessible to Amazon and Anthropic.",
+   "why": "It matters because it allows highly regulated and secure organizations to access Claude directly within their own infrastructure without sharing physical infrastructure or data for model training.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Business",
+    "Research"
+   ]
+  },
+  {
+   "title": "Joint statement on transition to post-quantum cryptography",
+   "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+   "source": "OpenAI",
+   "official": true,
+   "published": "2026-12-02T08:00:00+00:00",
+   "what": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle issued a joint statement supporting the transition to post-quantum cryptography.",
+   "how": "The companies are working to support organizations and governments in implementing NIST Post-Quantum Cryptography standards across the internet.",
+   "why": "Not stated in the source.",
+   "mode": "ai",
+   "topics": [
+    "Regulation"
+   ]
+  },
+  {
    "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
    "url": "https://openai.com/index/expanding-our-salesforce-partnership",
    "source": "OpenAI",
@@ -156,6 +241,34 @@
    "mode": "ai",
    "topics": [
     "Models",
+    "Business"
+   ]
+  },
+  {
+   "title": "Momentic builds software tests that adapt as products change",
+   "url": "https://openai.com/business/customer-stories/momentic",
+   "source": "OpenAI",
+   "official": true,
+   "published": "2026-12-02T00:00:00+00:00",
+   "what": "Momentic updated its software testing platform with self-maintaining test suites and an AI QA engineer named Mo powered by OpenAI models.",
+   "how": "Momentic uses AI agents\u2014such as AI Action, failure categorization, and autohealing agents\u2014to plan test cases, run browser automation, and update tests when interfaces change.",
+   "why": "Traditional testing scripts break when product interfaces change, whereas Momentic's approach shifts from selector-based automation to intent-based verification to reduce maintenance burdens for engineers.",
+   "mode": "ai",
+   "topics": [
+    "Models"
+   ]
+  },
+  {
+   "title": "Bringing dots to more people in ChatGPT",
+   "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+   "source": "OpenAI",
+   "official": true,
+   "published": "2026-12-02T00:00:00+00:00",
+   "what": "ChatGPT expanded the availability of proactive personal assistants called \"dots\" globally across Plus, Pro, Business Standard, and Business Premium plans, enabling them by default on ChatGPT Enterprise.",
+   "how": "Not stated in the source.",
+   "why": "They take on ongoing responsibilities like saving money, monitoring recurring bills, tracking deals, and managing schedules so users can focus on what matters.",
+   "mode": "ai",
+   "topics": [
     "Business"
    ]
   },
