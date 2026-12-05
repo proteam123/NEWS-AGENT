@@ -1,22 +1,50 @@
 {
- "updated": "2026-12-05T12:02:26.513076+00:00",
+ "updated": "2026-12-05T16:24:21.137201+00:00",
  "sources": {
   "The Verge": "ok",
-  "MIT Technology Review": "ok",
   "TechCrunch": "ok",
-  "Google DeepMind": "ok",
+  "MIT Technology Review": "ok",
   "OpenAI": "ok",
-  "Hugging Face": "ok",
-  "Google AI": "ok"
+  "Google AI": "ok",
+  "Google DeepMind": "ok",
+  "Hugging Face": "ok"
  },
  "gemini_usage": {
-  "calls": 2,
-  "prompt_tokens": 8877,
-  "candidates_tokens": 1000,
-  "total_tokens": 9877,
+  "calls": 1,
+  "prompt_tokens": 5580,
+  "candidates_tokens": 428,
+  "total_tokens": 6008,
   "estimated_cost_usd": null
  },
  "items": [
+  {
+   "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+   "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-05T15:00:00+00:00",
+   "what": "Odyssey CEO Oliver Cameron discussed the development of world models to control robots and physical AI during an interview at the AWS re:Invent conference.",
+   "how": "According to Oliver Cameron, world models are trained on vast amounts of video data to build a general physical intelligence, diverging from traditional narrow robotics and self-driving systems.",
+   "why": "Oliver Cameron says that world models could unlock a robotic explosion by providing a broad understanding of the world that can be applied to any physical embodiment like cars, robots, or drones.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Robotics",
+    "Image & Video"
+   ]
+  },
+  {
+   "title": "A great new app for saving almost anything",
+   "url": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-05T13:00:00+00:00",
+   "what": "Carrot Weather shipped a new feature called Almanac that lets users view past weather reports.",
+   "how": "Not stated in the source.",
+   "why": "David Pierce describes it as his favorite new look-back feature and a cool way to remember past locations and weather conditions.",
+   "mode": "ai",
+   "topics": []
+  },
   {
    "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
    "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
@@ -85,6 +113,22 @@
    "topics": [
     "Models",
     "Research",
+    "Security"
+   ]
+  },
+  {
+   "title": "Jensen Huang\u2019s testimony has made Nvidia\u2019s mess a lot bigger",
+   "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-04T18:52:15+00:00",
+   "what": "Nvidia CEO Jensen Huang testified before Congress regarding issues such as chip exports to China, revenue reporting, and his security clearance.",
+   "how": "Not stated in the source.",
+   "why": "The testimony failed at containment and left lawmakers with new questions to investigate, leading to further scrutiny and potential hearings through 2027.",
+   "mode": "ai",
+   "topics": [
+    "Regulation",
+    "Business",
     "Security"
    ]
   },
@@ -380,6 +424,21 @@
    "why": "It matters because Megaspeed is at the center of an investigation into whether chips were diverted to China, and U.S. officials believe a former Megaspeed executive involved with Huang is a Chinese spy.",
    "mode": "ai",
    "topics": []
+  },
+  {
+   "title": "Aikido quadruples its valuation to $4B, becoming Europe\u2019s most valuable cybersecurity startup",
+   "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-03T16:27:49+00:00",
+   "what": "Aikido Security announced it raised $370 million in a Series C funding round, bringing its valuation to $4 billion and making it Europe's most valuable cybersecurity startup.",
+   "how": "The company offers a unified platform that uses AI to automate vulnerability detection, testing, and remediation across code, cloud infrastructure, and applications.",
+   "why": "Aikido says its approach replaces multiple stand-alone tools and addresses the need for faster remediation as AI makes software vulnerabilities easier for both developers and attackers to find.",
+   "mode": "ai",
+   "topics": [
+    "Business",
+    "Security"
+   ]
   },
   {
    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
