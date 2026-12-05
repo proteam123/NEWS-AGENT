@@ -1,22 +1,122 @@
 {
- "updated": "2026-12-04T15:58:54.322090+00:00",
+ "updated": "2026-12-05T12:02:26.513076+00:00",
  "sources": {
-  "TechCrunch": "ok",
   "The Verge": "ok",
   "MIT Technology Review": "ok",
-  "Hugging Face": "ok",
-  "OpenAI": "ok",
+  "TechCrunch": "ok",
   "Google DeepMind": "ok",
+  "OpenAI": "ok",
+  "Hugging Face": "ok",
   "Google AI": "ok"
  },
  "gemini_usage": {
   "calls": 2,
-  "prompt_tokens": 8454,
-  "candidates_tokens": 911,
-  "total_tokens": 9365,
+  "prompt_tokens": 8877,
+  "candidates_tokens": 1000,
+  "total_tokens": 9877,
   "estimated_cost_usd": null
  },
  "items": [
+  {
+   "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+   "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-05T01:29:08+00:00",
+   "what": "Nvidia filed a notification of a late 10-Q filing with the SEC, disclosing internal investigations into its senior management and potential export control violations.",
+   "how": "Nvidia CFO Colette Kress filed the late notice as the company's board investigates CEO Jensen Huang's past relationship and former head of sales Ajay Puri, along with material weaknesses in internal financial controls.",
+   "why": "The notice reveals that senior management failed to set an appropriate tone at the top, raising the prospect of legal violations and prompting a re-evaluation of financial disclosures and shipments.",
+   "mode": "ai",
+   "topics": []
+  },
+  {
+   "title": "OpenAI\u2019s annualized revenue reportedly hovers at $50B",
+   "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-05T00:14:47+00:00",
+   "what": "Sources reported that OpenAI reached about $50 billion in annualized revenue by the end of November, while the company also highlighted ad revenue milestones.",
+   "how": "OpenAI offered new model versions, experienced a billing mistake that discounted usage, and generated ad revenue on free and lowest-tier subscription plans.",
+   "why": "The revenue data and CFO Sarah Friar's comments illustrate the company's financial growth and strategies, though future disclosures are expected to show substantial debt and data center commitments.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Business",
+    "Research"
+   ]
+  },
+  {
+   "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+   "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-04T23:32:35+00:00",
+   "what": "Chamberlain Group announced an overhaul to its Terms of Service effective January 6th, 2027, granting itself permanent rights to user data and video content.",
+   "how": "The updated terms give Chamberlain a perpetual, irrevocable, and sublicensable license to store, process, and use content for purposes such as operating services and training AI models for new features.",
+   "why": "Not stated in the source.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Image & Video"
+   ]
+  },
+  {
+   "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+   "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-04T22:07:35+00:00",
+   "what": "TSMC announced an additional $100 billion investment into its massive chip-making campus in Arizona during a groundbreaking ceremony for its fifth factory.",
+   "how": "The company expanded its manufacturing footprint in Phoenix, building upon its previous investments to create an advanced ecosystem in the U.S.",
+   "why": "TSMC CEO C.C. Wei noted that the investment was made because everyone desires and wants more chips.",
+   "mode": "ai",
+   "topics": []
+  },
+  {
+   "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+   "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-04T21:02:42+00:00",
+   "what": "An independent safety evaluator chosen by OpenAI, Apollo Research, stated that the frontier lab is not living up to its promises of access during a pilot program.",
+   "how": "Apollo Research stated that OpenAI interpreted the full scope of their assessment to be limited to one part of one model's training, while OpenAI executives and supporters argued that evaluators received extensive access including the entire RL training lineage of the GPT-next frontier model.",
+   "why": "Outside experts and the non-profit AI safety group Nightingale say that this limited access will leave safety organizations unable to credibly evaluate whether OpenAI's models are aligned with their developers and whether they can subvert user intentions.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Research",
+    "Security"
+   ]
+  },
+  {
+   "title": "Trump is flip-flopping on Jensen Huang \u2014 or is he?",
+   "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-04T18:45:03+00:00",
+   "what": "President Donald Trump expressed continued support for Nvidia CEO Jensen Huang following Huang's grilling before the Senate Banking Committee.",
+   "how": "Trump told reporters he believed there was nothing criminal in Huang's testimony and indicated satisfaction with what he heard, despite previously stating that Republicans should do whatever they want to feel comfortable questioning Huang.",
+   "why": "Trump stated that he wants Huang on his team and recognizes that his own fortune and political interests are closely tied to Nvidia's financial health and market influence.",
+   "mode": "ai",
+   "topics": [
+    "Health"
+   ]
+  },
+  {
+   "title": "Expanding AI access for California\u2019s public servants",
+   "url": "https://openai.com/index/expanding-ai-access-california-government",
+   "source": "OpenAI",
+   "official": true,
+   "published": "2026-12-04T16:00:00+00:00",
+   "what": "OpenAI announced a partnership with the State of California to make OpenAI's AI tools available to state and local government employees.",
+   "how": "Eligible agencies can use ChatGPT Enterprise with no monthly platform fee per user, a 50% discount on usage, and no minimum seat count or spending commitment.",
+   "why": "OpenAI says the tools will help public servants spend less time on administrative tasks and deliver improved, faster services to Californians.",
+   "mode": "ai",
+   "topics": [
+    "Regulation",
+    "Business"
+   ]
+  },
   {
    "title": "Ash: a leading Physical AI model built for the edge",
    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
@@ -104,6 +204,18 @@
    "topics": [
     "Regulation"
    ]
+  },
+  {
+   "title": "Sierra completes 3 months of work in 2 days with Codex",
+   "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+   "source": "OpenAI",
+   "official": true,
+   "published": "2026-12-04T00:00:00+00:00",
+   "what": "Sierra built and scaled an internal AI platform named Pinecone using Codex.",
+   "how": "The team connected Pinecone to Codex's agent harness via the Codex app server to manage tools, MCP connections, and skills, which allowed Codex to generate pull requests in parallel and verify them using browser tools.",
+   "why": "Sierra says Codex helped the team complete a major role-based access-control overhaul in two days instead of an estimated three months, transforming how employees work.",
+   "mode": "ai",
+   "topics": []
   },
   {
    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
