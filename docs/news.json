@@ -1,22 +1,80 @@
 {
- "updated": "2026-12-05T16:24:21.137201+00:00",
+ "updated": "2026-12-06T11:59:42.000802+00:00",
  "sources": {
-  "The Verge": "ok",
-  "TechCrunch": "ok",
   "MIT Technology Review": "ok",
   "OpenAI": "ok",
+  "TechCrunch": "ok",
+  "The Verge": "ok",
   "Google AI": "ok",
   "Google DeepMind": "ok",
   "Hugging Face": "ok"
  },
  "gemini_usage": {
   "calls": 1,
-  "prompt_tokens": 5580,
-  "candidates_tokens": 428,
-  "total_tokens": 6008,
+  "prompt_tokens": 4950,
+  "candidates_tokens": 526,
+  "total_tokens": 5476,
   "estimated_cost_usd": null
  },
  "items": [
+  {
+   "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities \u2018aren\u2019t an immediate threat\u2019",
+   "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-05T20:22:40+00:00",
+   "what": "OpenAI and Anthropic released a joint statement addressing newfound cryptography vulnerabilities discovered by their researchers.",
+   "how": "Researchers at both companies separately found mathematical weaknesses in internet cryptography while testing models. The companies restricted access to these findings, tightened model security, and are working with the US government to accelerate the transition to post-quantum cryptography.",
+   "why": "The companies state that the vulnerabilities are not an immediate threat to the public and that finding weaknesses early provides defenders time to act against adversaries.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research",
+    "Security"
+   ]
+  },
+  {
+   "title": "OpenAI and Anthropic found \u2018weaknesses\u2019 in internet cryptography",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-05T19:49:32+00:00",
+   "what": "OpenAI and Anthropic released a joint statement revealing that they separately identified mathematical weaknesses in internet cryptography.",
+   "how": "Researchers found the flaws while testing unreleased models, immediately disclosed them to the US government, and are now accelerating their own migration to post-quantum cryptography standards to the first half of 2027.",
+   "why": "The companies state that finding weaknesses early gives defenders time to act and that systems earn trust by surviving repeated attempts to break them.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Regulation"
+   ]
+  },
+  {
+   "title": "YouTube says it\u2019s cutting off \u2018fully AI\u2019 tracks from subscription payouts",
+   "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-05T18:51:03+00:00",
+   "what": "YouTube announced it is excluding 'fully AI' tracks from subscription revenue payouts to artists.",
+   "how": "The platform is introducing a tool for artists to scan for and request the removal of AI voice simulations, and will continue to prioritize human-made music in its recommendations.",
+   "why": "YouTube states that subscription revenue paid by fans should benefit the people who actually make the music, aiming to protect human musicians from AI's impact.",
+   "mode": "ai",
+   "topics": [
+    "Business"
+   ]
+  },
+  {
+   "title": "Jensen Huang does not recall",
+   "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-05T16:45:11+00:00",
+   "what": "Not stated in the source.",
+   "how": "Not stated in the source.",
+   "why": "Not stated in the source.",
+   "mode": "ai",
+   "topics": []
+  },
   {
    "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
    "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
@@ -44,6 +102,21 @@
    "why": "David Pierce describes it as his favorite new look-back feature and a cool way to remember past locations and weather conditions.",
    "mode": "ai",
    "topics": []
+  },
+  {
+   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "source": "OpenAI",
+   "official": true,
+   "published": "2026-12-05T09:00:00+00:00",
+   "what": "Researchers at OpenAI and Anthropic separately discovered underlying mathematical weaknesses in internet cryptography while testing unreleased models.",
+   "how": "The companies tested unreleased AI models which allowed them to uncover longstanding flaws in the mathematics protecting the internet. They reported these findings to the US government and are accelerating their own system migrations to post-quantum cryptography.",
+   "why": "OpenAI and Anthropic state that finding weaknesses early gives defenders time to act, and systems earn trust by surviving repeated attempts to break them.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Regulation"
+   ]
   },
   {
    "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
