@@ -1,22 +1,133 @@
 {
- "updated": "2026-12-07T13:35:24.850457+00:00",
+ "updated": "2026-12-07T20:48:08.592597+00:00",
  "sources": {
-  "MIT Technology Review": "ok",
-  "Hugging Face": "ok",
-  "The Verge": "ok",
-  "OpenAI": "ok",
   "TechCrunch": "ok",
+  "MIT Technology Review": "ok",
+  "OpenAI": "ok",
+  "The Verge": "ok",
+  "Hugging Face": "ok",
   "Google AI": "ok",
   "Google DeepMind": "failed: ParseError"
  },
  "gemini_usage": {
   "calls": 2,
-  "prompt_tokens": 7969,
-  "candidates_tokens": 888,
-  "total_tokens": 8857,
+  "prompt_tokens": 9796,
+  "candidates_tokens": 1175,
+  "total_tokens": 10971,
   "estimated_cost_usd": null
  },
  "items": [
+  {
+   "title": "Suno wants to redefine what counts as AI-generated music with new label",
+   "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-07T20:00:00+00:00",
+   "what": "Music creation platform Suno announced plans to introduce a new label and a feature called 'Linear Notes' to distinguish between songs generated entirely by AI through a single prompt and those created with some human involvement.",
+   "how": "Suno applies the label based on whether a track is created using multiple prompts or custom modes that define lyrics, style, title, and vocal traits, and provides reader-only links for verification.",
+   "why": "Suno says this disclosure helps platforms and fans know when a song was made with very little human input while protecting artists' privacy and choices as streaming services revisit their rules around AI music.",
+   "mode": "ai",
+   "topics": [
+    "Regulation"
+   ]
+  },
+  {
+   "title": "AI\u2019s cryptography scare exposed a communication problem that isn\u2019t going away",
+   "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+   "source": "MIT Technology Review",
+   "official": false,
+   "published": "2026-12-07T18:28:21+00:00",
+   "what": "Anthropic, OpenAI, and other tech companies and cybersecurity agencies warned about AI breakthroughs related to cryptography, leading companies to accelerate their targets for switching to stronger encryption.",
+   "how": "Researchers used AI models like Claude to find theoretical weaknesses in underlying mathematical cryptography, prompting joint industry recommendations and security warnings.",
+   "why": "While companies state the weaknesses have always existed and do not pose an immediate public threat, the discoveries highlight the rapid pace of AI capabilities and the need for cryptographic resilience against future quantum computers.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Security"
+   ]
+  },
+  {
+   "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-07T18:26:12+00:00",
+   "what": "OpenAI, Nvidia, Microsoft, and Notion backed a new initiative to connect AI agents across platforms using 'Interoperable Context' standards.",
+   "how": "The companies committed to adopting existing AI interoperability standards and developing new ones together as AI evolves.",
+   "why": "The group argues that making an agent's skills and knowledge interoperable gives users more choice and lets individuals and businesses adopt new AI agents without having to re-teach them.",
+   "mode": "ai",
+   "topics": []
+  },
+  {
+   "title": "Join Google and Kaggle\u2019s new AI Evaluation Intensive",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+   "source": "Google AI",
+   "official": true,
+   "published": "2026-12-07T18:00:00+00:00",
+   "what": "Google and Kaggle announced the launch of a free 5-Day AI Evaluation Intensive course running from January 25 to 29, 2027.",
+   "how": "The platform-neutral course is designed by Google researchers and engineers and features daily written guides, podcasts, hands-on practice, case studies of real Kaggle benchmarks, and live video sessions.",
+   "why": "Google says the training helps developers build rigorous, repeatable tests to measure real agent performance, evaluate AI agents across any framework, and catch mistakes before users see them.",
+   "mode": "ai",
+   "topics": [
+    "Image & Video"
+   ]
+  },
+  {
+   "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+   "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-07T15:47:33+00:00",
+   "what": "OpenAI asked federal courts to dismiss lawsuits stemming from the Tumbler Ridge school shooting after a judge ruled that portions of the shooter's ChatGPT logs can be made public.",
+   "how": "OpenAI submitted newly unredacted court filings arguing that it had no legal duty to alert law enforcement to the user's interactions or criminal acts and cannot be held legally responsible for user actions.",
+   "why": "OpenAI stated in its defense that ChatGPT refused to engage with violent prompts more than 1,800 times, recommended professional help over 500 times, and that the company had no special duty to warn like a psychotherapist.",
+   "mode": "ai",
+   "topics": [
+    "Regulation"
+   ]
+  },
+  {
+   "title": "The $3.5 trillion SpaceX-Tesla megamerger is dead before it even really started",
+   "url": "https://www.theverge.com/transportation/1051196/tesla-spacex-merger-ends-elon-musk-conflict",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-07T15:44:09+00:00",
+   "what": "Tesla and SpaceX announced that talks to merge the two companies have officially ended.",
+   "how": "Special committees from both companies negotiated terms but failed to reach an agreement, leading to the dissolution of the Tesla committee and termination of talks.",
+   "why": "The deal fell through because the companies could not agree on valuations and terms, with Tesla and SpaceX investors unable to justify the price or navigate massive ownership hurdles.",
+   "mode": "ai",
+   "topics": []
+  },
+  {
+   "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+   "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-07T14:09:15+00:00",
+   "what": "Tesla said that its potential merger with SpaceX has been called off.",
+   "how": "Tesla stated in a regulatory filing that special committees set up in October to navigate the merger were unable to reach an agreement on terms, including valuation, and have dissolved.",
+   "why": "Tesla says the talks failed due to disagreements over valuations, and the merger would have reportedly forced Tesla to sell its China operations due to SpaceX's U.S. government defense contracts.",
+   "mode": "ai",
+   "topics": [
+    "Regulation",
+    "Business"
+   ]
+  },
+  {
+   "title": "Cohere updates its open source transcription model, launches a nano version",
+   "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-07T14:00:00+00:00",
+   "what": "Cohere launched Transcribe 2, an updated version of its open-source transcription model, along with a new Nano version.",
+   "how": "The company maintained a 2-billion-parameter size for Transcribe 2 while introducing a 450-million-parameter Nano version that can run on consumer devices.",
+   "why": "Cohere says Transcribe 2 achieves a lower word error rate than its predecessor, gains new features like word-level timestamps and automatic language detection, and ranks as the highest open model on HuggingFace's leaderboard.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Research"
+   ]
+  },
   {
    "title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
    "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
@@ -58,6 +169,20 @@
     "Models",
     "Research",
     "Security"
+   ]
+  },
+  {
+   "title": "Harness Adapters for All, Now!",
+   "url": "https://huggingface.co/blog/harness-adapters-for-all",
+   "source": "Hugging Face",
+   "official": true,
+   "published": "2026-12-07T00:00:00+00:00",
+   "what": "Community members and researchers are training harness adapters\u2014small sets of LoRA weights added to language models\u2014to help open-weight models work more efficiently with specific tools and harnesses.",
+   "how": "Using setups like TRL's asynchronous GRPO trainer, the harness runs tasks in a sandbox, a proxy records generated tokens, and a verifier grades results while updating only the LoRA weights.",
+   "why": "Harness adapters improve performance in specific domains, help models use tool loops more efficiently, and reduce required output tokens and tool calls.",
+   "mode": "ai",
+   "topics": [
+    "Models"
    ]
   },
   {
