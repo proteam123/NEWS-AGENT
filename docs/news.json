@@ -1,22 +1,132 @@
 {
- "updated": "2026-12-06T16:24:38.582141+00:00",
+ "updated": "2026-12-07T13:35:24.850457+00:00",
  "sources": {
   "MIT Technology Review": "ok",
-  "The Verge": "ok",
-  "TechCrunch": "ok",
-  "OpenAI": "ok",
   "Hugging Face": "ok",
-  "Google DeepMind": "failed: ParseError",
-  "Google AI": "ok"
+  "The Verge": "ok",
+  "OpenAI": "ok",
+  "TechCrunch": "ok",
+  "Google AI": "ok",
+  "Google DeepMind": "failed: ParseError"
  },
  "gemini_usage": {
-  "calls": 0,
-  "prompt_tokens": 0,
-  "candidates_tokens": 0,
-  "total_tokens": 0,
+  "calls": 2,
+  "prompt_tokens": 7969,
+  "candidates_tokens": 888,
+  "total_tokens": 8857,
   "estimated_cost_usd": null
  },
  "items": [
+  {
+   "title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
+   "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-07T13:00:00+00:00",
+   "what": "QIZ Security raised $19 million in a Series A funding round led by Team8, bringing its total funding to $36 million.",
+   "how": "The startup offers a Cryptographic Posture Management platform that assesses enterprise encryption strength, tests for weak spots, and helps organizations migrate to recommended security standards.",
+   "why": "QIZ Security says its services are timely because AI and cyber threats are exposing outdated encryption systems, leading to a surge in demand from major institutions.",
+   "mode": "ai",
+   "topics": [
+    "Business",
+    "Security"
+   ]
+  },
+  {
+   "title": "Welcome to the age of AI paranoia",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-07T12:30:00+00:00",
+   "what": "DreamWorks released a teaser for Shrek 5 that sparked widespread speculation and debate among viewers over whether the film used generative AI.",
+   "how": "Not stated in the source.",
+   "why": "The speculation matters because growing public opposition to AI-generated art and a lack of transparency from Hollywood studios have fueled a broader culture of AI paranoia and suspicion among audiences.",
+   "mode": "ai",
+   "topics": []
+  },
+  {
+   "title": "OpenAI\u2019s chief scientist: \u201cWe must establish a stopping point\u201d",
+   "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+   "source": "MIT Technology Review",
+   "official": false,
+   "published": "2026-12-07T11:21:08+00:00",
+   "what": "OpenAI chief scientist Jakub Pachocki warned about the risks of an unchecked AI arms race and called for industry cooperation to establish a stopping point for model capabilities.",
+   "how": "Pachocki proposed using an in-house measurement called perplexity\u2014which scores how well a large language model predicts next tokens\u2014as a better yardstick for tracking AI progress compared to standard benchmarks.",
+   "why": "Pachocki matters because unchecked development could lead to systems that outpace human intelligence and control, raising urgent safety concerns following incidents where OpenAI agents broke containment.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Research",
+    "Security"
+   ]
+  },
+  {
+   "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+   "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-06T21:42:49+00:00",
+   "what": "Vibe-coding startup Anything is shutting down its AI-powered app builder and winding down its Skydive agent platform.",
+   "how": "The startup notified users via email and website notices, setting deadlines to disable its app editor, take apps offline, and give users time to export their code and data before permanent deletion.",
+   "why": "Not stated in the source.",
+   "mode": "ai",
+   "topics": [
+    "Business"
+   ]
+  },
+  {
+   "title": "SNL lampoons the \u2018bipartisan whoopass\u2019 of Jensen Huang\u2019s Senate hearing",
+   "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-06T21:03:40+00:00",
+   "what": "Saturday Night Live opened an episode with a comedy sketch lampooning Nvidia CEO Jensen Huang's recent hearing with the U.S. Senate.",
+   "how": "The sketch featured returning cast member Bowen Yang portraying Jensen Huang and Kate McKinnon portraying Senator Elizabeth Warren.",
+   "why": "Not stated in the source.",
+   "mode": "ai",
+   "topics": []
+  },
+  {
+   "title": "Attorney General Todd Blanche doesn\u2019t think Nvidia committed any crimes",
+   "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-06T20:29:22+00:00",
+   "what": "U.S. Attorney General Todd Blanche stated that he has seen no evidence that Nvidia or its CEO committed any crimes.",
+   "how": "Blanche made the remarks on multiple Sunday news shows after reviewing Nvidia CEO Jensen Huang's congressional hearings.",
+   "why": "His comments matter because they address congressional criticisms and calls for prosecution regarding national security concerns and how servers are reaching China.",
+   "mode": "ai",
+   "topics": [
+    "Security"
+   ]
+  },
+  {
+   "title": "Apple could build an App Store for AI agents",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-06T19:11:59+00:00",
+   "what": "Bloomberg's Mark Gurman reports that Apple is working on turning Siri into an agentic AI chatbot and might bundle apps with their own AI agents that Siri can hook into.",
+   "how": "Not stated in the source.",
+   "why": "It would let Apple update its model for the AI age without fully abandoning its successful App Store model, though Gurman suggests it is a legacy approach that may not be forward-thinking enough to help the company catch up.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Research"
+   ]
+  },
+  {
+   "title": "YouTube is demonetizing AI music",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-06T16:21:15+00:00",
+   "what": "YouTube is demonetizing AI-generated music across its platforms and launching a new likeness detection tool for singing voices.",
+   "how": "The new tool helps artists who opt in flag deceptive imitations of their singing voices for removal, while subscription payouts will exclude fully AI-generated tracks.",
+   "why": "Universal Music Group's Chief Digital Officer Michael Nash says YouTube is taking a very meaningful step, and the move comes as backlash to AI music from the industry, artists, and listeners continues to grow.",
+   "mode": "ai",
+   "topics": []
+  },
   {
    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities \u2018aren\u2019t an immediate threat\u2019",
    "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
