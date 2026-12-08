@@ -1,22 +1,161 @@
 {
- "updated": "2026-12-07T20:48:08.592597+00:00",
+ "updated": "2026-12-08T14:31:50.147717+00:00",
  "sources": {
   "TechCrunch": "ok",
-  "MIT Technology Review": "ok",
-  "OpenAI": "ok",
   "The Verge": "ok",
-  "Hugging Face": "ok",
+  "OpenAI": "ok",
   "Google AI": "ok",
-  "Google DeepMind": "failed: ParseError"
+  "Hugging Face": "ok",
+  "MIT Technology Review": "ok",
+  "Google DeepMind": "ok"
  },
  "gemini_usage": {
   "calls": 2,
-  "prompt_tokens": 9796,
-  "candidates_tokens": 1175,
-  "total_tokens": 10971,
+  "prompt_tokens": 9308,
+  "candidates_tokens": 1140,
+  "total_tokens": 10448,
   "estimated_cost_usd": null
  },
  "items": [
+  {
+   "title": "Amazon\u2019s testing delivery robots that will carry packages to your door",
+   "url": "https://www.theverge.com/tech/1051891/amazon-test-austin-delivery-robots-rivr",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-08T14:30:34+00:00",
+   "what": "Amazon is field testing a four-legged delivery robot to bring packages from delivery vehicles parked on the curb to doorsteps.",
+   "how": "Amazon is using a quadruped robot design with wheels that can navigate sidewalks, stairs, and weather obstacles, building on its acquisition of RIVR and supervised by safety ambassadors.",
+   "why": "The robots are designed to free up drivers for other jobs or deliveries, such as organizing packages in the vehicle for upcoming stops.",
+   "mode": "ai",
+   "topics": [
+    "Robotics",
+    "Business",
+    "Security"
+   ]
+  },
+  {
+   "title": "Grubhub co-founder\u2019s AI-native food ordering startup Bites raises $6 million",
+   "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-08T14:00:00+00:00",
+   "what": "Bites, an AI-native food ordering startup, raised $6 million in a seed funding round led by Google Ventures to fuel its national expansion.",
+   "how": "The platform connects diners directly with restaurants through existing websites and point-of-sale systems while remaining compatible with AI assistants like ChatGPT.",
+   "why": "The startup aims to disrupt third-party delivery marketplaces by bypassing commissions, allowing restaurants to avoid raising menu prices and providing lower costs to consumers.",
+   "mode": "ai",
+   "topics": [
+    "Business"
+   ]
+  },
+  {
+   "title": "Roblox\u2019s AI game-making tool is rolling out in the US",
+   "url": "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-08T14:00:00+00:00",
+   "what": "Roblox is rolling out its Build feature in the US, allowing users aged nine and older with verified ages to create games using AI prompts.",
+   "how": "Players use the mobile tool to create and publish games, following initial alpha testing in New Zealand and expansion to countries like Canada, Singapore, Serbia, and Thailand.",
+   "why": "It provides a new AI-powered game-making tool that has already been used by more than 1.3 million players to publish over 300,000 games.",
+   "mode": "ai",
+   "topics": []
+  },
+  {
+   "title": "The Verge\u2019s 2026 in review",
+   "url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-08T13:35:49+00:00",
+   "what": "Not stated in the source.",
+   "how": "Not stated in the source.",
+   "why": "Not stated in the source.",
+   "mode": "ai",
+   "topics": []
+  },
+  {
+   "title": "New York Times sues SpaceX over Grok copyright infringement",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-08T11:35:34+00:00",
+   "what": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, alleging the company unlawfully used its news articles to train and run its AI chatbot Grok.",
+   "how": "Not stated in the source.",
+   "why": "The lawsuit states that Grok regurgitates or closely paraphrases Times content, which diverts web traffic, reduces subscription demand, and threatens the news publishing industry without seeking permission or compensating the Times.",
+   "mode": "ai",
+   "topics": [
+    "Regulation"
+   ]
+  },
+  {
+   "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+   "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-08T11:00:00+00:00",
+   "what": "Inco AI has raised $45 million in a seed funding round to scale its services for optimizing AI inference workloads.",
+   "how": "The startup uses AI agents built on an open-source framework called DFlash to constantly analyze workloads and tune how models run between chips, memory, and tokens in real time.",
+   "why": "Cutting the computing power each task takes is the most impactful way to make systems run faster and cheaper, allowing performance to be pushed to the limit.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Business"
+   ]
+  },
+  {
+   "title": "Millennium expands access to OpenAI models and expertise",
+   "url": "https://openai.com/index/millennium-expands-openai-access",
+   "source": "OpenAI",
+   "official": true,
+   "published": "2026-12-08T05:00:00+00:00",
+   "what": "Millennium has expanded its collaboration with OpenAI through a multiyear agreement to increase access to ChatGPT, Codex, and OpenAI expertise.",
+   "how": "Millennium's investment, technology, and operations teams have worked with OpenAI applied AI engineers to apply AI capabilities to research, analysis, and complex workflows.",
+   "why": "The agreement continues Millennium's commitment to providing employees with leading commercial AI tools and builds on OpenAI's work with other financial institutions.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Research"
+   ]
+  },
+  {
+   "title": "Post-quantum SSH on the Hub",
+   "url": "https://huggingface.co/blog/ssh-post-quantum",
+   "source": "Hugging Face",
+   "official": true,
+   "published": "2026-12-08T00:00:00+00:00",
+   "what": "Hugging Face is rotating the SSH host keys of hf.co, ssh.hf.space, and ssh.hf.jobs to include post-quantum host keys.",
+   "how": "Servers will present the new keys starting December 9, 2026, allowing users to optionally use post-quantum SSH keys on their accounts and update their known_hosts files.",
+   "why": "Anthropic and OpenAI researchers recently found weaknesses in current internet cryptography, and NIST's post-quantum standards rely on different math principles that avoid these weaknesses.",
+   "mode": "ai",
+   "topics": []
+  },
+  {
+   "title": "Instinct and DoorDash team up for agent-led deliveries",
+   "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-07T23:21:34+00:00",
+   "what": "DoorDash and AI startup Instinct have partnered to introduce agent-led deliveries.",
+   "how": "Users can connect their DoorDash account once and text their Instinct agent to order food or retail items, pull details from digital invites, or fill grocery carts from screenshots of recipes.",
+   "why": "The partnership allows users to place orders without opening the DoorDash app by simply texting their agent.",
+   "mode": "ai",
+   "topics": [
+    "Business"
+   ]
+  },
+  {
+   "title": "Nvidia\u2019s secret deal with Beijing regulators helped Chinese AI labs catch up",
+   "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-07T21:23:35+00:00",
+   "what": "Scrutiny has emerged regarding a 2019 nonpublic agreement between Nvidia and Chinese antitrust regulators tied to Nvidia's acquisition of Mellanox.",
+   "how": "Chinese regulators required that Mellanox's critical networking technology not be moved to the United States, allowing Chinese AI labs like DeepSeek to use InfiniBand networking systems to compensate for bandwidth deficits in restricted chips.",
+   "why": "The arrangement provided Chinese labs with networking technology that helped them bypass limitations and catch up in developing frontier-grade AI models despite U.S. chip-export restrictions.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Business"
+   ]
+  },
   {
    "title": "Suno wants to redefine what counts as AI-generated music with new label",
    "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
