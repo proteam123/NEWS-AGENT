@@ -1,22 +1,149 @@
 {
- "updated": "2026-12-09T16:51:55.797036+00:00",
+ "updated": "2026-12-09T22:29:00.296754+00:00",
  "sources": {
   "TechCrunch": "ok",
-  "MIT Technology Review": "ok",
   "The Verge": "ok",
-  "Google DeepMind": "ok",
+  "MIT Technology Review": "ok",
+  "OpenAI": "ok",
   "Hugging Face": "ok",
   "Google AI": "ok",
-  "OpenAI": "ok"
+  "Google DeepMind": "ok"
  },
  "gemini_usage": {
-  "calls": 3,
-  "prompt_tokens": 15069,
-  "candidates_tokens": 1697,
-  "total_tokens": 16766,
+  "calls": 2,
+  "prompt_tokens": 11072,
+  "candidates_tokens": 1128,
+  "total_tokens": 12200,
   "estimated_cost_usd": null
  },
  "items": [
+  {
+   "title": "Former product chief at X launches trust infrastructure startup called Foil",
+   "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-09T22:26:39+00:00",
+   "what": "Former X product chief Nikita Bier and former Plaid executive Alan Meier launched a new trust infrastructure startup called Foil.",
+   "how": "The company offers Foil Detection for fraud prevention and Foil Agent Browser to route and support automated AI agent traffic securely across the internet.",
+   "why": "Foil says it aims to help enterprises distinguish between harmful fraudulent bots and legitimate automated agents in an increasingly automated web.",
+   "mode": "ai",
+   "topics": [
+    "Business"
+   ]
+  },
+  {
+   "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+   "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-09T22:19:32+00:00",
+   "what": "AI drug discovery startup Valkai announced a Series B funding round that values the company at $1.5 billion.",
+   "how": "The company raised capital from major venture funds including Index Ventures, Sequoia Capital, and Andreessen Horowitz, bringing its total funding to over $250 million.",
+   "why": "Index Ventures believes Valkai's AI tool can help pharmaceutical companies bring drugs to market months faster by streamlining regulatory filings and clinical trial documentation.",
+   "mode": "ai",
+   "topics": [
+    "Business",
+    "Health"
+   ]
+  },
+  {
+   "title": "Nvidia has reduced CEO Jensen Huang\u2019s salary to $1",
+   "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-09T21:48:56+00:00",
+   "what": "Nvidia announced a change to its executive compensation, reducing CEO Jensen Huang\u2019s salary to $1 through the end of fiscal year 2028.",
+   "how": "The change was detailed in an 8-K notice filed by the company after the closing bell on Wednesday following Huang's reinstatement as President and CEO.",
+   "why": "Not stated in the source.",
+   "mode": "ai",
+   "topics": []
+  },
+  {
+   "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+   "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-09T21:17:22+00:00",
+   "what": "A research-focused AI company named World Mechanics launched with a $30 million pre-seed round to focus on the interpretability of physical AI models used in robots and other machines.",
+   "how": "The company analyzes the internal structure of a model's neural network to understand how physical features and concepts are represented and to debug model behaviors.",
+   "why": "It matters because engineers face challenges verifying that physical AI systems will behave safely and correctly in the real world without hallucinating or causing physical damage.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Robotics",
+    "Research"
+   ]
+  },
+  {
+   "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+   "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+   "source": "Hugging Face",
+   "official": true,
+   "published": "2026-12-09T19:14:53+00:00",
+   "what": "Dharma-AI participated in a hackathon hosted by Lenovo and NVIDIA, building workflows using small language models on a Lenovo ThinkStation PGX.",
+   "how": "They trained and quantized models, served four models simultaneously, and set up continuous learning loops using a single machine powered by the NVIDIA GB10 Grace Blackwell chip.",
+   "why": "It matters because regulated companies need secure AI assistants that keep sensitive internal information from leaving via third-party APIs.",
+   "mode": "ai",
+   "topics": [
+    "Models"
+   ]
+  },
+  {
+   "title": "Matthew Prince\u2019s security warning has turned X into crypto vs. Cloudflare",
+   "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-09T18:20:18+00:00",
+   "what": "Cloudflare CEO Matthew Prince sparked a backlash from the crypto community on X after alluding to security flaws in Bitcoin.",
+   "how": "Prince quote-posted a user discussing threats to Bitcoin and added that a flaw \"won't even require a quantum computer it turns out.\"",
+   "why": "It matters because the comments coincided with plunging Bitcoin prices and a wave of concern following disclosures of cryptography weaknesses found with the aid of AI.",
+   "mode": "ai",
+   "topics": [
+    "Security"
+   ]
+  },
+  {
+   "title": "Kodak brings back microfilm as a backup against digital data loss",
+   "url": "https://www.theverge.com/tech/1053033/kodak-brings-back-microfilm-as-a-backup-against-digital-data-loss",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-09T18:19:40+00:00",
+   "what": "Kodak announced it is bringing back microfilm products to provide analog data backups.",
+   "how": "Kodak is manufacturing a revamped lineup of camera negative, duplicating, and archiving microfilm products to be sold through the UK-based company Genus.",
+   "why": "Kodak says the products serve as cyber-attack proof backups that cannot be altered or deleted, protecting against tech outages, cyberattacks, and security concerns surrounding cryptography algorithms driven by AI and quantum computing advancements.",
+   "mode": "ai",
+   "topics": [
+    "Security"
+   ]
+  },
+  {
+   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+   "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+   "source": "OpenAI",
+   "official": true,
+   "published": "2026-12-09T18:00:00+00:00",
+   "what": "OpenAI announced new in-chat safeguards and interventions in ChatGPT designed to interrupt potentially harmful interactions related to violence earlier.",
+   "how": "The system uses automated in-chat warnings, can end concerning conversations, and may temporarily pause account access, developed in partnership with online safety organization Moonshot.",
+   "why": "OpenAI says these protections help intervene sooner and reduce messages indicating a potential risk of harm to others.",
+   "mode": "ai",
+   "topics": [
+    "Security"
+   ]
+  },
+  {
+   "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+   "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+   "source": "Hugging Face",
+   "official": true,
+   "published": "2026-12-09T17:04:49+00:00",
+   "what": "CUGA introduced an open-source framework and runtime system allowing AI agents to wake up periodically based on events rather than user prompts.",
+   "how": "It uses an events service layer to monitor triggers like webhooks, CRON schedules, or polling, which then activates the agent core to run tasks and report directly to chat apps like Discord.",
+   "why": "It allows enterprise teams to automate repetitive daily workflows so proactive agents come to users instead of waiting for a manual prompt.",
+   "mode": "ai",
+   "topics": [
+    "Business"
+   ]
+  },
   {
    "title": "We\u2019re co-designing an AI research assistant for policymakers.",
    "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
@@ -167,6 +294,20 @@
    "why": "Rivian plans to deploy 50,000 robotaxis on Uber's rideshare platform over the coming decades as part of a partnership where Uber committed to investing up to $1.25 billion in Rivian through 2031.",
    "mode": "ai",
    "topics": []
+  },
+  {
+   "title": "How much water and electricity does AI use?",
+   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+   "source": "OpenAI",
+   "official": true,
+   "published": "2026-12-09T09:00:00+00:00",
+   "what": "OpenAI published an industry study estimating the electricity and water resources consumed by answering queries in ChatGPT and Codex in July 2026.",
+   "how": "They analyzed real requests and data center records to calculate metrics including median, average, and 90th percentile values for direct and indirect resource use.",
+   "why": "It provides transparency by offering a detailed look at the resources consumed by AI queries across different types of tasks.",
+   "mode": "ai",
+   "topics": [
+    "Research"
+   ]
   },
   {
    "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
