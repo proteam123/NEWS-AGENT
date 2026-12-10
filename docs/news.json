@@ -1,22 +1,278 @@
 {
- "updated": "2026-12-09T22:29:00.296754+00:00",
+ "updated": "2026-12-10T18:21:49.383474+00:00",
  "sources": {
   "TechCrunch": "ok",
-  "The Verge": "ok",
   "MIT Technology Review": "ok",
+  "The Verge": "ok",
   "OpenAI": "ok",
-  "Hugging Face": "ok",
   "Google AI": "ok",
-  "Google DeepMind": "ok"
+  "Hugging Face": "ok",
+  "Google DeepMind": "failed: ParseError"
  },
  "gemini_usage": {
-  "calls": 2,
-  "prompt_tokens": 11072,
-  "candidates_tokens": 1128,
-  "total_tokens": 12200,
+  "calls": 3,
+  "prompt_tokens": 18239,
+  "candidates_tokens": 1995,
+  "total_tokens": 20234,
   "estimated_cost_usd": null
  },
  "items": [
+  {
+   "title": "Cryptography for normies",
+   "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-10T17:37:01+00:00",
+   "what": "The federal government stated that AI companies found weaknesses in some internet cryptography.",
+   "how": "Not stated in the source.",
+   "why": "Not stated in the source.",
+   "mode": "ai",
+   "topics": [
+    "Regulation"
+   ]
+  },
+  {
+   "title": "New updates to SynthID Detector",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+   "source": "Google AI",
+   "official": true,
+   "published": "2026-12-10T17:00:00+00:00",
+   "what": "Google announced that SynthID Detector now checks uploaded images, video, and audio for C2PA Content Credentials alongside SynthID watermarks, and Google Cloud made the Verify AI API generally available.",
+   "how": "The detector combines C2PA credentials with imperceptible SynthID watermarks from Google and partners like OpenAI, NVIDIA, Kakao, Apple, and HeyGen into a single place.",
+   "why": "It gives users more context and broader AI image detection in a single API.",
+   "mode": "ai",
+   "topics": [
+    "Image & Video"
+   ]
+  },
+  {
+   "title": "Playground is expanding to more countries and languages around the world.",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+   "source": "Google AI",
+   "official": true,
+   "published": "2026-12-10T17:00:00+00:00",
+   "what": "Google expanded Playground to more than 30 new countries and added support for more than 40 languages.",
+   "how": "Users can build games without writing code simply by describing their concepts in a browser-based platform on mobile and desktop.",
+   "why": "It allows people around the world to build games, share them via links, compete on leaderboards, and publish them to the global community.",
+   "mode": "ai",
+   "topics": []
+  },
+  {
+   "title": "Search Live adds new visual responses for your voice conversations.",
+   "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+   "source": "Google AI",
+   "official": true,
+   "published": "2026-12-10T17:00:00+00:00",
+   "what": "Google announced that Search Live now delivers glanceable, visual responses on your screen during voice conversations.",
+   "how": "Powered by the new Gemini 4 Live model, users can tap the Live icon in the Google app, enable video, and ask questions while key details and web links appear in real-time.",
+   "why": "It helps users see information visually to complement voice conversations without interrupting them.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Image & Video",
+    "Research"
+   ]
+  },
+  {
+   "title": "Instinct brings its AI agent to Google Messages with RCS support",
+   "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-10T16:39:55+00:00",
+   "what": "Instinct is bringing its AI agent to Google\u2019s Messages app with support for RCS.",
+   "how": "Instinct partnered with Google to integrate its AI agent into Android's native messaging app, enabling features like high-res photos, typing indicators, and read receipts.",
+   "why": "Instinct states it wants to be the best personal assistant by meeting consumers in the messaging apps they already use.",
+   "mode": "ai",
+   "topics": []
+  },
+  {
+   "title": "Our work with the Farm Bureau to support U.S. farmers",
+   "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+   "source": "Google AI",
+   "official": true,
+   "published": "2026-12-10T16:00:00+00:00",
+   "what": "Google announced a multi-year partnership with the American Farm Bureau Federation (AFBF) to support U.S. farmers and ranchers.",
+   "how": "Google is funding rural startups, offering no-cost digital skills training like the Google AI Professional Certificate, providing cloud credits and technical mentorship, and supplying precision tools like Google Earth Engine and WeatherNext.",
+   "why": "The collaboration helps growers boost crop yields, protect natural resources, track local weather patterns, spot pests early, and save water.",
+   "mode": "ai",
+   "topics": [
+    "Business"
+   ]
+  },
+  {
+   "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+   "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-10T16:00:00+00:00",
+   "what": "Meta announced new integrations for its AI agent Muse with business tools like Adobe and HubSpot, and said it will begin testing Muse in eligible Meta One professional subscription plans.",
+   "how": "Meta plugs Muse into the software small business owners already use to manage sales, operations, and marketing, allowing the AI agent to pull data from several tools and handle entire workflows.",
+   "why": "Meta is betting that an AI agent with context about a company's entire operation will be more useful than a stand-alone chatbot as it competes with rivals like OpenAI and Google.",
+   "mode": "ai",
+   "topics": [
+    "Business"
+   ]
+  },
+  {
+   "title": "Sunflower\u2019s AI email app is designed to make your inbox a calmer place",
+   "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-10T15:20:13+00:00",
+   "what": "Sunflower is publicly launching its new AI-enhanced email app designed to provide a calmer inbox experience.",
+   "how": "The app features a Home tab that displays only relevant information, uses a multiple-choice assistant feature called Magic Reply powered by Gemini to write emails, and performs a lot of intelligence work on the device.",
+   "why": "The founders wanted to create a credible, enjoyable alternative to the stressful experience of traditional email and 'inbox zero'.",
+   "mode": "ai",
+   "topics": [
+    "Models"
+   ]
+  },
+  {
+   "title": "Training the next Olmo with Google Cloud TPUs",
+   "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+   "source": "Hugging Face",
+   "official": true,
+   "published": "2026-12-10T15:05:52+00:00",
+   "what": "Ai2 and Google Cloud shared an early look at the next version of Olmo, a mixture-of-experts model trained on Google Cloud TPUs.",
+   "how": "The model was pretrained on 14 trillion tokens using a single slice of 3,072 Cloud TPU v4 chips and Google Cloud's AI infrastructure, achieving comparable performance to Olmo 3 32B while using roughly 70% less training compute.",
+   "why": "It advances open models by making them more efficient to train, easier to study, and enabling researchers to reproduce and build upon the development process.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Research"
+   ]
+  },
+  {
+   "title": "Investing in San Francisco",
+   "url": "https://openai.com/index/investing-in-san-francisco-housing",
+   "source": "OpenAI",
+   "official": true,
+   "published": "2026-12-10T15:00:00+00:00",
+   "what": "OpenAI committed up to $100 million in loans to help build more homes in San Francisco.",
+   "how": "The funding supports the SF Housing Catalyst Fund initiative led by the Housing Accelerator Fund, providing lower-cost financing to stalled housing projects so they can begin construction.",
+   "why": "OpenAI says the funding is aimed at helping affordable, mixed-income, and market-rate projects break ground and get more homes built in the city.",
+   "mode": "ai",
+   "topics": [
+    "Business"
+   ]
+  },
+  {
+   "title": "Meet the man who designed Anthropic\u2019s wild corporate structure",
+   "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-10T15:00:00+00:00",
+   "what": "Harvard Law professor Noah Feldman designed Anthropic's corporate structure, which includes a Long-Term Benefit Trust, a single share owned by founders in an LLC, and an employee override mechanism.",
+   "how": "Feldman applied constitutional design principles to the corporate world, treating the company like a government to determine who holds power and what stops them from abusing it.",
+   "why": "The structure was designed to keep Anthropic's safety mission from being swallowed by profit motives.",
+   "mode": "ai",
+   "topics": [
+    "Regulation",
+    "Security"
+   ]
+  },
+  {
+   "title": "Nscale\u2019s Anthropic data center on hold as Nvidia\u2019s austerity bites",
+   "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-10T14:58:02+00:00",
+   "what": "Nscale is putting its 8-gigawatt Monarch Compute Campus data center in West Virginia on hold while it struggles to secure financing.",
+   "how": "Not stated in the source.",
+   "why": "The pause happens as Nvidia rethinks its data center financing strategy and neocloud partners face capital raising challenges.",
+   "mode": "ai",
+   "topics": []
+  },
+  {
+   "title": "You can now ask Gemini for Home to remember things you might forget",
+   "url": "https://www.theverge.com/tech/1053563/google-gemini-for-home-assistant-remember-saved-info",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-10T14:33:51+00:00",
+   "what": "Google announced that Google Home Premium subscribers in the US can now ask Gemini to remember and recall personal details by voice.",
+   "how": "Users can verbally instruct Gemini to store information, which can then be recalled with prompts or used as context when searching security camera footage.",
+   "why": "Not stated in the source.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Security"
+   ]
+  },
+  {
+   "title": "Honoring human rights defenders",
+   "url": "https://openai.com/index/honoring-human-rights-defenders",
+   "source": "OpenAI",
+   "official": true,
+   "published": "2026-12-10T14:00:00+00:00",
+   "what": "OpenAI published resources and safety guidance for human rights defenders using AI, while also announcing ongoing roundtables and reporting pathways to address misuse.",
+   "how": "OpenAI provides security guidance, account protections, nonprofit access, and specialized tools like Daybreak for authorized threat investigations.",
+   "why": "OpenAI says these efforts help ensure advances in AI strengthen rather than undermine human rights defenders, while protecting them from sophisticated cyberattacks and surveillance.",
+   "mode": "ai",
+   "topics": [
+    "Security"
+   ]
+  },
+  {
+   "title": "I wore Google\u2019s trendy new AI glasses for a week",
+   "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-10T14:00:00+00:00",
+   "what": "Google and Samsung partnered with Warby Parker and Gentle Monster to launch Android XR smart glasses integrated with Gemini and a 12MP camera.",
+   "how": "The glasses connect to Google's suite of apps and use Gemini to provide features like recommendations, text summaries, and live translation.",
+   "why": "Google provides stylish alternatives to existing smart glasses while leveraging Gemini as a better AI assistant.",
+   "mode": "ai",
+   "topics": [
+    "Models"
+   ]
+  },
+  {
+   "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+   "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+   "source": "Hugging Face",
+   "official": true,
+   "published": "2026-12-10T09:18:08+00:00",
+   "what": "Tether AI Research released TranscribePsy2, the second generation of its open multilingual speech recognition family.",
+   "how": "The models come in two sizes, TranscribePsy2-0.6B and TranscribePsy2-250M-EU-sub, and can run on phones, laptops, and GPUs using GGUF, PyTorch, or TensorRT.",
+   "why": "Tether AI Research states the models are intended to support research and education in efficient multilingual speech recognition.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Research"
+   ]
+  },
+  {
+   "title": "Phonon TTS now speaks 15 languages",
+   "url": "https://huggingface.co/blog/phonon-15-languages",
+   "source": "Hugging Face",
+   "official": true,
+   "published": "2026-12-10T00:00:00+00:00",
+   "what": "Gradium extended Phonon, its small on-device text-to-speech model, to support ten additional languages.",
+   "how": "Each language uses a model of about 40M parameters that runs on local devices like phones and laptops through the open-source engine ptts.",
+   "why": "Gradium states this allows users to build voice applications that work offline and keep conversations private.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Research"
+   ]
+  },
+  {
+   "title": "Accelerating Color\u2019s beta development with open models",
+   "url": "https://huggingface.co/blog/color-speech",
+   "source": "Hugging Face",
+   "official": true,
+   "published": "2026-12-10T00:00:00+00:00",
+   "what": "Color updated its AI assistant speech pipeline by adopting Hugging Face's speech-to-speech framework and Pipecat's Smart Turn model.",
+   "how": "The new architecture uses an 8.68 MB ONNX model checkpoint for acoustic endpointing and packs speaker embeddings into a small profile instead of a large custom image.",
+   "why": "This modular approach reduces startup time, lowers CPU usage, and preserves tone continuity across turns without maintaining a private engine fork.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Image & Video",
+    "Business",
+    "Research"
+   ]
+  },
   {
    "title": "Former product chief at X launches trust infrastructure startup called Foil",
    "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
