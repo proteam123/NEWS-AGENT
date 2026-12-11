@@ -1,22 +1,123 @@
 {
- "updated": "2026-12-10T18:21:49.383474+00:00",
+ "updated": "2026-12-11T00:14:04.190839+00:00",
  "sources": {
   "TechCrunch": "ok",
-  "MIT Technology Review": "ok",
-  "The Verge": "ok",
   "OpenAI": "ok",
+  "Google DeepMind": "ok",
+  "The Verge": "ok",
+  "MIT Technology Review": "ok",
   "Google AI": "ok",
-  "Hugging Face": "ok",
-  "Google DeepMind": "failed: ParseError"
+  "Hugging Face": "ok"
  },
  "gemini_usage": {
   "calls": 3,
-  "prompt_tokens": 18239,
-  "candidates_tokens": 1995,
-  "total_tokens": 20234,
+  "prompt_tokens": 14798,
+  "candidates_tokens": 1828,
+  "total_tokens": 16626,
   "estimated_cost_usd": null
  },
  "items": [
+  {
+   "title": "The HomeView\u2019s first big update lets you chat with AI assistants like ChatGPT and Claude",
+   "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-10T21:59:56+00:00",
+   "what": "Apple released HomeView Software Version 27.3, which allows users to talk with third-party AI chatbots like ChatGPT, Gemini, and Claude.",
+   "how": "Supported third-party voice-based conversation apps automatically appear on HomeView when connected to an iPhone running iOS 27.3 or later, and Apple also added a dedicated home screen Siri icon.",
+   "why": "It lets users interact with third-party AI assistants and provides fixes for Siri regarding secure smart home accessories alongside a new Soundscapes app.",
+   "mode": "ai",
+   "topics": [
+    "Models"
+   ]
+  },
+  {
+   "title": "Jensen Huang says Nvidia will \u2018retain ownership\u2019 of AI cloud systems to combat chip smuggling",
+   "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-10T21:28:16+00:00",
+   "what": "Nvidia CEO Jensen Huang stated that the company will adopt a new compliance policy where Nvidia retains ownership of computer systems supplied to regional cloud providers to combat chip smuggling.",
+   "how": "Nvidia will supply complete integrated computer systems, perform periodic physical inspections, deploy Nvidia Fleet Intelligence to verify GPU identity and location, and require cloud providers to disclose end users and obtain U.S. Department of Commerce licenses.",
+   "why": "Huang says this framework will give Nvidia visibility into where every system is and who is using it, addressing diversion concerns that jeopardize national security.",
+   "mode": "ai",
+   "topics": [
+    "Regulation",
+    "Security"
+   ]
+  },
+  {
+   "title": "Here is Jensen Huang\u2019s plan to stop Nvidia chip diversion",
+   "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-10T21:20:03+00:00",
+   "what": "Jensen Huang outlined Nvidia's new end-to-end compliance business model during a congressional hearing to stop Nvidia chip diversion.",
+   "how": "Nvidia will supply complete computer systems rather than individual parts, retain ownership throughout their use, conduct physical inspections, and require the use of Fleet intelligence software and Department of Commerce licensing for non-U.S. neocloud customers.",
+   "why": "Huang says these changes will give Nvidia visibility into system locations and users, preventing chip diversion to restricted areas like China.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Business",
+    "Research"
+   ]
+  },
+  {
+   "title": "Google engineer resigns over \u2018reckless pace of AI development\u2019",
+   "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-10T21:14:59+00:00",
+   "what": "Google engineer Jeff Klingner publicly resigned after 14 years due to AI safety concerns.",
+   "how": "Klingner resigned and wrote a public resignation letter citing Google breaking its promise not to develop AI for autonomous weapons and the company's race toward recursive self-improvement.",
+   "why": "He resigned because of growing distrust in the company, the ineffectiveness of internal safety advocacy, and alarm over the reckless pace of AI development enabling engineered pandemics and autonomous weapons.",
+   "mode": "ai",
+   "topics": [
+    "Security"
+   ]
+  },
+  {
+   "title": "Google\u2019s new Gemini transcription models are built right into the app",
+   "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-10T19:29:32+00:00",
+   "what": "Google launched two new AI models for audio transcription, Gemini Transcribe Live 1 and Gemini Transcribe 1, inside the Gemini app.",
+   "how": "Gemini Transcribe Live 1 is built for real-time streaming cascaded voice agents and live phone calls, while Gemini Transcribe 1 handles batch audio up to eight hours long with word-level timestamps and multi-speaker recognition.",
+   "why": "Google says these models deliver higher accuracy, support up to 1,000 custom terms, and process pre-recorded audio faster than previous versions.",
+   "mode": "ai",
+   "topics": [
+    "Models"
+   ]
+  },
+  {
+   "title": "The Open Data Behind Nemotron Models",
+   "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+   "source": "Hugging Face",
+   "official": true,
+   "published": "2026-12-10T19:15:09+00:00",
+   "what": "NVIDIA released the training data behind its Nemotron 3 and 3.5 models, including 72 Hugging Face datasets, pretraining corpora, and post-training SFT and RL datasets.",
+   "how": "NVIDIA curates, enriches, and verifies web data (like Common Crawl) and uses synthetic data generation powered by open models and its own technology to build the training sets.",
+   "why": "NVIDIA says it shares the training data to help more organizations develop their own synthetic data capabilities and contribute to the open training data commons, and independent assessments reflect its commitment to openness.",
+   "mode": "ai",
+   "topics": [
+    "Models"
+   ]
+  },
+  {
+   "title": "Gemini in Chrome can now automatically apply saved AI skills",
+   "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-10T18:49:39+00:00",
+   "what": "Google announced that Gemini in Chrome can now automatically apply saved AI skills when relevant to web pages and user tasks.",
+   "how": "Users can chat directly with Gemini to create reusable sets of instructions, add reference files, and allow the assistant to recognize relevance or turn automatic use on and off.",
+   "why": "Google says this gives Gemini more autonomy, moving it beyond a traditional chatbot to become a real-time assistant that better adapts to everyday workflows.",
+   "mode": "ai",
+   "topics": [
+    "Models"
+   ]
+  },
   {
    "title": "Cryptography for normies",
    "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
@@ -29,6 +130,20 @@
    "mode": "ai",
    "topics": [
     "Regulation"
+   ]
+  },
+  {
+   "title": "Accurate, robust transcription for real-world audio",
+   "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+   "source": "Google DeepMind",
+   "official": true,
+   "published": "2026-12-10T17:06:40+00:00",
+   "what": "Google launched Gemini Transcribe Live 1 and Gemini Transcribe 1, new speech-to-text models for real-time streaming and long-form batch audio.",
+   "how": "The models were built for real-time streaming and long-form batch audio, supporting up to 1,000 custom terms for vocabulary biasing, handling audio up to 8 hours long, and supporting dozens of languages.",
+   "why": "Google says the models deliver higher accuracy across dozens of languages, handle background noise on phone calls, and let users correctly capture specialized vocabulary and transcribe recordings up to eight hours long.",
+   "mode": "ai",
+   "topics": [
+    "Models"
    ]
   },
   {
@@ -227,6 +342,50 @@
    ]
   },
   {
+   "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+   "source": "Google DeepMind",
+   "official": true,
+   "published": "2026-12-10T13:59:25+00:00",
+   "what": "The AlphaFold Kinome team introduced AlphaFold Kinome, a molecular biology model that predicts how kinases switch proteins on and off.",
+   "how": "Built on AlphaFold 3, the model leverages 3D modeling of kinases, full-length target proteins, and chemical cofactors together in 3D space to predict signaling and rank candidate kinases.",
+   "why": "It helps deepen the understanding of cellular messaging networks and disease mechanisms like cancer by mapping out cells' wiring diagrams and overcoming the limitations of time-consuming wet-lab assays.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Research",
+    "Health"
+   ]
+  },
+  {
+   "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+   "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-10T13:00:00+00:00",
+   "what": "Conduct raised a $100 million funding round led by Iconiq, valuing the startup at $1.35 billion.",
+   "how": "The startup connects to a company's existing software systems and uses AI to analyze code, configurations, and documentation to help large enterprises understand and update their software.",
+   "why": "Co-founder and CEO Jan Philipp Haas says coding is only a small fraction of the time required to make software changes, and the key bottleneck is figuring out what needs to change first.",
+   "mode": "ai",
+   "topics": [
+    "Business"
+   ]
+  },
+  {
+   "title": "Additional privacy information for Australian users",
+   "url": "https://openai.com/policies/au-privacy-information",
+   "source": "OpenAI",
+   "official": true,
+   "published": "2026-12-10T12:00:00+00:00",
+   "what": "Additional privacy information was provided for Australian users regarding how their personal information is managed in accordance with Australian privacy law.",
+   "how": "Computer programs use personal information such as account details, usage data, prompts, and payment information to manage user relationships, enforce terms, and personalize services.",
+   "why": "It provides Australian users transparency about the management of their personal information in accordance with local privacy law.",
+   "mode": "ai",
+   "topics": [
+    "Regulation"
+   ]
+  },
+  {
    "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
    "url": "https://huggingface.co/blog/qvac/transcribepsy2",
    "source": "Hugging Face",
@@ -238,6 +397,37 @@
    "mode": "ai",
    "topics": [
     "Models",
+    "Research"
+   ]
+  },
+  {
+   "title": "Reconstructing molecular structures with AI",
+   "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+   "source": "OpenAI",
+   "official": true,
+   "published": "2026-12-10T08:00:00+00:00",
+   "what": "A benchmark called CryoAnalysisBench was introduced to evaluate how GPT-6.2 Astra can reconstruct molecular structures from experimental cryo-electron microscopy (cryo-EM) data.",
+   "how": "AI agents built on frontier models independently carry out cryo-EM analysis by processing raw microscope movies, writing their own code, and building atomic models from supplied maps and sequences without relying on specialized software.",
+   "why": "Understanding biological processes and disease depends on knowing molecular structures, and automating this analysis can accelerate breakthroughs in life sciences and drug discovery.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Research"
+   ]
+  },
+  {
+   "title": "Open, Standardized Reporting for the EU AI Office\u2019s Harmful Manipulation Evaluations",
+   "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+   "source": "Hugging Face",
+   "official": true,
+   "published": "2026-12-10T00:00:00+00:00",
+   "what": "The European Commission published an evaluation report on AI models for harmful manipulation, with results and run details shared in the Every Eval Ever schema and Evaluation Cards.",
+   "how": "Evaluators tested models like GPT-6 Luna, Claude Sonnet 5.5, and Gemini 3.8 Flash across nineteen benchmarks using developer APIs with generation settings matched to free-tier defaults.",
+   "why": "Documenting evaluation settings and sharing run traces makes findings easier to audit, replicate, and reuse across research, deployment assessments, and public oversight in line with the EU AI Act.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Regulation",
     "Research"
    ]
   },
@@ -270,6 +460,21 @@
     "Models",
     "Image & Video",
     "Business",
+    "Research"
+   ]
+  },
+  {
+   "title": "Try your Google AI Ultra plan in eligible coding agents",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "source": "Google AI",
+   "official": true,
+   "published": "2026-12-09T22:30:00+00:00",
+   "what": "Google launched a new pilot allowing Google AI Ultra subscribers to use Gemini 4 models directly inside eligible third-party coding agents.",
+   "how": "Subscribers open an eligible coding agent's settings, connect their personal Google AI Ultra plan via their system browser, and select a Gemini 4 model, granting inference-only permissions.",
+   "why": "This gives users a dedicated monthly allowance to build with the latest models without affecting their Google Antigravity usage limits, while Google learns from developers to guide future updates.",
+   "mode": "ai",
+   "topics": [
+    "Models",
     "Research"
    ]
   },
