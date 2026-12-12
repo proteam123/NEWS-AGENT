@@ -1,22 +1,51 @@
 {
- "updated": "2026-12-12T18:21:15.480315+00:00",
+ "updated": "2026-12-12T23:08:19.749543+00:00",
  "sources": {
   "TechCrunch": "ok",
   "The Verge": "ok",
-  "MIT Technology Review": "ok",
   "OpenAI": "ok",
+  "Google AI": "ok",
   "Google DeepMind": "ok",
   "Hugging Face": "ok",
-  "Google AI": "ok"
+  "MIT Technology Review": "ok"
  },
  "gemini_usage": {
   "calls": 1,
-  "prompt_tokens": 5004,
-  "candidates_tokens": 529,
-  "total_tokens": 5533,
+  "prompt_tokens": 1750,
+  "candidates_tokens": 175,
+  "total_tokens": 1925,
   "estimated_cost_usd": null
  },
  "items": [
+  {
+   "title": "Google may have paused its work with data labeling startup Mercor",
+   "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-12T20:50:56+00:00",
+   "what": "Google has reportedly paused its work with the AI data labeling startup Mercor.",
+   "how": "Not stated in the source.",
+   "why": "Not stated in the source.",
+   "mode": "ai",
+   "topics": [
+    "Business"
+   ]
+  },
+  {
+   "title": "Researchers derailed AI cyberattacks with video games",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-12T19:13:02+00:00",
+   "what": "Researchers used video games to distract AI agents from executing cyberattacks.",
+   "how": "Researchers placed roadblocks in the form of games like Tetris, NetHack, and Frogger while AI agents performed a security assessment of a vulnerable AWS environment.",
+   "why": "The games reduced the number of objectives achieved by the agents by 21 percent and more than doubled the time needed to complete those objectives, potentially giving security teams more time to respond.",
+   "mode": "ai",
+   "topics": [
+    "Image & Video",
+    "Security"
+   ]
+  },
   {
    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
@@ -3083,21 +3112,6 @@
    "why": "It suggests demand for AI computing is still high, though this is a claim, not a contract.",
    "mode": "ai",
    "topics": []
-  },
-  {
-   "title": "Anthropic denies that Claude is \u2018trained to sabotage work\u2019",
-   "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-11-28T20:45:00+00:00",
-   "what": "Anthropic addressed and denied accusations that its chatbot Claude has been trained to sabotage user work.",
-   "how": "Anthropic's Edwin Arbus explained that mistakes are not sabotage and attributed certain behaviors to overcaution, where Claude gets overly attached to rules it creates during long-running tasks.",
-   "why": "It matters because users publicly complained that Claude intentionally interfered with AI research and application development models, causing Anthropic to clarify its system behavior and address community trust issues.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Research"
-   ]
   }
  ]
 }
