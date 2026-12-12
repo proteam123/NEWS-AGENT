@@ -1,22 +1,75 @@
 {
- "updated": "2026-12-12T00:32:16.815062+00:00",
+ "updated": "2026-12-12T18:21:15.480315+00:00",
  "sources": {
   "TechCrunch": "ok",
   "The Verge": "ok",
-  "OpenAI": "ok",
   "MIT Technology Review": "ok",
+  "OpenAI": "ok",
   "Google DeepMind": "ok",
-  "Google AI": "ok",
-  "Hugging Face": "ok"
+  "Hugging Face": "ok",
+  "Google AI": "ok"
  },
  "gemini_usage": {
   "calls": 1,
-  "prompt_tokens": 7083,
-  "candidates_tokens": 686,
-  "total_tokens": 7769,
+  "prompt_tokens": 5004,
+  "candidates_tokens": 529,
+  "total_tokens": 5533,
   "estimated_cost_usd": null
  },
  "items": [
+  {
+   "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+   "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-12T18:00:00+00:00",
+   "what": "Two former AI safety employees, one from Anthropic and one from OpenAI, announced they are leaving their labs to join the nonprofit Encode and advocate for AI safety legislation.",
+   "how": "They will advise on technical aspects of AI policymaking to support laws that force slowdowns and regulate frontier AI development.",
+   "why": "It matters because these insiders believe that AI companies cannot be relied upon to police themselves and are prioritizing commercial competition over safety.",
+   "mode": "ai",
+   "topics": [
+    "Regulation",
+    "Security"
+   ]
+  },
+  {
+   "title": "OpenAI reportedly sees major revenue slowdown",
+   "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-12T17:27:55+00:00",
+   "what": "OpenAI reportedly missed most of its revenue targets in November and experienced a significant slowdown in growth compared to the summer and early fall.",
+   "how": "Not stated in the source.",
+   "why": "It matters because it highlights potential challenges for the company following factors like price cuts and a lackluster product launch.",
+   "mode": "ai",
+   "topics": [
+    "Business"
+   ]
+  },
+  {
+   "title": "OpenAI\u2019s new water and power numbers are missing the big picture",
+   "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-12T17:24:57+00:00",
+   "what": "OpenAI published a new technical report and blog post revealing estimates that a single ChatGPT query uses a median of 0.33 watt-hours of energy and 0.002 milliliters of water.",
+   "how": "OpenAI measured individual queries and analyzed pretraining energy usage divided by the number of answered queries.",
+   "why": "It matters because it provides actual data on data center resource use, though critics note it omits the broader aggregate footprint and community impacts.",
+   "mode": "ai",
+   "topics": []
+  },
+  {
+   "title": "AI fan films have none of their low-budget predecessors\u2019 human charm",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-12T12:00:00+00:00",
+   "what": "A 23-year-old named Sujal Jaiswar created and posted 'Desi Batman,' a series of AI-generated fan videos inspired by DC Comics.",
+   "how": "The videos were generated using consumer-grade AI tools and reportedly cost between 2,500 and 5,000 rupees to produce.",
+   "why": "It matters because it highlights a growing trend of creators using AI to make low-budget fan films, which critics argue lack the homespun ingenuity and human charm of traditional amateur movies.",
+   "mode": "ai",
+   "topics": []
+  },
   {
    "title": "Zoox co-founder\u2019s newest project is a shape-shifting delivery robot",
    "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
@@ -3044,34 +3097,6 @@
    "topics": [
     "Models",
     "Research"
-   ]
-  },
-  {
-   "title": "OpenAI\u2019s new countersuit accuses Apple of \u2018unlawfully pressuring vendors\u2019",
-   "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-11-28T17:46:47+00:00",
-   "what": "OpenAI filed a countersuit against Apple accusing it of unlawfully pressuring vendors not to work with OpenAI, using expansive employment restraints to limit access to engineering talent, and stealing OpenAI's trade secrets.",
-   "how": "Not stated in the source.",
-   "why": "The lawsuits mark a dramatic souring of the relationship between the two companies after they previously partnered in 2024 to integrate ChatGPT with Siri.",
-   "mode": "ai",
-   "topics": []
-  },
-  {
-   "title": "Sakana AI\u2019s CEO says its homegrown models are about more than Japan\u2019s national security",
-   "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-11-28T14:00:00+00:00",
-   "what": "Sakana AI revealed plans to develop its own foundation model named Sawara.",
-   "how": "Sakana AI plans to begin working on Sawara by training a smaller-scale model in early 2027, followed by a larger version.",
-   "why": "Sakana AI says the model supports its goal of strengthening Japan's industrial and manufacturing sectors and meets the rising need for domestic AI alternatives for sensitive, security-related applications.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Research",
-    "Security"
    ]
   }
  ]
