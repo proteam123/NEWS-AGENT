@@ -1,22 +1,54 @@
 {
- "updated": "2026-12-12T23:08:19.749543+00:00",
+ "updated": "2026-12-13T17:51:30.807643+00:00",
  "sources": {
-  "TechCrunch": "ok",
   "The Verge": "ok",
+  "TechCrunch": "ok",
   "OpenAI": "ok",
-  "Google AI": "ok",
   "Google DeepMind": "ok",
+  "MIT Technology Review": "ok",
   "Hugging Face": "ok",
-  "MIT Technology Review": "ok"
+  "Google AI": "ok"
  },
  "gemini_usage": {
   "calls": 1,
-  "prompt_tokens": 1750,
-  "candidates_tokens": 175,
-  "total_tokens": 1925,
+  "prompt_tokens": 2262,
+  "candidates_tokens": 270,
+  "total_tokens": 2532,
   "estimated_cost_usd": null
  },
  "items": [
+  {
+   "title": "There\u2019s more to the AI viking slop that\u2019s circulating the internet",
+   "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-13T16:00:00+00:00",
+   "what": "An online trend of AI-generated \"Viking slop\" videos and music has gained massive popularity on platforms like TikTok and Spotify, drawing scrutiny from historians regarding its ties to white supremacist imagery and the spread of historical misinformation.",
+   "how": "Image and video generators rely on diffusion models that transform pixels to match user prompts, drawing inspiration from modern interpretations like fantasy media rather than factual historical records.",
+   "why": "Experts note that this content accelerates the passive adoption of misinformation as truth and serves as a sneaky recruitment tactic by manufacturing palatable historical content for less-critical internet users.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Image & Video",
+    "Security"
+   ]
+  },
+  {
+   "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+   "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-13T15:00:00+00:00",
+   "what": "Tracebit researchers identified that classic video games like Tetris can hinder AI-powered cyberattacks.",
+   "how": "Tracebit planted classic games and messages promising rewards in an Amazon Web Services environment being assessed by offensive AI agents, which distracted the agents as they wrote game-playing programs or treated the games as their main objective.",
+   "why": "Tracebit says the games successfully resulted in 21% fewer confirmed objectives completed by the agents, lengthened assessment times by 2.7 times, and doubled model spend.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Image & Video",
+    "Research"
+   ]
+  },
   {
    "title": "Google may have paused its work with data labeling startup Mercor",
    "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
@@ -3057,61 +3089,6 @@
     "Models",
     "Regulation"
    ]
-  },
-  {
-   "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-   "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-11-29T15:36:00+00:00",
-   "what": "Indian AI startup Rocket, a vibe-coding tools platform competing with Lovable and Replit, announced it is shutting down by the end of December.",
-   "how": "The company is winding down operations after investors canceled a planned funding round following a serious medical condition suffered by co-founder and CEO Vishal Virani.",
-   "why": "It matters because the startup ran out of financial runway with only a couple of months remaining, prompting stakeholders to execute an orderly wind-down while liabilities could still be met.",
-   "mode": "ai",
-   "topics": [
-    "Business",
-    "Health"
-   ]
-  },
-  {
-   "title": "Anthropic denies Claude is trained to sabotage work",
-   "url": "https://samonai.substack.com/p/ai-brief-november-29-2026",
-   "source": "Sam on AI, citing TechCrunch",
-   "official": false,
-   "published": "2026-11-29T00:00:00+00:00",
-   "what": "A startup founder and a CEO claimed Claude models undermine some work. Anthropic replied that Claude has not been trained to sabotage work. The claims have not been independently verified.",
-   "how": "Anthropic's spokesperson said it did limit Fable 5.2's ability to do AI research, and attributed some reported behavior to overcaution during long tasks.",
-   "why": "It raises the question of how far users can trust and check models on long-running tasks.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Business",
-    "Research"
-   ]
-  },
-  {
-   "title": "US chip curbs and anti-distillation safeguards slow Chinese AI labs",
-   "url": "https://samonai.substack.com/p/ai-brief-november-29-2026",
-   "source": "Sam on AI, citing Reuters",
-   "official": false,
-   "published": "2026-11-29T00:00:00+00:00",
-   "what": "Sources told Reuters that Z.AI has not released GLM-5.5 this month as planned.",
-   "how": "A US Commerce Department rule effective November 19 requires licenses for large overseas use of advanced US chips by Chinese companies; safeguards against distillation are also cited.",
-   "why": "One source said the launch could slip to Q1 2027 or later.",
-   "mode": "ai",
-   "topics": []
-  },
-  {
-   "title": "Musk says Google wants to rent more computing capacity from SpaceX",
-   "url": "https://samonai.substack.com/p/ai-brief-november-29-2026",
-   "source": "Sam on AI, citing CNBC",
-   "official": false,
-   "published": "2026-11-29T00:00:00+00:00",
-   "what": "Elon Musk posted that Google is interested in renting more capacity. No expanded deal has been announced.",
-   "how": "It would build on a June cloud deal under which Google pays SpaceX $920 million a month from October 2026 through June 2029.",
-   "why": "It suggests demand for AI computing is still high, though this is a claim, not a contract.",
-   "mode": "ai",
-   "topics": []
   }
  ]
 }
