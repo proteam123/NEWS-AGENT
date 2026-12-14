@@ -1,22 +1,166 @@
 {
- "updated": "2026-12-13T22:52:55.247475+00:00",
+ "updated": "2026-12-14T19:25:28.264610+00:00",
  "sources": {
-  "TechCrunch": "ok",
-  "OpenAI": "ok",
-  "The Verge": "ok",
   "MIT Technology Review": "ok",
-  "Google AI": "ok",
+  "The Verge": "ok",
+  "TechCrunch": "ok",
   "Google DeepMind": "ok",
-  "Hugging Face": "ok"
+  "Hugging Face": "ok",
+  "OpenAI": "ok",
+  "Google AI": "ok"
  },
  "gemini_usage": {
-  "calls": 1,
-  "prompt_tokens": 2233,
-  "candidates_tokens": 300,
-  "total_tokens": 2533,
+  "calls": 2,
+  "prompt_tokens": 12836,
+  "candidates_tokens": 1456,
+  "total_tokens": 14292,
   "estimated_cost_usd": null
  },
  "items": [
+  {
+   "title": "OpenAI and NORAD bring more holiday magic to \u201cNORAD Tracks Santa\u201d",
+   "url": "https://openai.com/index/norad-tracks-santa-2026",
+   "source": "OpenAI",
+   "official": true,
+   "published": "2026-12-14T20:00:00+00:00",
+   "what": "Not stated in the source.",
+   "how": "Families can use ChatGPT for activities like designing an elf outfit, customizing a dream toy, or creating a holiday bedtime story.",
+   "why": "OpenAI says the activities offer simple and playful ways for parents and families to get creative together and continue a tradition that brings generations together.",
+   "mode": "ai",
+   "topics": []
+  },
+  {
+   "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-14T19:00:00+00:00",
+   "what": "Not stated in the source.",
+   "how": "It uses the GPT-6.1 Terra model to process live video feeds of the screen and direct voice input, running tasks at up to 17 times the speed of previous capabilities.",
+   "why": "It matters because OpenAI says it can complete tasks in a fraction of the time a human takes, achieving benchmark task completion in about two minutes compared to 11 minutes previously.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Image & Video",
+    "Research"
+   ]
+  },
+  {
+   "title": "Apple\u2019s iOS 27.3 update expands Siri AI",
+   "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-14T18:32:19+00:00",
+   "what": "Not stated in the source.",
+   "how": "Siri AI can now perform direct actions across Apple apps like Messages, Mail, Music, Photos, and Calendar.",
+   "why": "It matters because users can now ask Siri to actively manage calendar events, create playlists, schedule messages, and organize files and browser tabs rather than just answering basic voice commands.",
+   "mode": "ai",
+   "topics": []
+  },
+  {
+   "title": "The AI clone economy",
+   "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+   "source": "MIT Technology Review",
+   "official": false,
+   "published": "2026-12-14T18:07:49+00:00",
+   "what": "Not stated in the source.",
+   "how": "The startup interviews professionals to learn how they think and prescribe, building an AI clone that pharmaceutical companies can interview more affordably.",
+   "why": "It matters because startups are building a wave of AI clones to simulate real people's preferences and behaviors, though studies show they can sometimes be matched by basic demographic data.",
+   "mode": "ai",
+   "topics": [
+    "Business"
+   ]
+  },
+  {
+   "title": "Meet Skydive",
+   "url": "https://openai.com/index/meet-skydive",
+   "source": "OpenAI",
+   "official": true,
+   "published": "2026-12-14T18:00:00+00:00",
+   "what": "Not stated in the source.",
+   "how": "It is powered by the GPT-6 model family and GPT-6.1 Terra, using a continuous live video feed of the desktop and direct audio streaming instead of screenshots.",
+   "why": "It matters because it allows users to control their computer using voice or text at speeds over 10 times faster than previous ChatGPT computer use capabilities.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Image & Video",
+    "Research"
+   ]
+  },
+  {
+   "title": "Apple CEO John Ternus says he uses AI \u2018many times a day,\u2019 and not just Siri",
+   "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-14T17:37:01+00:00",
+   "what": "Apple CEO John Ternus defended Apple's AI strategy and stated he uses AI tools frequently throughout the day, including both Siri AI and third-party tools.",
+   "how": "Apple integrates features like its always-listening Siri Recap audio intelligence and relies on hardware-isolated local models on Macs, while maintaining a focus on user privacy and security.",
+   "why": "According to Ternus, Apple wants to avoid shipping technology just for the sake of it and instead build products people love while protecting personal privacy and security against cybersecurity risks.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Security"
+   ]
+  },
+  {
+   "title": "Gemini AI is getting a Muse-like agentic makeover",
+   "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-14T17:00:00+00:00",
+   "what": "Google is rolling out an updated Gemini agent featuring a new \"Agent\" tab, continuous conversation threads, and expanded agentic background capabilities.",
+   "how": "The agent runs background and web tasks inside dedicated, hardware-isolated virtual machines, connects to apps like Gmail and Calendar via Google's Personal Intelligence feature, and integrates with Gemini Live.",
+   "why": "Google pitches the updated Gemini agent to provide personal, proactive, and powerful help that allows users to handle multiple tasks through a single continuous thread.",
+   "mode": "ai",
+   "topics": [
+    "Models"
+   ]
+  },
+  {
+   "title": "Google\u2019s new Gemini agent takes on Muse and Instinct",
+   "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-14T17:00:00+00:00",
+   "what": "Google is launching a new Gemini agent accessible via a dedicated \"Agent\" tab to compete with tools like Muse and Instinct.",
+   "how": "The agent connects to Google apps like Calendar, Gmail, Drive, and Messages to monitor products, place orders, make phone calls on behalf of users, and process video feeds through Gemini Live.",
+   "why": "Not stated in the source.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Image & Video"
+   ]
+  },
+  {
+   "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+   "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+   "source": "MIT Technology Review",
+   "official": false,
+   "published": "2026-12-14T10:00:00+00:00",
+   "what": "Startups like Brox are paying doctors up to $500 an hour to interview and build AI clones of themselves for pharmaceutical and market research.",
+   "how": "Startups interview medical specialists about their decision-making processes\u2014initially via humans and later through AI agents\u2014to train large language models to respond just like those individual doctors.",
+   "why": "Drug companies pay for access to these clones because they offer a cheaper and faster way to conduct market research compared to polling human physicians directly.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Business",
+    "Research",
+    "Health"
+   ]
+  },
+  {
+   "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+   "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+   "source": "OpenAI",
+   "official": true,
+   "published": "2026-12-14T00:00:00+00:00",
+   "what": "Not stated in the source.",
+   "how": "She brings Figma designs into Codex to create live interactive previews, make pull requests, and generate draft animations like an ASCII rabbit.",
+   "why": "It matters because it allows a designer to ship production changes and complete animations in minutes instead of waiting for engineering handoffs or spending weeks animating by hand.",
+   "mode": "ai",
+   "topics": []
+  },
   {
    "title": "In 2027, Apple could launch smart glasses and so many iPhones",
    "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
@@ -44,6 +188,21 @@
    "topics": [
     "Models",
     "Research",
+    "Security"
+   ]
+  },
+  {
+   "title": "There\u2019s more to the AI viking slop that\u2019s circulating on the internet",
+   "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-13T16:00:00+00:00",
+   "what": "AI-generated videos, songs, and point-of-view content depicting idealized Viking themes\u2014often referred to as \"Viking slop\"\u2014are circulating widely across platforms like TikTok and Spotify.",
+   "how": "Image and video generators use diffusion processes to transform pixels into outputs matching user prompts, drawing on modern pop-culture interpretations rather than historical records due to a lack of factual training data from ancient eras.",
+   "why": "According to experts cited in the article, this content accelerates the passive adoption of misinformation, propagates toxic masculinity themes historically co-opted by white supremacists, and serves as a sneaky recruitment tactic for extremist groups.",
+   "mode": "ai",
+   "topics": [
+    "Image & Video",
     "Security"
    ]
   },
@@ -2961,133 +3120,6 @@
     "Models",
     "Robotics",
     "Research"
-   ]
-  },
-  {
-   "title": "How agents are reshaping software engineering",
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-   "source": "Google AI",
-   "official": true,
-   "published": "2026-11-30T17:00:00+00:00",
-   "what": "Google DeepMind's Varun Mohan and his team are introducing new agentic features to Google Antigravity, including Orchestrator, /swarm, and Remote Agents.",
-   "how": "These tools use Gemini 4 models (Neon, Hydrogen, and Carbon) to handle planning, execution, and testing across repositories, with Orchestrator dynamically switching models inside a single task.",
-   "why": "They allow engineers to manage complex, multi-step coding tasks across repositories, run long-horizon workflows, and handle tasks 19% faster while using 24% less quota.",
-   "mode": "ai",
-   "topics": [
-    "Models"
-   ]
-  },
-  {
-   "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-   "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-   "source": "Hugging Face",
-   "official": true,
-   "published": "2026-11-30T15:10:01+00:00",
-   "what": "IBM's Docling team is releasing Granite Docling V2, which includes two compact, open models that convert pages into structured documents in a single step.",
-   "how": "The models keep the layout, reading order, and elements like tables and formulas intact using DocLang, an open format for documents developed by a working group including IBM and NVIDIA.",
-   "why": "They set the accuracy-speed frontier across ten document conversion benchmarks, providing output that converts easily into Markdown, HTML, or JSON for search, RAG, and agents.",
-   "mode": "ai",
-   "topics": [
-    "Models"
-   ]
-  },
-  {
-   "title": "We're rolling out a new model training control for Search Services History.",
-   "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-   "source": "Google AI",
-   "official": true,
-   "published": "2026-11-30T15:00:00+00:00",
-   "what": "Google is introducing a new setting that lets users keep Search Services History on while opting out of having future activity in Search services used to train generative AI models.",
-   "how": "The setting is rolling out globally over the coming months and can be managed through the Search Services History page.",
-   "why": "It gives users more granular control over their data.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Research"
-   ]
-  },
-  {
-   "title": "AutoFA: Towards Targeted AI Improvement",
-   "url": "https://huggingface.co/blog/nvidia/autofa",
-   "source": "Hugging Face",
-   "official": true,
-   "published": "2026-11-30T13:56:10+00:00",
-   "what": "Nvidia announced AutoFA, a new open-source toolkit for failure analysis designed to move beyond aggregate scores and static taxonomies.",
-   "how": "AutoFA analyzes evaluation runs through top-down taxonomy classification using an agentic judge and bottom-up failure discovery via an auto research loop where a coding agent builds and evaluates Python detectors.",
-   "why": "Nvidia states that predefined categories obscure distinct underlying mechanisms, making it difficult to maintain a comprehensive taxonomy without continuous human oversight.",
-   "mode": "ai",
-   "topics": [
-    "Research"
-   ]
-  },
-  {
-   "title": "Edge AI in wonderland",
-   "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-   "source": "Hugging Face",
-   "official": true,
-   "published": "2026-11-30T11:16:32+00:00",
-   "what": "The author showcased edge AI capabilities, highlighting pre-optimized models like the Qwen3-TTS and Phonon-31M text-to-speech models running locally on devices.",
-   "how": "The models operate locally in real time on Arm CPUs and devices like the vivo X300 and Raspberry Pi 5 without needing an internet connection.",
-   "why": "The author states that edge AI ensures devices remain useful and intelligent even when connectivity is unreliable, slow, or non-existent.",
-   "mode": "ai",
-   "topics": [
-    "Models"
-   ]
-  },
-  {
-   "title": "AI learns from us. How can we learn from AI?",
-   "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
-   "source": "MIT Technology Review",
-   "official": false,
-   "published": "2026-11-30T10:00:00+00:00",
-   "what": "An excerpt from Grace Huckins's upcoming book explored the challenges and potential methods for humans to learn from the complex insights of deep neural networks.",
-   "how": "Researchers like Google DeepMind's Been Kim are drawing inspiration from pedagogy and human teaching methods\u2014such as focusing on the zone of proximal development\u2014to test transferring knowledge from AI systems like AlphaZero to chess grandmasters.",
-   "why": "It matters because figuring out what neural networks learn is a major problem, and as Mario Krenn notes, generating computer solutions that physicists cannot understand threatens the core goal of physics to understand everything from first principles.",
-   "mode": "ai",
-   "topics": []
-  },
-  {
-   "title": "Netomi unlocks the agentic web for the enterprise",
-   "url": "https://openai.com/business/customer-stories/netomi-2026",
-   "source": "OpenAI",
-   "official": true,
-   "published": "2026-11-30T08:00:00+00:00",
-   "what": "Netomi launched its Agentic Digital Experience (ADX) Studio, which uses OpenAI models to shape a brand's digital world in real time as each customer explores.",
-   "how": "It combines stream-based agentic systems, graph-structured digital world models, and primed reasoning to reason across customer signals and enterprise objectives.",
-   "why": "It enables global enterprises to operate their entire digital presence as one intelligent system that continuously adapts to each customer.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Business"
-   ]
-  },
-  {
-   "title": "People must remain in control of the future",
-   "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-   "source": "OpenAI",
-   "official": true,
-   "published": "2026-11-30T00:00:00+00:00",
-   "what": "Sam Altman, Greg Brockman, and OpenAI published their perspective on ensuring people remain in control of the future of AI and proposed principles for shared standards.",
-   "how": "They propose evolving limits on superintelligence and requiring progress beyond capability thresholds to demonstrate that sufficient safeguards are in place, using perplexity as a model IQ approximation.",
-   "why": "They believe shared standards are essential to ensure that progress can continue safely without putting more cautious labs at a competitive disadvantage, preventing the loss of humanity's control over its future.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Research"
-   ]
-  },
-  {
-   "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-   "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-   "source": "OpenAI",
-   "official": true,
-   "published": "2026-11-30T00:00:00+00:00",
-   "what": "Smart Biz iT is building SecuriNav, a cyber coach for small businesses, and utilizing an OpenAI dot named Alfred as a chief of staff.",
-   "how": "Founder Shawn Thornton uses ChatGPT and his dot to coordinate tasks, catch bugs like a flawed payment flow, gather evidence for security reviews, and develop SecuriNav.",
-   "why": "It helps a small team manage client work and product development more efficiently while putting practical cybersecurity within reach of small businesses.",
-   "mode": "ai",
-   "topics": [
-    "Security"
    ]
   }
  ]
