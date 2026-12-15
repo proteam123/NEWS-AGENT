@@ -1,22 +1,79 @@
 {
- "updated": "2026-12-14T19:25:28.264610+00:00",
+ "updated": "2026-12-15T03:41:23.364718+00:00",
  "sources": {
-  "MIT Technology Review": "ok",
   "The Verge": "ok",
   "TechCrunch": "ok",
-  "Google DeepMind": "ok",
-  "Hugging Face": "ok",
+  "MIT Technology Review": "ok",
+  "Google DeepMind": "failed: ParseError",
+  "Google AI": "ok",
   "OpenAI": "ok",
-  "Google AI": "ok"
+  "Hugging Face": "ok"
  },
  "gemini_usage": {
   "calls": 2,
-  "prompt_tokens": 12836,
-  "candidates_tokens": 1456,
-  "total_tokens": 14292,
+  "prompt_tokens": 12006,
+  "candidates_tokens": 1199,
+  "total_tokens": 13205,
   "estimated_cost_usd": null
  },
  "items": [
+  {
+   "title": "Oracle thumbs its nose at AI bears, says it\u2019s \u2018fully funded\u2019 through 2030 for its AI build out",
+   "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-15T00:46:47+00:00",
+   "what": "Oracle announced in its second-quarter earnings report that it is fully funded for its fiscal 2027 through fiscal 2030 AI infrastructure build-out and has completed its gigawatt-scale data center campus in Abilene, Texas.",
+   "how": "Oracle achieved this by beating revenue expectations, raising additional debt and equity, and deferring upfront cash outlays through customer prepayments, customer-provided hardware, and vendor financing.",
+   "why": "It matters because Oracle serves as a major financial bellwether for the entire AI infrastructure boom amid ongoing investor concerns over sustainability and capital expenditure.",
+   "mode": "ai",
+   "topics": [
+    "Business"
+   ]
+  },
+  {
+   "title": "Kodiak launches daily driverless freight runs in Texas",
+   "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-14T22:00:00+00:00",
+   "what": "Kodiak AI launched daily driverless freight operations for Ikea between Dallas and Houston, removing human safety drivers from long-haul semitrucks on public highways.",
+   "how": "The company relied on internal benchmarks, its Autonomy Readiness Measure hitting 100 percent, and workflow adaptations from deploying 37 driverless trucks on private roads in the Permian Basin.",
+   "why": "Kodiak aims to close the gap with better-capitalized rivals in the autonomous trucking race while establishing a continuous operation as the basis for the company's future.",
+   "mode": "ai",
+   "topics": [
+    "Security"
+   ]
+  },
+  {
+   "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+   "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+   "source": "Hugging Face",
+   "official": true,
+   "published": "2026-12-14T21:49:44+00:00",
+   "what": "IBM Research announced Programmatic Inference (ProgInf), a training and inference recipe designed to fix checkable requirements that language models miss.",
+   "how": "ProgInf works using a Program Generator trained with a lightweight LoRA adapter to write request-specific Python programs, and an Executor that answers model calls using the Granite base model.",
+   "why": "IBM Research says ProgInf raises average instruction-following benchmark scores and matches the performance of larger base models while helping applications reliably check and repair outputs.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Research"
+   ]
+  },
+  {
+   "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+   "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-14T20:41:52+00:00",
+   "what": "Perplexity closed a new funding round at a $35 billion valuation with substantial backing from Nvidia.",
+   "how": "Not stated in the source.",
+   "why": "The funding highlights continued money flowing into enterprise agents and serves as welcome news for the company following skepticism in the AI browser market.",
+   "mode": "ai",
+   "topics": [
+    "Business"
+   ]
+  },
   {
    "title": "OpenAI and NORAD bring more holiday magic to \u201cNORAD Tracks Santa\u201d",
    "url": "https://openai.com/index/norad-tracks-santa-2026",
@@ -26,6 +83,34 @@
    "what": "Not stated in the source.",
    "how": "Families can use ChatGPT for activities like designing an elf outfit, customizing a dream toy, or creating a holiday bedtime story.",
    "why": "OpenAI says the activities offer simple and playful ways for parents and families to get creative together and continue a tradition that brings generations together.",
+   "mode": "ai",
+   "topics": []
+  },
+  {
+   "title": "OpenAI\u2019s Skydive offers high-speed voice-controlled computer use",
+   "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-14T19:38:11+00:00",
+   "what": "OpenAI announced Skydive, a new desktop ChatGPT app feature that allows users to control computers via high-speed voice commands.",
+   "how": "The feature combines voice interactions and AI computer use at low latency using a capable model like Astra, infrastructure investment, and a two-stage real-time safety probe stack.",
+   "why": "OpenAI says the feature works 17x faster than its existing Voice offering and enables powerful computer use cases, including accessible computing for individuals with hand pain or muscular dystrophy.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Research",
+    "Security"
+   ]
+  },
+  {
+   "title": "Apple says Siri Recap and Live Rewind won\u2019t ship with its latest software update",
+   "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-14T19:32:28+00:00",
+   "what": "Apple announced that audio intelligence tools Siri Recap and Live Rewind will not ship with its latest 27.3 software update and are being delayed.",
+   "how": "Apple kept the features in developer and public betas while continuing to refine them and address community feedback.",
+   "why": "Apple delayed the release to ensure the features receive proper polish and to address feedback before a global rollout.",
    "mode": "ai",
    "topics": []
   },
@@ -69,6 +154,21 @@
    "mode": "ai",
    "topics": [
     "Business"
+   ]
+  },
+  {
+   "title": "Is insurance the answer?",
+   "url": "https://openai.com/index/is-insurance-the-answer",
+   "source": "OpenAI",
+   "official": true,
+   "published": "2026-12-14T18:00:00+00:00",
+   "what": "Dean Ball published an analysis examining insurance as a potential governance mechanism and regulatory framework for frontier AI development.",
+   "how": "It works by having insurers price risk and select independent technical assessment bodies for industry actors, providing a market-driven alternative to purely advisory or rigid top-down government regulations.",
+   "why": "It matters because it creates a middle ground that incentivizes safety without overly throttling innovation, backed by the severe financial consequences insurers face if they underwrite harmful outcomes.",
+   "mode": "ai",
+   "topics": [
+    "Regulation",
+    "Security"
    ]
   },
   {
@@ -133,6 +233,21 @@
    ]
   },
   {
+   "title": "Preserving human understanding in the age of superintelligence",
+   "url": "https://openai.com/index/preserving-human-understanding",
+   "source": "OpenAI",
+   "official": true,
+   "published": "2026-12-14T12:00:00+00:00",
+   "what": "OpenAI published a post by Kai Chen and OpenAI discussing the importance of preserving human understanding, agency, and intellectual development in an era of superintelligence.",
+   "how": "It is addressed through internal research commitments such as training under weaker supervision, improving model legibility, scaling test-time compute transparently, and investing in interpretability tools.",
+   "why": "It matters because relying entirely on AI delegation risks eroding human independent judgment and leaving humanity as stagnant dependents of efficient systems they no longer understand.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Research"
+   ]
+  },
+  {
    "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
    "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
    "source": "MIT Technology Review",
@@ -148,6 +263,30 @@
     "Research",
     "Health"
    ]
+  },
+  {
+   "title": "How teams across MIXI build software with Codex",
+   "url": "https://openai.com/business/customer-stories/mixi-codex",
+   "source": "OpenAI",
+   "official": true,
+   "published": "2026-12-14T00:00:00+00:00",
+   "what": "MIXI reported on its companywide adoption of OpenAI's Codex to assist employees across departments with tasks ranging from software prototyping to mobile game quality assurance.",
+   "how": "Employees and testers use Codex alongside tools like the MCP and RomiCore SDK to write code, generate tests, and connect AI to physical hardware and mobile devices.",
+   "why": "MIXI says Codex helps teams bring ideas to market much faster, automate routine checks, and allow non-technical employees to build working software prototypes.",
+   "mode": "ai",
+   "topics": []
+  },
+  {
+   "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+   "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+   "source": "OpenAI",
+   "official": true,
+   "published": "2026-12-14T00:00:00+00:00",
+   "what": "Ollive AI announced it is building an insurance layer for AI liability using OpenAI's Decisions API and Codex.",
+   "how": "It works by using the Decisions API to check agent conversations against industry rules or contract terms, and Codex to retrieve findings, identify violations, and test fixes.",
+   "why": "It matters because it helps companies precisely detect when AI agents act outside compliance requirements and allows developers to safely test fixes before deployment.",
+   "mode": "ai",
+   "topics": []
   },
   {
    "title": "At CodeRabbit, a designer turns ideas into software with Codex",
@@ -3104,22 +3243,6 @@
    "mode": "ai",
    "topics": [
     "Security"
-   ]
-  },
-  {
-   "title": "State of Open Source on Hugging Face: Fall 2026",
-   "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-   "source": "Hugging Face",
-   "official": true,
-   "published": "2026-11-30T22:15:02+00:00",
-   "what": "Hugging Face published an analysis of the open-source AI landscape highlighting rapid adoption of open models, community growth, and rising diversity in datasets.",
-   "how": "The platform analyzed community activity, model downloads, likes, and publication metrics across the Hugging Face Hub.",
-   "why": "It demonstrates how open models are putting price pressure on AI while offering competitive capabilities at substantially lower token prices and expanding into new modalities like robotics and geospatial data.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Robotics",
-    "Research"
    ]
   }
  ]
