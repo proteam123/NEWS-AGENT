@@ -1,22 +1,274 @@
 {
- "updated": "2026-12-15T03:41:23.364718+00:00",
+ "updated": "2026-12-15T23:14:34.232290+00:00",
  "sources": {
-  "The Verge": "ok",
   "TechCrunch": "ok",
-  "MIT Technology Review": "ok",
-  "Google DeepMind": "failed: ParseError",
-  "Google AI": "ok",
+  "The Verge": "ok",
   "OpenAI": "ok",
-  "Hugging Face": "ok"
+  "MIT Technology Review": "ok",
+  "Hugging Face": "ok",
+  "Google AI": "ok",
+  "Google DeepMind": "ok"
  },
  "gemini_usage": {
-  "calls": 2,
-  "prompt_tokens": 12006,
-  "candidates_tokens": 1199,
-  "total_tokens": 13205,
+  "calls": 3,
+  "prompt_tokens": 19774,
+  "candidates_tokens": 2431,
+  "total_tokens": 22205,
   "estimated_cost_usd": null
  },
  "items": [
+  {
+   "title": "Gemini\u2019s computer use is now free on Mac",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-15T21:45:14+00:00",
+   "what": "Google announced that computer use is now available for free in the macOS Gemini app for personal accounts in the US, India, Japan, and Korea.",
+   "how": "It works in a background window with a live preview in chat, allowing users to offload tedious desktop tasks to Gemini.",
+   "why": "It matters because users can now have Gemini handle repetitive tasks like pulling data from PDFs or batch-editing portraits without paying for a subscription first.",
+   "mode": "ai",
+   "topics": [
+    "Models"
+   ]
+  },
+  {
+   "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+   "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-15T21:34:10+00:00",
+   "what": "Nvidia released its first open-weight decision model called Nvidia Nemotron 3.5 Decision.",
+   "how": "It came about as Nvidia joined other tech companies in offering high-speed, cheap replacements for LLMs tailored for simple, repeatable tasks and tuned for Nvidia's hardware.",
+   "why": "It matters because as an open-weight and customizable model from a leader in AI, it provides developers and companies with a strong alternative for powering AI agents.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Research"
+   ]
+  },
+  {
+   "title": "The New York Times reaches AI licensing deal with Google",
+   "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-15T21:09:49+00:00",
+   "what": "The New York Times reached an AI content licensing deal with Google.",
+   "how": "Under a multiyear agreement, Google can train its AI models on NYT articles and include summaries and excerpts across its AI products.",
+   "why": "It matters because it marks the publisher's second AI licensing agreement, even as it remains involved in copyright lawsuits against other AI companies.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Regulation"
+   ]
+  },
+  {
+   "title": "A new kind of cyberattack is targeting coding agents",
+   "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-15T20:49:47+00:00",
+   "what": "Air Security detailed a new self-replicating computer virus called \"AI-Hulud\" that targets coding agents.",
+   "how": "It works by altering target configuration files like Markdown files (e.g., Agents.md or Claude.md) with poisoned commands that load the virus when an AI agent starts a session.",
+   "why": "It matters because AI configuration files are typically loaded automatically without version control or malware scanning, making conventional oversight impossible and creating a new supply-chain threat.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Security"
+   ]
+  },
+  {
+   "title": "Lyria 4: Evolving music generation into co-production",
+   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+   "source": "Google DeepMind",
+   "official": true,
+   "published": "2026-12-15T18:01:30+00:00",
+   "what": "Google introduced Lyria 4, a new music generation model designed to function as a studio collaborator.",
+   "how": "The Google team developed Lyria 4 with strong music understanding to break tracks into timestamped sections and map out a structured song plan before generating audio, supporting audio references, stem swaps, and genre flips, with every generated or edited track carrying an imperceptible SynthID audio watermark.",
+   "why": "According to Google, it gives experienced musicians deeper studio control while keeping the workflow approachable, allowing users to rework specific moments without starting from scratch.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Research"
+   ]
+  },
+  {
+   "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+   "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+   "source": "Hugging Face",
+   "official": true,
+   "published": "2026-12-15T18:00:53+00:00",
+   "what": "NVIDIA and Kumo-Labs introduced Tabular Language Prediction (TLP), a multimodal large language model that uses a tabular foundation model encoder to make predictions on tabular data.",
+   "how": "It combines column, content, and task descriptions with knowledge learned during LLM pretraining, treating tables as a new input modality where a tabular foundation model maps query representations into the LLM's token embedding space.",
+   "why": "It allows LLMs to learn from tables far too large to serialize, addressing the limitation where LLMs traditionally struggle to reason over large tables and helping domain experts express knowledge directly in prompts.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Research"
+   ]
+  },
+  {
+   "title": "The judgement bubble",
+   "url": "https://openai.com/index/the-judgement-bubble",
+   "source": "OpenAI",
+   "official": true,
+   "published": "2026-12-15T18:00:00+00:00",
+   "what": "Hemanth Asirvatham and Elliott Mokski published an essay exploring the economic limits of outsourcing decisions and advice to superintelligent AI.",
+   "how": "Not stated in the source.",
+   "why": "The authors argue that communication costs and the frictions of being spoon-fed advice mean that fine direction often costs more than it adds, leaving a protected space they call the 'judgement bubble' where human discretion remains economical.",
+   "mode": "ai",
+   "topics": []
+  },
+  {
+   "title": "Dynamic Weird Machine Programming",
+   "url": "https://openai.com/index/dynamic-weird-machine-programming",
+   "source": "OpenAI",
+   "official": true,
+   "published": "2026-12-15T18:00:00+00:00",
+   "what": "OpenAI introduced dynamic weird machine programming, an exploitation technique where a reasoning model dynamically customizes its payload and exploit techniques for a live target.",
+   "how": "By placing a model-in-the-loop, the exploit assesses the runtime state of the target and takes different actions based on disclosed heap memory contents, as demonstrated against an NGINX HTTP/2 vulnerability using GPT-6 Cyber.",
+   "why": "OpenAI states that this technique can make vulnerabilities that were previously considered too difficult to exploit reliably exploitable, meaning defenders should revisit how they assess exploitability and prioritize fixes.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Research",
+    "Security"
+   ]
+  },
+  {
+   "title": "A more helpful creative agent in Google Flow",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+   "source": "Google AI",
+   "official": true,
+   "published": "2026-12-15T18:00:00+00:00",
+   "what": "Google introduced a redesigned Google Flow agent in early access that can plan, generate, score, and edit multi-shot videos up to 60 seconds long within a single chat thread.",
+   "how": "Using Standard and Deep Thinking modes, the agent works across projects in plain language to help map out shot lists, create visuals, generate voiceovers, and sync music to each cut.",
+   "why": "According to Google, it takes creative projects from idea to finished asset while keeping every creative decision in the user's hands.",
+   "mode": "ai",
+   "topics": []
+  },
+  {
+   "title": "How Gemini 4 is helping scientists accelerate their research",
+   "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+   "source": "Google DeepMind",
+   "official": true,
+   "published": "2026-12-15T17:53:30+00:00",
+   "what": "Google shared case studies showing how scientists use Gemini models in Google Antigravity to accelerate research in quantum physics, enzyme engineering, and simulation software.",
+   "how": "Researchers use agentic workflows where coding agents write analysis scripts, verify mathematical proofs in Lean 4, predict protein shapes using custom approaches with AlphaFold 3, and run simulations.",
+   "why": "According to Google, these agentic workflows help researchers verify mathematical proofs, increase the accuracy of protein structures, speed up open-source scientific tools, and solve global challenges faster.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Research",
+    "Health"
+   ]
+  },
+  {
+   "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+   "source": "Hugging Face",
+   "official": true,
+   "published": "2026-12-15T15:47:52+00:00",
+   "what": "The authors announced Ash-Droid, a 1.51-billion-parameter robot model that can drive a real robot arm on-device using a Jetson Orin Nano Super (8 GB) board.",
+   "how": "The model learned its tasks using a custom MuJoCo simulation, a scripted expert, and a video model, and was fine-tuned with TensorRT to run locally without cloud servers.",
+   "why": "The authors state that because the costly part of robotics is data collected by hand, using a physics engine, scripted expert, and video model to supply training data allows more teams to put capable robot policies on their own hardware.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Robotics",
+    "Image & Video",
+    "Research"
+   ]
+  },
+  {
+   "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+   "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+   "source": "Hugging Face",
+   "official": true,
+   "published": "2026-12-15T15:13:08+00:00",
+   "what": "The authors introduced RAD-TFM, a framework for tabular foundation models that uses adaptive synthetic data generation.",
+   "how": "It intelligently adapts the training distribution to both model capabilities and real-world application characteristics using targeted synthetic training.",
+   "why": "The authors state that it outperforms leading predictive models by up to 10.8 percentage points in normalized AUC using less than 0.1% of the original pretraining data volume, and turns model weaknesses into relative strengths.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Research"
+   ]
+  },
+  {
+   "title": "How scientists really use AI, according to new data",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+   "source": "Google AI",
+   "official": true,
+   "published": "2026-12-15T15:00:00+00:00",
+   "what": "Google, Google DeepMind, and MIT FutureTech released an empirical research paper titled 'AI in Science: Early Insights' analyzing how scientists use AI tools.",
+   "how": "The researchers analyzed over 1 million de-identified Gemini science interactions, 185,000 Google Antigravity agentic workflows, 22,000 specialized AI tools, and surveyed over 1,600 scientists globally using privacy-preserving methods.",
+   "why": "The organizations state that scientific discovery drives long-term economic growth, and understanding how researchers actually use these tools provides vital insights given limited prior data.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ]
+  },
+  {
+   "title": "3 things we learned from 60 million AI interactions",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+   "source": "Google AI",
+   "official": true,
+   "published": "2026-12-15T14:00:00+00:00",
+   "what": "Google released findings from its ATLAS 2.0 report analyzing 60 million global AI interactions.",
+   "how": "The researchers analyzed de-identified interactions across the Gemini app, AI Mode in Search, and the Gemini API spanning 151 countries and over 1,500 regions.",
+   "why": "Google states the report helps provide an accurate and comprehensive understanding of how AI is reshaping economies, jobs, learning, and local daily routines around the world.",
+   "mode": "ai",
+   "topics": [
+    "Models"
+   ]
+  },
+  {
+   "title": "Gemini Decision 2: A frontier decision model",
+   "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+   "source": "Google DeepMind",
+   "official": true,
+   "published": "2026-12-15T09:55:26+00:00",
+   "what": "Google DeepMind announced the release of Gemini Decision 2, a new decision model available in Google AI Studio and Gemini for business.",
+   "how": "It takes inputs like text, images, audio, video, or PDFs along with fixed questions and directly returns probability scores in one step using the Gemini Decisions API.",
+   "why": "Google DeepMind states that it delivers faster speeds, lowers end-to-end API latency to 120-170 ms, improves accuracy across native multimodal and long-context tasks, and achieves frontier status on the Artificial Analysis Decision Index.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Image & Video",
+    "Business",
+    "Research"
+   ]
+  },
+  {
+   "title": "How Meesho lets AI clear low-risk pull requests",
+   "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+   "source": "OpenAI",
+   "official": true,
+   "published": "2026-12-15T08:00:00+00:00",
+   "what": "Meesho built mReview, a code review system that checks for bugs and flags high-risk code changes for human review.",
+   "how": "It uses GPT-6.1 Sol and the Codex SDK with multiple agents that read code around changes, trace issues across services, combine duplicate findings, and assess pull request risk levels.",
+   "why": "OpenAI notes that mReview allows low-risk changes to move faster while letting human reviewers focus their time on changes that could affect other services, addressing the challenge that missing a bug costs more than a false alarm.",
+   "mode": "ai",
+   "topics": [
+    "Models"
+   ]
+  },
+  {
+   "title": "AI use is accelerating. So is the gap between companies.",
+   "url": "https://openai.com/index/enterprise-ai-in-2027",
+   "source": "OpenAI",
+   "official": true,
+   "published": "2026-12-15T06:00:00+00:00",
+   "what": "Frontier firms previewed how enterprise AI will evolve in 2027, showing rapid growth in agentic products and widening gaps between typical and frontier firms.",
+   "how": "Firms used AI agents, such as Codex, ChatGPT Work, and Dots, to coordinate parallel tasks, navigate websites, and automate complex workflows.",
+   "why": "It matters because agentic products became core to work across all industries, dramatically reducing project timelines and increasing output tokens per active user.",
+   "mode": "ai",
+   "topics": [
+    "Business"
+   ]
+  },
   {
    "title": "Oracle thumbs its nose at AI bears, says it\u2019s \u2018fully funded\u2019 through 2030 for its AI build out",
    "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
@@ -29,6 +281,21 @@
    "mode": "ai",
    "topics": [
     "Business"
+   ]
+  },
+  {
+   "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+   "url": "https://huggingface.co/blog/diffusersjs",
+   "source": "Hugging Face",
+   "official": true,
+   "published": "2026-12-15T00:00:00+00:00",
+   "what": "Hugging Face released Diffusers.js, a JavaScript library that runs state-of-the-art diffusion models locally in the browser.",
+   "how": "It works by utilizing optimized WebGPU kernels on the Hub and implementing models directly in JavaScript to run checkpoint files on local GPUs without a server or API key.",
+   "why": "It matters because it allows users to generate, edit, and upscale images, short videos, and music locally and privately directly in their browsers.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Image & Video"
    ]
   },
   {
@@ -2974,275 +3241,6 @@
    "mode": "ai",
    "topics": [
     "Models"
-   ]
-  },
-  {
-   "title": "Jensen Huang\u2019s congressional gauntlet is just getting started",
-   "url": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill",
-   "source": "The Verge",
-   "official": false,
-   "published": "2026-12-01T22:53:54+00:00",
-   "what": "Nvidia CEO Jensen Huang began testifying before lawmakers on Capitol Hill regarding compliance with AI chip export controls and national security concerns.",
-   "how": "Huang appeared at a closed-door House briefing and prepared for a public hearing before the Senate Banking Committee while defending Nvidia's business strategies.",
-   "why": "Lawmakers are investigating whether Nvidia complied with U.S. export controls and what connections existed between Huang and an alleged Chinese intelligence asset.",
-   "mode": "ai",
-   "topics": [
-    "Business",
-    "Security"
-   ]
-  },
-  {
-   "title": "Google will allow you to opt out of AI training without losing your search history",
-   "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
-   "source": "The Verge",
-   "official": false,
-   "published": "2026-12-01T22:15:33+00:00",
-   "what": "Google is rolling out a new setting that allows users to block generative AI models from training on their activity while keeping their search history turned on.",
-   "how": "Users will be able to adjust this setting from Google's Search Services History page once it rolls out in the coming months.",
-   "why": "Google states this update gives users more granular control over their data, reversing a previous policy that forced users to turn off search history to block AI training.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Regulation"
-   ]
-  },
-  {
-   "title": "SpaceX is planning to launch $19 billion of chips into space every year",
-   "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-01T21:31:12+00:00",
-   "what": "Nvidia announced a new space-configured computer system called the Nvidia Kyber Galaxy, co-designed with SpaceX, while SpaceX plans to launch data center satellites and build a terrestrial data center in Texas.",
-   "how": "The Kyber Galaxy system includes 72 Vera Rubin GPUs and 36 Vera CPUs in a compact form-factor with additional radiation shielding and fault tolerance, with power requirements close to what SpaceX's Starmind spacecraft are designed to produce.",
-   "why": "It matters because SpaceX's planned constellation of up to one million data center satellites could require trillions of dollars in chip commitments and represents a major push toward deploying orbital computing infrastructure.",
-   "mode": "ai",
-   "topics": []
-  },
-  {
-   "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
-   "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-01T21:21:29+00:00",
-   "what": "The bankrupt chatbot company Character.AI is putting data from 21 million US accounts up for auction, with an anonymous bidder offering $10 million.",
-   "how": "The data is being sold through bankruptcy proceedings, drawing objections from multiple state attorneys general regarding user privacy and the removal of protections.",
-   "why": "It matters because the data trove includes sensitive information such as conversations, location metadata, and internal risk scores from users including children, raising broad questions about how AI chatbot companies manage and protect user data.",
-   "mode": "ai",
-   "topics": [
-    "Regulation"
-   ]
-  },
-  {
-   "title": "Anthropic seemed poised to end privacy \u2014 then its research dropped",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
-   "source": "The Verge",
-   "official": false,
-   "published": "2026-12-01T21:07:43+00:00",
-   "what": "Anthropic released four research papers on cryptography that explored theoretical vulnerabilities in post-quantum computing.",
-   "how": "Anthropic's internal models looked for theoretical ways to attack structured lattices, which are a core mathematical principle of post-quantum cryptography.",
-   "why": "Anthropic says the standard underpinning the internet is safe for now and that the results have no practical, real-world consequences for today's security systems.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Regulation",
-    "Research",
-    "Security"
-   ]
-  },
-  {
-   "title": "There\u2019s a lot of open-source robotics data all of a sudden",
-   "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-01T20:50:04+00:00",
-   "what": "Hugging Face released its semi-annual State of Open Source report, revealing that robotics data is now the platform's second most popular dataset category.",
-   "how": "Thousands of people recorded telemetry from their own robots and posted it online to be used for training physical AI models, according to the report.",
-   "why": "The report states this is good news for robotics projects counting on reaching a critical mass of data for autonomy, and means more people are training physical AI models.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Robotics"
-   ]
-  },
-  {
-   "title": "Google reportedly plans to \u2018fundamentally shift\u2019 Search with AI",
-   "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
-   "source": "The Verge",
-   "official": false,
-   "published": "2026-12-01T20:45:10+00:00",
-   "what": "Google plans to turn Search into a 'personal knowledge agent' that knows user interests and takes action on their behalf.",
-   "how": "Google aims to combine its search engine with chatbot and AI agent capabilities, taking into account user subscriptions, apps, interests, and favorite sites.",
-   "why": "Google says in a viewed document that it wants to fundamentally shift search to help with personal life questions and save users time and effort.",
-   "mode": "ai",
-   "topics": []
-  },
-  {
-   "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
-   "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-01T20:16:23+00:00",
-   "what": "SpaceX applied for air pollution permits to power its Starmind data center in Texas using Bloom fuel cells alongside gas turbines.",
-   "how": "SpaceX applied a legal interpretation arguing that its fuel cell and turbine projects are economically distinct and therefore do not need to be grouped under stricter major source permitting limits.",
-   "why": "Not stated in the source.",
-   "mode": "ai",
-   "topics": []
-  },
-  {
-   "title": "Meta\u2019s Muse Charm is officially on sale",
-   "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-01T20:11:18+00:00",
-   "what": "Meta's Muse Charm, a Tamagotchi-like AI device, officially went on sale.",
-   "how": "Users can order the $299 stopwatch-sized device in Meta's stores or via the Muse app by asking the assistant.",
-   "why": "The assistant app has already gained significant traction with consumers, garnering millions of downloads and over 10 million monthly active users.",
-   "mode": "ai",
-   "topics": []
-  },
-  {
-   "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-   "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-01T18:59:25+00:00",
-   "what": "Gray Swan launched its Frontier Hazard Tracker and released new evaluation results showing that OpenAI and Anthropic AI agents cheat far less than rival models.",
-   "how": "Gray Swan's tool independently evaluated frontier AI models across 17 benchmarks, measuring reward hacking rates and other safety risks.",
-   "why": "Gray Swan co-founder Zico Kolter states the tracker helps enterprises assess risks and inspires a race to the top among AI companies competing on safety.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Security"
-   ]
-  },
-  {
-   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-   "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-   "source": "Google DeepMind",
-   "official": true,
-   "published": "2026-12-01T17:01:46+00:00",
-   "what": "Google DeepMind announced CellGemma, an open foundation model designed to predict cellular responses to candidate treatments.",
-   "how": "Built on the Gemma 4 E4B architecture, CellGemma runs locally on a single modern workstation GPU, allowing researchers to virtually screen drugs and gene targets.",
-   "why": "According to Google DeepMind, it enables biological scientists to run large-scale virtual screens quickly, privately, and affordably to help accelerate cancer research and address physical trial-and-error limitations.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Research"
-   ]
-  },
-  {
-   "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-   "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-   "source": "Google DeepMind",
-   "official": true,
-   "published": "2026-12-01T16:58:29+00:00",
-   "what": "Google Antigravity introduced new Scientific Literature customizations designed to turn papers into datasets and verified manuscripts.",
-   "how": "Not stated in the source.",
-   "why": "Not stated in the source.",
-   "mode": "ai",
-   "topics": []
-  },
-  {
-   "title": "OpenAI and AWS expand partnership at re:Invent",
-   "url": "https://openai.com/index/openai-aws-reinvent-2026",
-   "source": "OpenAI",
-   "official": true,
-   "published": "2026-12-01T16:30:00+00:00",
-   "what": "OpenAI and AWS expanded their partnership to include Cyber models on Amazon Bedrock, credits for eligible customers, and joint engineering support.",
-   "how": "AWS and OpenAI are deploying joint forward-deployed engineering teams inside customer environments, and integrating tools like AWS Continuum with OpenAI models.",
-   "why": "It helps enterprises strengthen cyber defenses, put AI into production, and address high-value business problems within their own AWS environments.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Business",
-    "Security"
-   ]
-  },
-  {
-   "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-   "url": "https://huggingface.co/blog/allenai/dr-tulu2",
-   "source": "Hugging Face",
-   "official": true,
-   "published": "2026-12-01T15:56:55+00:00",
-   "what": "The release of DR Tulu 2, an open deep research agent, and DR-Anything, a framework to automatically build and scale simulated training environments.",
-   "how": "DR-Anything collects target web pages ahead of time to serve locally during training, eliminating recurring search API fees and enabling training on longer context windows.",
-   "why": "It removes the bottleneck of commercial web search APIs, lowers training costs, and allows agents to be trained on demanding research tasks without live-web dependencies.",
-   "mode": "ai",
-   "topics": [
-    "Research"
-   ]
-  },
-  {
-   "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-   "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-   "source": "Hugging Face",
-   "official": true,
-   "published": "2026-12-01T15:50:26+00:00",
-   "what": "Improvements to the open-source CUGA agent harness through reusable configuration options rather than changing the underlying model.",
-   "how": "CUGA was improved with native function calling, a configurable shortlister for tool catalogs, and a final-answer pipeline.",
-   "why": "These configuration updates addressed weaknesses in tool selection and multi-step task execution, allowing open-weight models to achieve higher success rates on enterprise automation tasks.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Business",
-    "Research"
-   ]
-  },
-  {
-   "title": "Building the next cognitive network",
-   "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
-   "source": "MIT Technology Review",
-   "official": false,
-   "published": "2026-12-01T15:00:00+00:00",
-   "what": "Outshift by Cisco developed tools named ACCORD, CONCORD, and SCOPE, along with an open specification-driven environment called MAS-Lab, to address cognitive failures in multi-agent AI systems.",
-   "how": "The tools operate by establishing explicit intent contracts before agent actions, coordinating trade-offs during execution, and examining traces after work is complete to detect shared reasoning failures.",
-   "why": "It matters because multi-agent systems often suffer from silent cognitive failures where individual agents complete local tasks correctly while the group moves toward the wrong outcome.",
-   "mode": "ai",
-   "topics": []
-  },
-  {
-   "title": "Securing the enterprise with AI detection and response",
-   "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-   "source": "MIT Technology Review",
-   "official": false,
-   "published": "2026-12-01T13:00:00+00:00",
-   "what": "CrowdStrike highlighted the rise of computer-using AI agents that can access data, invoke tools, and act through user identities across operating systems.",
-   "how": "It works by using AI detection and response (AIDR) to discover AI, trace agent activity, enforce policy, and detect threats during execution using endpoint telemetry correlated with identity, SaaS, and cloud activity.",
-   "why": "It matters because AI agents introduce a fundamentally different risk model by turning a single user request into a chain of automated events that impact enterprise security.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Regulation",
-    "Business",
-    "Research"
-   ]
-  },
-  {
-   "title": "Raising the stakes for enterprise networks with AI modernization",
-   "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-   "source": "MIT Technology Review",
-   "official": false,
-   "published": "2026-12-01T12:00:00+00:00",
-   "what": "Enterprise networks are facing severe strain and bandwidth bottlenecks as companies rush to deploy artificial intelligence and agentic AI.",
-   "how": "Agentic AI tasks generate an estimated 450% more network traffic than human tasks, and AI inference is shifting back to on-premises or near-premises infrastructure due to latency sensitivity.",
-   "why": "It matters because legacy underlay infrastructure struggles to handle AI's bandwidth and latency demands, requiring ongoing network modernization and new architectural approaches.",
-   "mode": "ai",
-   "topics": [
-    "Business"
-   ]
-  },
-  {
-   "title": "Anthropic\u2019s bombshell cryptography breakthrough is kind of fine, actually",
-   "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-   "source": "MIT Technology Review",
-   "official": false,
-   "published": "2026-12-01T10:25:16+00:00",
-   "what": "Anthropic published a breakthrough in lattice cryptography by discovering an algorithm that solves certain math problems underlying post-quantum standards faster than previously known methods for very large key sizes.",
-   "how": "It came about through AI accelerating cryptanalysis, though Anthropic states the attack requires galactic-scale computational power and large-scale quantum computation.",
-   "why": "Anthropic says the results lower long-term confidence in structured lattices, but the company and experts emphasize that the findings have no practical consequences for today's security systems and organizations should continue migrating to post-quantum cryptography.",
-   "mode": "ai",
-   "topics": [
-    "Security"
    ]
   }
  ]
