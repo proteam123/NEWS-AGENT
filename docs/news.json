@@ -1,22 +1,135 @@
 {
- "updated": "2026-12-16T02:57:37.652577+00:00",
+ "updated": "2026-12-16T14:28:15.333798+00:00",
  "sources": {
-  "MIT Technology Review": "ok",
+  "The Verge": "ok",
   "OpenAI": "ok",
   "TechCrunch": "ok",
-  "The Verge": "ok",
   "Hugging Face": "ok",
-  "Google DeepMind": "failed: ParseError",
+  "Google DeepMind": "ok",
+  "MIT Technology Review": "ok",
   "Google AI": "ok"
  },
  "gemini_usage": {
-  "calls": 2,
-  "prompt_tokens": 10182,
-  "candidates_tokens": 1045,
-  "total_tokens": 11227,
+  "calls": 1,
+  "prompt_tokens": 7210,
+  "candidates_tokens": 683,
+  "total_tokens": 7893,
   "estimated_cost_usd": null
  },
  "items": [
+  {
+   "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+   "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-16T14:00:00+00:00",
+   "what": "Adobe announced it is rolling out a new setting in Creative Cloud apps like Lightroom and Photoshop to let users turn off all generative AI features.",
+   "how": "Users can disable these features by unselecting \"Enable generative AI features\" in the Generative AI menu within Settings after updating their software.",
+   "why": "It matters because it addresses complaints from photographers and creatives who wanted a toggle to turn off AI features due to a lack of clarity on what parts of an image were altered.",
+   "mode": "ai",
+   "topics": [
+    "Image & Video"
+   ]
+  },
+  {
+   "title": "Modernizing enterprise infrastructure for AI",
+   "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+   "source": "MIT Technology Review",
+   "official": false,
+   "published": "2026-12-16T13:30:00+00:00",
+   "what": "Not stated in the source.",
+   "how": "Not stated in the source.",
+   "why": "It matters because artificial intelligence, data sovereignty, regulatory requirements, and cyber resilience are driving IT leaders to reassess cloud-first strategies in favor of hybrid infrastructure.",
+   "mode": "ai",
+   "topics": [
+    "Business",
+    "Security"
+   ]
+  },
+  {
+   "title": "States sue AI giants to halt \u2018ultrahazardous\u2019 AI development",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-16T13:13:06+00:00",
+   "what": "Four state attorneys general filed a lawsuit against major AI companies including OpenAI, Anthropic, Google, Meta, and SpaceX to halt the development and testing of advanced AI models.",
+   "how": "The states filed the lawsuit in the US District Court for the District of Rhode Island, arguing that sophisticated models constitute an \"ultrahazardous activity.\"",
+   "why": "It matters because the states argue these companies are endangering the public by building systems they cannot reliably control, amid stalled national and international regulations.",
+   "mode": "ai",
+   "topics": [
+    "Models"
+   ]
+  },
+  {
+   "title": "Siri AI makes the HomePod Mini 2 smarter but slower",
+   "url": "https://www.theverge.com/tech/1055833/homepod-mini-2-siri-ai-hands-on",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-16T13:00:00+00:00",
+   "what": "Apple launched Siri AI on the HomePod Mini 2 with the release of iOS 27.3 and HomePod Software 27.3.",
+   "how": "It operates through the upgraded chip on the HomePod Mini 2, requiring an Apple Intelligence-capable iPhone on the same network to enable personal context.",
+   "why": "It matters because it brings natural language understanding, personal context, broad world knowledge, and better smart home controls, making smart home management easier and more fluid.",
+   "mode": "ai",
+   "topics": []
+  },
+  {
+   "title": "ChatGPT\u2019s Skydive is a wild vision of the AI computer future",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-16T13:00:00+00:00",
+   "what": "OpenAI introduced Skydive, a voice-controlled computer use mode available in ChatGPT's MacOS desktop app for Pro users and above.",
+   "how": "It uses audio and screen recording permissions to allow users to interact via voice and text prompts while a dedicated cursor controls the computer and on-screen speech bubbles communicate back.",
+   "why": "It matters because it functions as a patient, silent assistant that can handle data entry, make judgment calls, and work with incomplete information to get tasks done without unnecessary chit-chat.",
+   "mode": "ai",
+   "topics": []
+  },
+  {
+   "title": "Making data security an advantage in the AI era",
+   "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+   "source": "MIT Technology Review",
+   "official": false,
+   "published": "2026-12-16T13:00:00+00:00",
+   "what": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental c",
+   "how": "",
+   "why": "",
+   "mode": "excerpt",
+   "topics": [
+    "Models",
+    "Security"
+   ]
+  },
+  {
+   "title": "AI shopping is glitchy, messy, and maybe great for business",
+   "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-16T12:00:00+00:00",
+   "what": "Posts from this topic will be added to your daily email digest and your homepage feed. See All Report Posts from this topic will be added to your daily email digest and your homepage feed. See All AI Posts from this topic will be added to your daily email digest and your homepage",
+   "how": "",
+   "why": "",
+   "mode": "excerpt",
+   "topics": [
+    "Business"
+   ]
+  },
+  {
+   "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+   "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-16T03:42:00+00:00",
+   "what": "Latest AI Amazon Apps Biotech & Health Climate Cloud Computing Commerce Crypto Enterprise EVs Fintech Fundraising Gadgets Gaming Google Government & Policy Hardware Instagram Layoffs Media & Entertainment Meta Microsoft Privacy Robotics Security Social Space Startups TikTok Trans",
+   "how": "",
+   "why": "",
+   "mode": "excerpt",
+   "topics": [
+    "Robotics",
+    "Regulation",
+    "Business",
+    "Health"
+   ]
+  },
   {
    "title": "Sky blue is the future of LG\u2019s RGB LED TVs",
    "url": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
@@ -28,6 +141,20 @@
    "why": "It matters because the new configuration and smaller chips allow for more dimming zones, improved color accuracy, and reduced color bleed while covering up to 130 percent of the BT.2020 color space.",
    "mode": "ai",
    "topics": []
+  },
+  {
+   "title": "How Deutsche Telekom turns conversation into connection",
+   "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+   "source": "OpenAI",
+   "official": true,
+   "published": "2026-12-16T00:00:00+00:00",
+   "what": "Deutsche Telekom launched Magenta AI Assistant, which provides live translation directly integrated into mobile phone calls without needing a separate app or special phone.",
+   "how": "It works by integrating OpenAI models directly into the telecommunications network via API, developed in part with Codex.",
+   "why": "It matters because it helps people navigate language barriers during urgent, complex, or personal phone calls by allowing them to communicate in their natural language.",
+   "mode": "ai",
+   "topics": [
+    "Models"
+   ]
   },
   {
    "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
@@ -291,6 +418,23 @@
    ]
   },
   {
+   "title": "Nvidia reportedly pauses AI chip shipments to China",
+   "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-15T15:11:14+00:00",
+   "what": "Latest AI Amazon Apps Biotech & Health Climate Cloud Computing Commerce Crypto Enterprise EVs Fintech Fundraising Gadgets Gaming Google Government & Policy Hardware Instagram Layoffs Media & Entertainment Meta Microsoft Privacy Robotics Security Social Space Startups TikTok Trans",
+   "how": "",
+   "why": "",
+   "mode": "excerpt",
+   "topics": [
+    "Robotics",
+    "Regulation",
+    "Business",
+    "Health"
+   ]
+  },
+  {
    "title": "How scientists really use AI, according to new data",
    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
    "source": "Google AI",
@@ -304,6 +448,23 @@
     "Models",
     "Regulation",
     "Research"
+   ]
+  },
+  {
+   "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+   "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-15T14:00:00+00:00",
+   "what": "Latest AI Amazon Apps Biotech & Health Climate Cloud Computing Commerce Crypto Enterprise EVs Fintech Fundraising Gadgets Gaming Google Government & Policy Hardware Instagram Layoffs Media & Entertainment Meta Microsoft Privacy Robotics Security Social Space Startups TikTok Trans",
+   "how": "",
+   "why": "",
+   "mode": "excerpt",
+   "topics": [
+    "Robotics",
+    "Regulation",
+    "Business",
+    "Health"
    ]
   },
   {
@@ -3241,36 +3402,6 @@
    "why": "It matters because Dots can automate everyday tasks for users\u2014such as booking tables, ordering groceries, drafting emails, and monitoring updates\u2014while expanding OpenAI's mobile experience and features.",
    "mode": "ai",
    "topics": []
-  },
-  {
-   "title": "AWS is making Anthropic Claude available on-premises for the first time",
-   "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-02T14:00:00+00:00",
-   "what": "Amazon Web Services and Anthropic announced that enterprise customers can run Anthropic's Claude in their own data centers for the first time.",
-   "how": "The offering is made available through AWS's AI Factories service and Bedrock, utilizing a new version of Amazon's Nitro v7 hardware that isolates workloads to keep enterprise data inaccessible to Amazon and Anthropic.",
-   "why": "It matters because it allows highly regulated and secure organizations to access Claude directly within their own infrastructure without sharing physical infrastructure or data for model training.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Business",
-    "Research"
-   ]
-  },
-  {
-   "title": "Joint statement on transition to post-quantum cryptography",
-   "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-   "source": "OpenAI",
-   "official": true,
-   "published": "2026-12-02T08:00:00+00:00",
-   "what": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle issued a joint statement supporting the transition to post-quantum cryptography.",
-   "how": "The companies are working to support organizations and governments in implementing NIST Post-Quantum Cryptography standards across the internet.",
-   "why": "Not stated in the source.",
-   "mode": "ai",
-   "topics": [
-    "Regulation"
-   ]
   }
  ]
 }
