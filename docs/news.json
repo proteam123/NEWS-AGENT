@@ -1,22 +1,121 @@
 {
- "updated": "2026-12-16T14:28:15.333798+00:00",
+ "updated": "2026-12-16T17:58:34.300770+00:00",
  "sources": {
-  "The Verge": "ok",
   "OpenAI": "ok",
+  "The Verge": "ok",
   "TechCrunch": "ok",
-  "Hugging Face": "ok",
-  "Google DeepMind": "ok",
   "MIT Technology Review": "ok",
-  "Google AI": "ok"
+  "Hugging Face": "ok",
+  "Google AI": "ok",
+  "Google DeepMind": "ok"
  },
  "gemini_usage": {
-  "calls": 1,
-  "prompt_tokens": 7210,
-  "candidates_tokens": 683,
-  "total_tokens": 7893,
+  "calls": 2,
+  "prompt_tokens": 13112,
+  "candidates_tokens": 1502,
+  "total_tokens": 14614,
   "estimated_cost_usd": null
  },
  "items": [
+  {
+   "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+   "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-16T17:39:53+00:00",
+   "what": "Google announced it will allow K-12 school administrators and parents to choose a version of Google Search without AI features, following a $1 billion FTC settlement.",
+   "how": "Google agreed to a settlement with the U.S. Federal Trade Commission (FTC)\u2014marking the largest settlement under the Children\u2019s Online Privacy Protection Act (COPPA)\u2014and will roll out these control features in the months ahead in response to feedback from educators, parents, and policymakers.",
+   "why": "The changes were made following FTC allegations that Google deceptively rolled out Gemini AI to users under 13 without parental consent, and to address significant backlash from schools and parents wanting more control over AI products for students.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Regulation"
+   ]
+  },
+  {
+   "title": "OpenAI thinks AI agents need to get simpler",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-16T16:33:19+00:00",
+   "what": "OpenAI plans to focus on streamlining and simplifying AI agents in 2027 to make them as simple as possible for people to use.",
+   "how": "OpenAI says it is integrating capabilities into single interfaces like ChatGPT, merging ChatGPT and ChatGPT Work, and deploying tools for personal work and enterprise clients.",
+   "why": "OpenAI says this strategy aims to expand customer bases and drive revenue while addressing safety threats and vulnerabilities discovered by increasingly capable models.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Business",
+    "Security"
+   ]
+  },
+  {
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "source": "Google DeepMind",
+   "official": true,
+   "published": "2026-12-16T16:00:35+00:00",
+   "what": "Google DeepMind announced Gemini Titanium, a frontier cybersecurity model designed for cyber defense, alongside a new governed access tier called Fairwind Beacon.",
+   "how": "Google says the model is built by combining high-quality security data, historical security expertise, and cybersecurity training innovations, and is made available to approved partners with strong security controls.",
+   "why": "Google says standard defense is no longer enough as attackers begin using agents to automate cyberattacks, and Titanium delivers end-to-end frontier performance across challenging security-testing workflows to improve system resilience.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Research",
+    "Security"
+   ]
+  },
+  {
+   "title": "Ramp\u2019s valuation nearly doubles in 6 months with $3B raise",
+   "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-16T15:54:58+00:00",
+   "what": "Ramp is raising a $3 billion primary financing round at a $78 billion valuation to improve its financial platform and AI products.",
+   "how": "The financing involves issuing new shares to investors, and Ramp also plans an employee tender allowing staff to sell shares.",
+   "why": "Ramp says the funds will support the growth of its AI tools, such as Router, Glass, and Inspect, which the company claims save median customers time and boost revenue.",
+   "mode": "ai",
+   "topics": [
+    "Business"
+   ]
+  },
+  {
+   "title": "Photoshop and Lightroom will let you disable generative AI",
+   "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-16T15:45:27+00:00",
+   "what": "Adobe is introducing a setting that allows users to disable all generative AI features in Creative Cloud apps, starting with Photoshop and Lightroom.",
+   "how": "Users can toggle off the feature using an \"Enable generative AI features\" setting under the Generative AI menu.",
+   "why": "Adobe says this is in response to requests from creatives who want more control and transparency amid growing issues surrounding AI fakery and metadata labeling.",
+   "mode": "ai",
+   "topics": []
+  },
+  {
+   "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+   "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-16T15:34:04+00:00",
+   "what": "Meta is rolling out new safety features for teens aged 13 to 17 on Facebook and Instagram, including 15-minute break reminders and chronological feed defaults.",
+   "how": "Meta displays usage prompts after 15, 60, and 90 minutes, and will allow parents to set default daily time limits and restrict late-night access.",
+   "why": "Meta is introducing these protections following an agreement to settle a lawsuit brought by 29 U.S. state attorneys general.",
+   "mode": "ai",
+   "topics": [
+    "Security"
+   ]
+  },
+  {
+   "title": "Bots have taken over the internet. The data confirms it",
+   "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+   "source": "MIT Technology Review",
+   "official": false,
+   "published": "2026-12-16T14:00:00+00:00",
+   "what": "Cloudflare's yearly review revealed that bots now outnumber humans on the internet for the first time.",
+   "how": "Cloudflare analyzed global browsing history and HTTP requests across its content delivery network, which handles roughly 20% of internet traffic.",
+   "why": "It matters because it highlights shifting internet dynamics, including the rapid rise of search crawlers and AI training bots overtaking traditional web traffic.",
+   "mode": "ai",
+   "topics": []
+  },
   {
    "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
    "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
@@ -61,6 +160,20 @@
    ]
   },
   {
+   "title": "Making data security an advantage in the AI era",
+   "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+   "source": "MIT Technology Review",
+   "official": false,
+   "published": "2026-12-16T13:00:00+00:00",
+   "what": "Capital One Software highlights its in-house data tokenization solution, Databolt, as a way to secure data while supporting AI initiatives.",
+   "how": "Capital One tokenizes sensitive data before it enters the data lake, preserving its properties for downstream applications like analytics and AI while maintaining governance.",
+   "why": "Vince Goveas notes that turning data security into a proactive competitive advantage helps enterprises unlock innovation and scale AI safely without creating IT bottlenecks.",
+   "mode": "ai",
+   "topics": [
+    "Security"
+   ]
+  },
+  {
    "title": "Siri AI makes the HomePod Mini 2 smarter but slower",
    "url": "https://www.theverge.com/tech/1055833/homepod-mini-2-siri-ai-hands-on",
    "source": "The Verge",
@@ -85,17 +198,17 @@
    "topics": []
   },
   {
-   "title": "Making data security an advantage in the AI era",
-   "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-   "source": "MIT Technology Review",
-   "official": false,
-   "published": "2026-12-16T13:00:00+00:00",
-   "what": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental c",
-   "how": "",
-   "why": "",
-   "mode": "excerpt",
+   "title": "Hugging Face Memo Series",
+   "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+   "source": "Hugging Face",
+   "official": true,
+   "published": "2026-12-16T12:20:44+00:00",
+   "what": "Hugging Face is launching a monthly memo series to provide concise explanations, open source insights, and policy recommendations on popular policy topics.",
+   "how": "Hugging Face says the series is based on community feedback and internal expertise, kicking off with a memo focused on open versus closed security following the Hugging Face-OpenAI incident.",
+   "why": "Hugging Face says that because the open source community is decentralized, its perspectives are often not shared with large-scale coordination or easily surfaced among high-level decisionmakers.",
+   "mode": "ai",
    "topics": [
-    "Models",
+    "Regulation",
     "Security"
    ]
   },
@@ -119,14 +232,11 @@
    "source": "TechCrunch",
    "official": false,
    "published": "2026-12-16T03:42:00+00:00",
-   "what": "Latest AI Amazon Apps Biotech & Health Climate Cloud Computing Commerce Crypto Enterprise EVs Fintech Fundraising Gadgets Gaming Google Government & Policy Hardware Instagram Layoffs Media & Entertainment Meta Microsoft Privacy Robotics Security Social Space Startups TikTok Trans",
-   "how": "",
-   "why": "",
-   "mode": "excerpt",
+   "what": "Meta launched its AI agent Muse in India after previously cutting off rival third-party AI agents from WhatsApp.",
+   "how": "Muse integrates with various Indian food, travel, shopping, and health platforms, utilizing UPI for payments, and is available on iOS initially with expansion to Android.",
+   "why": "Meta is looking to leverage WhatsApp's massive user base in India to drive adoption of its AI agent while balancing scale and compute costs.",
+   "mode": "ai",
    "topics": [
-    "Robotics",
-    "Regulation",
-    "Business",
     "Health"
    ]
   },
@@ -141,6 +251,35 @@
    "why": "It matters because the new configuration and smaller chips allow for more dimming zones, improved color accuracy, and reduced color bleed while covering up to 130 percent of the BT.2020 color space.",
    "mode": "ai",
    "topics": []
+  },
+  {
+   "title": "How Brex is testing Daybreak to speed up security reviews",
+   "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+   "source": "OpenAI",
+   "official": true,
+   "published": "2026-12-16T00:00:00+00:00",
+   "what": "Brex is testing OpenAI's cybersecurity tool suite, Daybreak, for application security reviews.",
+   "how": "Brex uses Daybreak by having an engineer review the AI's findings to decide if a code fix is needed and to check that the fix works, allowing the AI to propose solutions while humans decide.",
+   "why": "Brex chose Daybreak because OpenAI met its enterprise data controls regarding data retention and no training on Brex data, and the tool's accuracy helps reduce false alarms so engineers can spend more time on complex investigations.",
+   "mode": "ai",
+   "topics": [
+    "Business",
+    "Security"
+   ]
+  },
+  {
+   "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+   "url": "https://huggingface.co/blog/tokenizers-v1-release",
+   "source": "Hugging Face",
+   "official": true,
+   "published": "2026-12-16T00:00:00+00:00",
+   "what": "The maintainers announced the release of version 1.0.0 of the tokenizers library.",
+   "how": "The maintainers built custom-made, SIMD splitters called bitcannon to replace traditional regex engines, processing 64 bytes at a time using bitstreams and interleaved bitstream execution.",
+   "why": "The library was updated to be up to 50x faster than version 0.23 while maintaining the same token IDs in 99.99% of encodes, making tokenizers fast enough for production and flexible for research.",
+   "mode": "ai",
+   "topics": [
+    "Research"
+   ]
   },
   {
    "title": "How Deutsche Telekom turns conversation into connection",
@@ -3319,89 +3458,6 @@
     "Image & Video",
     "Research"
    ]
-  },
-  {
-   "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-   "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-02T17:02:00+00:00",
-   "what": "Sonar CEO Tariq Shaukat highlighted that AI software factories still require human help and rigorous verification processes.",
-   "how": "By analyzing how AI coding agents vary in finding issues across codebases and explaining how expertise must be encoded into harnesses.",
-   "why": "Shaukat states that while code is abundant, confidence in AI-generated code is scarce and verifying sprawling codebases requires human judgment.",
-   "mode": "ai",
-   "topics": []
-  },
-  {
-   "title": "Nvidia CEO Jensen Huang\u2019s hearing in a word: Yikes",
-   "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-02T16:55:23+00:00",
-   "what": "Nvidia CEO Jensen Huang testified behind closed doors before House lawmakers regarding chip diversion to China, his relationship with Alice Huang, and export compliance.",
-   "how": "Not stated in the source.",
-   "why": "According to U.S. officials cited, the investigation aims to determine how many advanced chips China obtained and how national security was impacted.",
-   "mode": "ai",
-   "topics": [
-    "Security"
-   ]
-  },
-  {
-   "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-   "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-02T16:00:00+00:00",
-   "what": "Instagram announced changes to designate realistic AI-generated content and restrict the reach of such content when it lacks proper disclosure.",
-   "how": "Instagram notifies creators before publication if files contain industry-standard AI signals and allows them to restore recommendation eligibility by adding a disclosure or requesting a review.",
-   "why": "The platform notes that AI-generated images are becoming harder to distinguish from real photos, raising questions about online authenticity.",
-   "mode": "ai",
-   "topics": [
-    "Image & Video"
-   ]
-  },
-  {
-   "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-   "url": "https://huggingface.co/blog/allenai/molmoweb2",
-   "source": "Hugging Face",
-   "official": true,
-   "published": "2026-12-02T15:59:23+00:00",
-   "what": "MolmoWeb 2 was introduced as a new family of visual web agents that handle long-horizon browsing tasks.",
-   "how": "MolmoWeb 2 builds on the multimodal Qwen3.5 model using two stages of supervised training and reinforcement learning on live websites to improve task execution and safety refusals.",
-   "why": "The release aims to make the development of visual web agents more open, providing researchers and developers with training recipes, model weights, and code.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Research",
-    "Security"
-   ]
-  },
-  {
-   "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-   "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-   "source": "Hugging Face",
-   "official": true,
-   "published": "2026-12-02T15:06:47+00:00",
-   "what": "A multilingual extension of EVA-Bench called EVA-Multilingual was released, evaluating voice agents across nine languages.",
-   "how": "The benchmark covers 213 enterprise scenarios in English and eight other languages by localizing scenario data and adding language-aware judge guidance to metrics.",
-   "why": "Enterprise voice agents frequently serve callers in many languages and face challenges like entity recognition and grammatical agreement that English-only evaluations cannot measure.",
-   "mode": "ai",
-   "topics": [
-    "Business",
-    "Research"
-   ]
-  },
-  {
-   "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-   "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-02T14:35:00+00:00",
-   "what": "OpenAI announced that ChatGPT Plus subscribers can now use its Dots agent, which includes a virtual computer to fetch and execute tasks using context from previous conversations and over 10,000 plug-ins.",
-   "how": "Dots uses a virtual computer, context from previous conversations with ChatGPT and Codex, and more than 10,000 plug-ins like Slack, Google Drive, and Gmail to perform tasks on behalf of the user.",
-   "why": "It matters because Dots can automate everyday tasks for users\u2014such as booking tables, ordering groceries, drafting emails, and monitoring updates\u2014while expanding OpenAI's mobile experience and features.",
-   "mode": "ai",
-   "topics": []
   }
  ]
 }
