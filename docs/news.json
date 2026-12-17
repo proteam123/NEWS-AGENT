@@ -1,35 +1,63 @@
 {
- "updated": "2026-12-17T09:56:18.584557+00:00",
+ "updated": "2026-12-17T14:24:15.949332+00:00",
  "sources": {
-  "MIT Technology Review": "ok",
-  "TechCrunch": "ok",
   "The Verge": "ok",
-  "Hugging Face": "ok",
-  "Google DeepMind": "ok",
+  "TechCrunch": "ok",
+  "MIT Technology Review": "ok",
+  "Google DeepMind": "failed: ParseError",
   "OpenAI": "ok",
-  "Google AI": "ok"
+  "Google AI": "ok",
+  "Hugging Face": "ok"
  },
  "gemini_usage": {
-  "calls": 1,
-  "prompt_tokens": 2043,
-  "candidates_tokens": 275,
-  "total_tokens": 2318,
+  "calls": 2,
+  "prompt_tokens": 8863,
+  "candidates_tokens": 967,
+  "total_tokens": 9830,
   "estimated_cost_usd": null
  },
  "items": [
+  {
+   "title": "Who\u2019s responsible for what an AI agent does with your money? No one\u2019s sure",
+   "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-17T13:30:00+00:00",
+   "what": "Financial institutions and retailers have updated their policies to state that customers are responsible for the actions and transactions carried out by AI agents.",
+   "how": "Banks like Citibank, Bank of America, JPMorgan Chase, and PNC Bank, along with retailers like Walmart, are adding specific terms to customer agreements explicitly placing the liability on users.",
+   "why": "It matters because the law is currently unsettled regarding agentic transactions, leaving no clear precedent for who bears responsibility when AI agents make errors, unauthorized purchases, or experience data leaks.",
+   "mode": "ai",
+   "topics": [
+    "Regulation"
+   ]
+  },
+  {
+   "title": "These 10 charts show what changed in AI in 2026",
+   "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+   "source": "MIT Technology Review",
+   "official": false,
+   "published": "2026-12-17T09:40:09+00:00",
+   "what": "In 2026, AI saw significant developments including pressures on scaling due to scarce data and expensive compute, China catching up with open-weight models, signs of recursive self-improvement, math milestone solutions, and advanced AI-enabled cyberattacks.",
+   "how": "Large language models improved through clever engineering, smaller models, and increased computing power, while AI systems were increasingly used to write code, solve complex mathematical problems, and discover security vulnerabilities.",
+   "why": "These changes profoundly impacted the global economy and technology landscape, concentrating power among top nations and companies while raising urgent concerns about governance, security, and the sustainability of infrastructure investments.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Security"
+   ]
+  },
   {
    "title": "How Higgsfield built a fast-growing business around AI video",
    "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
    "source": "TechCrunch",
    "official": false,
    "published": "2026-12-17T04:53:24+00:00",
-   "what": "Latest AI Amazon Apps Biotech & Health Climate Cloud Computing Commerce Crypto Enterprise EVs Fintech Fundraising Gadgets Gaming Google Government & Policy Hardware Instagram Layoffs Media & Entertainment Meta Microsoft Privacy Robotics Security Social Space Startups TikTok Trans",
-   "how": "",
-   "why": "",
-   "mode": "excerpt",
+   "what": "Higgsfield grew rapidly by shifting its AI video platform from a consumer mobile app to a desktop-based platform tailored for professional creators.",
+   "how": "The company combined machine-learning engineers with in-house creative professionals to build specialized tools like Higgsfield DoP for camera control, allowing users to integrate and coordinate multiple third-party and proprietary AI models.",
+   "why": "Higgsfield says this approach helps address the abstract creative demands of professional video production, achieving a $333 million annualized run rate and a nearly tripled valuation of approximately $15 billion.",
+   "mode": "ai",
    "topics": [
-    "Robotics",
-    "Regulation",
+    "Models",
     "Image & Video",
     "Business"
    ]
@@ -40,15 +68,13 @@
    "source": "TechCrunch",
    "official": false,
    "published": "2026-12-17T01:09:22+00:00",
-   "what": "Latest AI Amazon Apps Biotech & Health Climate Cloud Computing Commerce Crypto Enterprise EVs Fintech Fundraising Gadgets Gaming Google Government & Policy Hardware Instagram Layoffs Media & Entertainment Meta Microsoft Privacy Robotics Security Social Space Startups TikTok Trans",
-   "how": "",
-   "why": "",
-   "mode": "excerpt",
+   "what": "Meta announced new image and video generation capabilities for its consumer agent Muse, powered by two new models named Muse Video 2 and Muse Image 2.",
+   "how": "Users can prompt the Muse app to create, edit, and string together micro-videos up to 30 seconds long, as well as generate consistent characters and settings using reference images or videos.",
+   "why": "Meta is marketing these features as a creative studio for small businesses and creators, while advancing its broader goal to increase user engagement across its apps, wearables, and smart glasses ecosystem.",
+   "mode": "ai",
    "topics": [
-    "Robotics",
-    "Regulation",
-    "Image & Video",
-    "Business"
+    "Models",
+    "Image & Video"
    ]
   },
   {
@@ -57,15 +83,14 @@
    "source": "TechCrunch",
    "official": false,
    "published": "2026-12-17T00:21:58+00:00",
-   "what": "Latest AI Amazon Apps Biotech & Health Climate Cloud Computing Commerce Crypto Enterprise EVs Fintech Fundraising Gadgets Gaming Google Government & Policy Hardware Instagram Layoffs Media & Entertainment Meta Microsoft Privacy Robotics Security Social Space Startups TikTok Trans",
-   "how": "",
-   "why": "",
-   "mode": "excerpt",
+   "what": "Former researchers from Anthropic and OpenAI alleged in sworn statements that their companies compromised safety standards and altered policies to maintain a competitive edge.",
+   "how": "The statements claim that Anthropic revised its safety policy shortly before launching Claude Opus 4 to remove certain threat defenses, and that OpenAI allowed launch teams to approve their own safety cases while pressuring researchers to positively frame misbehavior.",
+   "why": "These allegations, filed as part of a lawsuit by state attorneys general, raise crucial questions about whether AI companies can be trusted to independently determine acceptable safety risks without mandatory external oversight.",
+   "mode": "ai",
    "topics": [
-    "Robotics",
+    "Models",
     "Regulation",
-    "Business",
-    "Health"
+    "Security"
    ]
   },
   {
@@ -74,11 +99,13 @@
    "source": "OpenAI",
    "official": true,
    "published": "2026-12-17T00:00:00+00:00",
-   "what": "December 17, 2026 From first sketches to nationwide campaigns, PerfectTed is using OpenAI to help a growing team make more of its own ideas. ~600hrs returned to events team work through automation months \u2192 weeks time a marketing campaign can be planned and executed 84,000+ ChatGP",
-   "how": "",
-   "why": "",
-   "mode": "excerpt",
-   "topics": []
+   "what": "PerfectTed used OpenAI's technology, including ChatGPT, the OpenAI API, and Codex, across various business operations such as marketing campaign planning, product design, and event request handling.",
+   "how": "Employees utilized voice notes and text prompts to generate designs, technical drawings, and campaign mock-ups, while engineers built automated forms and integrated logistics tools via the OpenAI API.",
+   "why": "PerfectTed reports that this automation returned approximately 600 hours to the events team, reduced the time needed to plan marketing campaigns from months to weeks, and helped scale operations ahead of a nationwide US expansion.",
+   "mode": "ai",
+   "topics": [
+    "Business"
+   ]
   },
   {
    "title": "Google launches Titanium, its first dedicated frontier cyber model",
@@ -86,15 +113,14 @@
    "source": "TechCrunch",
    "official": false,
    "published": "2026-12-16T22:01:11+00:00",
-   "what": "Latest AI Amazon Apps Biotech & Health Climate Cloud Computing Commerce Crypto Enterprise EVs Fintech Fundraising Gadgets Gaming Google Government & Policy Hardware Instagram Layoffs Media & Entertainment Meta Microsoft Privacy Robotics Security Social Space Startups TikTok Trans",
-   "how": "",
-   "why": "",
-   "mode": "excerpt",
+   "what": "Google launched Titanium, its first dedicated frontier cybersecurity model, to a small group of partner organizations.",
+   "how": "Titanium was designed to handle seven specific areas of security work including vulnerability discovery, exploitation, penetration testing, bug patching, malware reverse engineering, security operations assistance, and AI red teaming.",
+   "why": "Google says standard defense is no longer enough as attackers begin using agents to automate cyberattacks, and Titanium is built to deliver end-to-end frontier performance across challenging security workflows.",
+   "mode": "ai",
    "topics": [
     "Models",
-    "Robotics",
-    "Regulation",
-    "Business"
+    "Research",
+    "Security"
    ]
   },
   {
@@ -3396,78 +3422,6 @@
     "Models",
     "Robotics",
     "Research"
-   ]
-  },
-  {
-   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-   "url": "https://openai.com/business/customer-stories/intuit",
-   "source": "OpenAI",
-   "official": true,
-   "published": "2026-12-03T14:00:00+00:00",
-   "what": "Intuit and OpenAI collaborated to build NightFalcon, an open-source, AI-powered security-review system.",
-   "how": "It combines Intuit's business context with OpenAI's cyber capabilities through models available via Daybreak Red and Daybreak Blue to map application code and investigate potential vulnerabilities.",
-   "why": "It automates vulnerability investigations and guides remediation across complex business workflows, with Intuit reporting that 87% of its findings were confirmed vulnerabilities that were fixed.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Business",
-    "Security"
-   ]
-  },
-  {
-   "title": "3 Gemini holiday trends \u2014 and prompts to try",
-   "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-   "source": "Google AI",
-   "official": true,
-   "published": "2026-12-03T14:00:00+00:00",
-   "what": "Google highlighted three holiday trends based on Gemini app data, showcasing how users rely on the app for gift shopping, travel planning, and kitchen ingredient swaps.",
-   "how": "Not stated in the source.",
-   "why": "These features and prompt ideas help users save time on shopping, planning, and preparing meals to stay organized and reduce stress during the holiday season.",
-   "mode": "ai",
-   "topics": [
-    "Models"
-   ]
-  },
-  {
-   "title": "Rethinking governance for AI at scale",
-   "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
-   "source": "MIT Technology Review",
-   "official": false,
-   "published": "2026-12-03T14:00:00+00:00",
-   "what": "MIT Technology Review Insights released a report examining how enterprise leaders approach AI governance, based on a survey of 250 leaders across seven industries.",
-   "how": "The report surveyed enterprise leaders about their confidence in AI governance practices, vendor requirements, and pre-launch review processes.",
-   "why": "The findings highlight the varying degrees to which different sectors have embedded governance as structural bedrock rather than bolted-on scaffolding.",
-   "mode": "ai",
-   "topics": [
-    "Business"
-   ]
-  },
-  {
-   "title": "Building for two complementary modes of AI work",
-   "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
-   "source": "MIT Technology Review",
-   "official": false,
-   "published": "2026-12-03T14:00:00+00:00",
-   "what": "DevRev CTO Ahmed Bashir proposed that enterprises should design AI workflows by balancing two complementary modes of work: assistive AI teammates and autonomous AI operators.",
-   "how": "DevRev outlines a framework spanning a four-level autonomy scale and a six-step workflow design process that defines AI authority, context, success criteria, and handoffs.",
-   "why": "Balancing AI assistance and autonomy helps companies strategically delegate tasks, avoid blind reliance on human oversight, and improve efficiency in customer service and operations.",
-   "mode": "ai",
-   "topics": []
-  },
-  {
-   "title": "How we measure alignment",
-   "url": "https://openai.com/index/how-we-measure-alignment",
-   "source": "OpenAI",
-   "official": true,
-   "published": "2026-12-03T12:00:00+00:00",
-   "what": "OpenAI outlined three approaches it invests in to measure model alignment.",
-   "how": "It uses static evaluations for known risks, tracks behavior in production environments, and employs AI agents to adversarially elicit misalignment.",
-   "why": "Together, these methods provide stronger evidence of model alignment than any single approach can alone.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Research",
-    "Security"
    ]
   }
  ]
