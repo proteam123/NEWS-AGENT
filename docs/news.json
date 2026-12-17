@@ -1,22 +1,146 @@
 {
- "updated": "2026-12-16T17:58:34.300770+00:00",
+ "updated": "2026-12-17T09:56:18.584557+00:00",
  "sources": {
-  "OpenAI": "ok",
-  "The Verge": "ok",
-  "TechCrunch": "ok",
   "MIT Technology Review": "ok",
+  "TechCrunch": "ok",
+  "The Verge": "ok",
   "Hugging Face": "ok",
-  "Google AI": "ok",
-  "Google DeepMind": "ok"
+  "Google DeepMind": "ok",
+  "OpenAI": "ok",
+  "Google AI": "ok"
  },
  "gemini_usage": {
-  "calls": 2,
-  "prompt_tokens": 13112,
-  "candidates_tokens": 1502,
-  "total_tokens": 14614,
+  "calls": 1,
+  "prompt_tokens": 2043,
+  "candidates_tokens": 275,
+  "total_tokens": 2318,
   "estimated_cost_usd": null
  },
  "items": [
+  {
+   "title": "How Higgsfield built a fast-growing business around AI video",
+   "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-17T04:53:24+00:00",
+   "what": "Latest AI Amazon Apps Biotech & Health Climate Cloud Computing Commerce Crypto Enterprise EVs Fintech Fundraising Gadgets Gaming Google Government & Policy Hardware Instagram Layoffs Media & Entertainment Meta Microsoft Privacy Robotics Security Social Space Startups TikTok Trans",
+   "how": "",
+   "why": "",
+   "mode": "excerpt",
+   "topics": [
+    "Robotics",
+    "Regulation",
+    "Image & Video",
+    "Business"
+   ]
+  },
+  {
+   "title": "Meta\u2019s Muse can now make images and videos, so brace for holiday AI slop",
+   "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-17T01:09:22+00:00",
+   "what": "Latest AI Amazon Apps Biotech & Health Climate Cloud Computing Commerce Crypto Enterprise EVs Fintech Fundraising Gadgets Gaming Google Government & Policy Hardware Instagram Layoffs Media & Entertainment Meta Microsoft Privacy Robotics Security Social Space Startups TikTok Trans",
+   "how": "",
+   "why": "",
+   "mode": "excerpt",
+   "topics": [
+    "Robotics",
+    "Regulation",
+    "Image & Video",
+    "Business"
+   ]
+  },
+  {
+   "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+   "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-17T00:21:58+00:00",
+   "what": "Latest AI Amazon Apps Biotech & Health Climate Cloud Computing Commerce Crypto Enterprise EVs Fintech Fundraising Gadgets Gaming Google Government & Policy Hardware Instagram Layoffs Media & Entertainment Meta Microsoft Privacy Robotics Security Social Space Startups TikTok Trans",
+   "how": "",
+   "why": "",
+   "mode": "excerpt",
+   "topics": [
+    "Robotics",
+    "Regulation",
+    "Business",
+    "Health"
+   ]
+  },
+  {
+   "title": "PerfectTed is making AI everyone\u2019s advantage",
+   "url": "https://openai.com/business/customer-stories/perfectted",
+   "source": "OpenAI",
+   "official": true,
+   "published": "2026-12-17T00:00:00+00:00",
+   "what": "December 17, 2026 From first sketches to nationwide campaigns, PerfectTed is using OpenAI to help a growing team make more of its own ideas. ~600hrs returned to events team work through automation months \u2192 weeks time a marketing campaign can be planned and executed 84,000+ ChatGP",
+   "how": "",
+   "why": "",
+   "mode": "excerpt",
+   "topics": []
+  },
+  {
+   "title": "Google launches Titanium, its first dedicated frontier cyber model",
+   "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-16T22:01:11+00:00",
+   "what": "Latest AI Amazon Apps Biotech & Health Climate Cloud Computing Commerce Crypto Enterprise EVs Fintech Fundraising Gadgets Gaming Google Government & Policy Hardware Instagram Layoffs Media & Entertainment Meta Microsoft Privacy Robotics Security Social Space Startups TikTok Trans",
+   "how": "",
+   "why": "",
+   "mode": "excerpt",
+   "topics": [
+    "Models",
+    "Robotics",
+    "Regulation",
+    "Business"
+   ]
+  },
+  {
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "source": "Google DeepMind",
+   "official": true,
+   "published": "2026-12-16T20:03:38+00:00",
+   "what": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1 Learn more: Learn more: Learn more: Models & Research Products Infrastructure & cloud Technology Learn more: Products Platforms Devices Learn more: Outreach & initiatives Leadership Inside G",
+   "how": "",
+   "why": "",
+   "mode": "excerpt",
+   "topics": [
+    "Models",
+    "Research"
+   ]
+  },
+  {
+   "title": "You can talk to Muse on Meta\u2019s AI smart glasses now",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-16T18:30:00+00:00",
+   "what": "Meta is rolling out Muse on its AI smart glasses in the US as a beta feature.",
+   "how": "Users can wake up their glasses using Muse's name to handle tasks like setting sale reminders, checking travel itineraries, or adding events to a calendar. Meta says the beta starts with a focused set of experiences, and users can switch between Muse and Meta AI in their settings.",
+   "why": "It matters because it allows users to continue conversations and tasks across different devices, though its data access has raised privacy concerns and some features are not yet supported.",
+   "mode": "ai",
+   "topics": [
+    "Regulation"
+   ]
+  },
+  {
+   "title": "Google scraps plan to force schools to allow AI summaries to use search",
+   "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-16T18:20:59+00:00",
+   "what": "Google reversed its policy requiring AI overviews and other features in school-focused products as part of a $1 billion settlement with the FTC.",
+   "how": "Google will soon let school administrators and parents choose a version of Google Search that does not include AI Overviews, AI Mode, or Lens, but still includes standard tabs like the Web, Images, and Videos.",
+   "why": "It matters as the largest COPPA settlement to date, resolving claims that Google violated children's privacy laws and deceptively rolled out its AI to minors without parental consent.",
+   "mode": "ai",
+   "topics": [
+    "Regulation",
+    "Image & Video"
+   ]
+  },
   {
    "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
    "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
@@ -3344,119 +3468,6 @@
     "Models",
     "Research",
     "Security"
-   ]
-  },
-  {
-   "title": "Pillsbury is rethinking access to its collective legal knowledge",
-   "url": "https://openai.com/business/customer-stories/pillsbury",
-   "source": "OpenAI",
-   "official": true,
-   "published": "2026-12-03T08:00:00+00:00",
-   "what": "Pillsbury Winthrop Shaw Pittman LLP is rethinking how its lawyers access the firm's collective legal knowledge using AI.",
-   "how": "The firm uses ChatGPT Enterprise to help lawyers find relevant past agreements, compare prior provisions, and surface common wording.",
-   "why": "Oz Benamram says it gives every lawyer access to the firm's collective knowledge and helps them think when deciding what fits a new matter.",
-   "mode": "ai",
-   "topics": [
-    "Business"
-   ]
-  },
-  {
-   "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-   "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-   "source": "Hugging Face",
-   "official": true,
-   "published": "2026-12-03T05:01:31+00:00",
-   "what": "Tether AI Research announced VisionPsy2, a new family of lightweight, on-device multimodal models including VisionPsy2-850M and VisionPsy2-490M.",
-   "how": "The models are built on an enhanced post-training and failure-analysis pipeline combined with principled geometric depth and vocabulary pruning.",
-   "why": "Tether AI Research states that the models solve performance and overheating issues on edge devices while processing sensitive data locally without cloud uploads.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Research"
-   ]
-  },
-  {
-   "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-   "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-03T02:10:36+00:00",
-   "what": "OpenAI reversed its decision to cut off Cursor's access to its models following a new agreement with SpaceX.",
-   "how": "The companies reached a deal that keeps OpenAI models available in Grok Build (formerly Cursor) and expands access to Astra models with stronger use protections.",
-   "why": "OpenAI says the agreement puts stronger protections around how models and outputs are used alongside ongoing safeguard investments.",
-   "mode": "ai",
-   "topics": [
-    "Models"
-   ]
-  },
-  {
-   "title": "Bernie Sanders declares AI a \u2018national emergency\u2019 and calls upon Congress to \u2018prevent a catastrophe for humanity\u2019",
-   "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-02T20:46:53+00:00",
-   "what": "Senator Bernie Sanders declared AI a national emergency and called on Congress to pass legislation pausing advanced AI and banning superintelligence.",
-   "how": "Sanders made the declaration during a Senate speech where he cited warnings from AI pioneers and researchers.",
-   "why": "Sanders states that leading experts warn AI could potentially wipe out humanity and that Congress is allowing it to be developed without basic safeguards.",
-   "mode": "ai",
-   "topics": [
-    "Regulation"
-   ]
-  },
-  {
-   "title": "The demand for frontier intelligence",
-   "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-   "source": "OpenAI",
-   "official": true,
-   "published": "2026-12-02T20:00:00+00:00",
-   "what": "OpenAI published a research report analyzing how businesses use OpenAI's frontier reasoning models.",
-   "how": "OpenAI studied changes in business user behavior around the release of three new AI model families (GPT-5.5, GPT-5.6, and GPT-6) across technical and non-technical departments.",
-   "why": "According to OpenAI, studying new capabilities alongside how people use them helps understand how demand for frontier intelligence evolves at work.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Business",
-    "Research"
-   ]
-  },
-  {
-   "title": "How Leave a Nest\u2019s CIO caught an outdated slide with his dot",
-   "url": "https://openai.com/business/customer-stories/leave-a-nest",
-   "source": "OpenAI",
-   "official": true,
-   "published": "2026-12-02T20:00:00+00:00",
-   "what": "Leave a Nest's CIO George Yoshida shared how he uses OpenAI's dots (AI agents) and Codex in his daily work.",
-   "how": "Yoshida connected his dot to Slack, Gmail, Google Calendar, and Salesforce, allowing the AI to monitor tasks, flag outdated presentation slides, and manage ChatGPT usage limits in Slack.",
-   "why": "Yoshida states that their productivity depends on how much time people can spend creating new knowledge, and dots help handle recurring questions so teams can focus on new answers.",
-   "mode": "ai",
-   "topics": []
-  },
-  {
-   "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-   "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-02T19:29:16+00:00",
-   "what": "Perplexity fended off an autonomous AI-powered cyberattack that attempted to steal tokens and gain access to its Amazon Bedrock account.",
-   "how": "The attacker used an open-source harness called Cairn, and Perplexity located a publicly exposed command-and-control server directing the attack.",
-   "why": "Not stated in the source.",
-   "mode": "ai",
-   "topics": []
-  },
-  {
-   "title": "Google says its new Gemini 4 voice model is faster \u2014 and can speak before you do",
-   "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-   "source": "The Verge",
-   "official": false,
-   "published": "2026-12-02T19:01:43+00:00",
-   "what": "Google announced the launch of Gemini 4 Live, featuring faster response times, a proactive video option, and updated translation capabilities.",
-   "how": "It uses a proactive video option to analyze live camera feeds and allows developers to adjust thinking levels and choose from preset voices.",
-   "why": "Google says the updates help build real-time assistants that can step in at the right moment and reduce translation wait times.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Image & Video",
-    "Research"
    ]
   }
  ]
