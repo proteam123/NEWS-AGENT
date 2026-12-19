@@ -1,22 +1,122 @@
 {
- "updated": "2026-12-18T13:55:27.521735+00:00",
+ "updated": "2026-12-19T09:18:00.737213+00:00",
  "sources": {
   "TechCrunch": "ok",
   "Hugging Face": "ok",
-  "The Verge": "ok",
-  "MIT Technology Review": "ok",
   "OpenAI": "ok",
-  "Google DeepMind": "failed: ParseError",
-  "Google AI": "ok"
+  "Google AI": "ok",
+  "The Verge": "ok",
+  "Google DeepMind": "ok",
+  "MIT Technology Review": "ok"
  },
  "gemini_usage": {
   "calls": 2,
-  "prompt_tokens": 12196,
-  "candidates_tokens": 1006,
-  "total_tokens": 13202,
+  "prompt_tokens": 12533,
+  "candidates_tokens": 1298,
+  "total_tokens": 13831,
   "estimated_cost_usd": null
  },
  "items": [
+  {
+   "title": "a16z star Martin Casado on why we shouldn\u2019t fear an AI security apocalypse",
+   "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-18T23:43:27+00:00",
+   "what": "Andreessen Horowitz investor Martin Casado stated that cybersecurity is a very low risk in the era of AI.",
+   "how": "Not stated in the source.",
+   "why": "Casado argues that while anyone can be the world's best hacker with AI, anyone can also be the world's best defender, making the industry well-prepared to handle threats through patching vulnerabilities.",
+   "mode": "ai",
+   "topics": [
+    "Security"
+   ]
+  },
+  {
+   "title": "ChatGPT\u2019s Skydive voice control is now on Windows",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-18T23:04:08+00:00",
+   "what": "OpenAI announced that its Skydive voice control tool for computers is now available on the ChatGPT desktop app for Windows and temporarily accessible to more affordable ChatGPT plans.",
+   "how": "Skydive allows users to control computer tasks using their voice by granting the application permission to record audio and capture screen contents.",
+   "why": "OpenAI has touted the speed of the feature, and testers have described it as quick and effective.",
+   "mode": "ai",
+   "topics": []
+  },
+  {
+   "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+   "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-18T22:37:33+00:00",
+   "what": "The FTC and DOJ issued a policy statement declaring that 'reverse acquihires' must go through antitrust review.",
+   "how": "The agencies state that tech companies cannot skip antitrust scrutiny when acquiring both talent and technology from competitors by failing to report transactions as required by the HSR Act.",
+   "why": "Failing to report these deals could result in legal action against the merging parties because such transactions involve both people and technology.",
+   "mode": "ai",
+   "topics": [
+    "Regulation"
+   ]
+  },
+  {
+   "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+   "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-18T22:19:44+00:00",
+   "what": "The Electronic Frontier Foundation (EFF) called on Google to let all users turn off AI in Search and launched a browser extension named Just the Links that removes AI overviews.",
+   "how": "The browser extension blocks AI summaries entirely across various browsers and devices without collecting or sharing user data.",
+   "why": "The EFF views Google's AI integration as self-preferencing from a monopolist that locks customers into its ecosystem and prevents users from visiting linked websites.",
+   "mode": "ai",
+   "topics": []
+  },
+  {
+   "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+   "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-18T20:48:26+00:00",
+   "what": "Two analyst reports initiated coverage of Anthropic with overweight ratings, projecting massive annual revenue by 2031, while safety researchers, lawmakers, and state attorneys general push for limits on AI acceleration.",
+   "how": "Wall Street projections rely on a self-reinforcing cycle where Anthropic monetizes its models and reinvests in compute power to maintain frontier AI leadership, while Anthropic has voluntarily delayed pre-training and experimented with waiting periods.",
+   "why": "Wall Street rewards the speed at which Anthropic develops increasingly powerful models, whereas safety experts warn that rapid capability progress and recursive self-improvement could lead to a loss of human control.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Business",
+    "Security"
+   ]
+  },
+  {
+   "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+   "source": "Google AI",
+   "official": true,
+   "published": "2026-12-18T16:00:00+00:00",
+   "what": "Google highlighted its 2026 research milestones across Gemini models, custom hardware, and scientific tools during its year-in-review.",
+   "how": "Google states it rapidly iterated on foundation models, designed specialized Tensor Processing Units (TPUs) for training and inference, and applied AI to advance scientific discovery.",
+   "why": "Google says these advances help accelerate medical discoveries, improve disaster alerts, bring safer tools to everyday workflows, and address problems once considered impossible to solve.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Research",
+    "Health"
+   ]
+  },
+  {
+   "title": "OpenAI adds live video chat to ChatGPT",
+   "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-18T16:00:00+00:00",
+   "what": "OpenAI launched a new version of its full-duplex model, GPT-Live-1.2, which introduces live video chat and screen sharing capabilities to ChatGPT.",
+   "how": "Users can show ChatGPT their surroundings through their phone camera or share their phone screen to receive answers based on what the model sees.",
+   "why": "The company stated this is useful for tasks like translating a menu, understanding appliance parts, or assembling furniture.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Image & Video",
+    "Research"
+   ]
+  },
   {
    "title": "Anthropic wants scientists to test Claude\u2019s thousands of biology \u2018discoveries\u2019",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
@@ -44,6 +144,49 @@
    "why": "CEO RJ Scaringe states that lacking Tesla's massive fleet size and head start makes a different approach a practical necessity for Rivian's survival.",
    "mode": "ai",
    "topics": []
+  },
+  {
+   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "url": "https://openai.com/index/human-oversight-of-ai-research",
+   "source": "OpenAI",
+   "official": true,
+   "published": "2026-12-18T11:30:00+00:00",
+   "what": "OpenAI published investigations examining the most impactful decisions AI agents make during research, how human researchers oversee them, and how well researchers understand the systems they use.",
+   "how": "OpenAI applied a prompted classifier over 150,000 internal context windows and surveyed researchers with multiple-choice questions about recent Codex sessions.",
+   "why": "OpenAI states that making evidence-based decisions regarding safety and alignment is important for reducing loss of control risks as AI agents increasingly make design decisions.",
+   "mode": "ai",
+   "topics": [
+    "Research",
+    "Security"
+   ]
+  },
+  {
+   "title": "How we built Intelligent UI in ChatGPT",
+   "url": "https://openai.com/index/how-we-built-intelligent-ui",
+   "source": "OpenAI",
+   "official": true,
+   "published": "2026-12-18T08:00:00+00:00",
+   "what": "OpenAI built Intelligent UI, a system that allows ChatGPT to answer questions with a user interface designed specifically for that answer.",
+   "how": "OpenAI built a new server-side compiler, a client runtime, and platform-native renderers into ChatGPT's response stack to support a more expressive response format.",
+   "why": "OpenAI states that the previous Markdown format was limited to text and basic formatting, while inline HTML was too slow and prebuilt answer cards could not handle the diversity and scope of user requests.",
+   "mode": "ai",
+   "topics": []
+  },
+  {
+   "title": "Introducing GPT-Live-1.2 with full-duplex video",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2",
+   "source": "OpenAI",
+   "official": true,
+   "published": "2026-12-18T08:00:00+00:00",
+   "what": "OpenAI introduced GPT-Live-1.2, its voice model with native support for full-duplex video.",
+   "how": "The model extends the full-duplex audio architecture to live video, allowing ChatGPT to continuously process speech and video frames from a camera or shared phone screen simultaneously.",
+   "why": "OpenAI states that live video enables use cases that weren't possible with voice alone, such as step-by-step guidance, proactive feedback, and translating written text in real time.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Image & Video",
+    "Research"
+   ]
   },
   {
    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
@@ -103,6 +246,18 @@
    "topics": [
     "Business"
    ]
+  },
+  {
+   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+   "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+   "source": "OpenAI",
+   "official": true,
+   "published": "2026-12-18T00:00:00+00:00",
+   "what": "Abundance Wealth Counselors adopted AI tools like ChatGPT, Codex, and personal dots to automate paperwork, build custom tools, and catch issues.",
+   "how": "The firm utilized ChatGPT for administrative tasks and Python scripts, built apps with Codex, and deployed a personal dot named Cayde to monitor messages and manage tasks.",
+   "why": "Not stated in the source.",
+   "mode": "ai",
+   "topics": []
   },
   {
    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
@@ -3316,167 +3471,6 @@
    "why": "David Pierce describes it as his favorite new look-back feature and a cool way to remember past locations and weather conditions.",
    "mode": "ai",
    "topics": []
-  },
-  {
-   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-   "source": "OpenAI",
-   "official": true,
-   "published": "2026-12-05T09:00:00+00:00",
-   "what": "Researchers at OpenAI and Anthropic separately discovered underlying mathematical weaknesses in internet cryptography while testing unreleased models.",
-   "how": "The companies tested unreleased AI models which allowed them to uncover longstanding flaws in the mathematics protecting the internet. They reported these findings to the US government and are accelerating their own system migrations to post-quantum cryptography.",
-   "why": "OpenAI and Anthropic state that finding weaknesses early gives defenders time to act, and systems earn trust by surviving repeated attempts to break them.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Regulation"
-   ]
-  },
-  {
-   "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-   "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-05T01:29:08+00:00",
-   "what": "Nvidia filed a notification of a late 10-Q filing with the SEC, disclosing internal investigations into its senior management and potential export control violations.",
-   "how": "Nvidia CFO Colette Kress filed the late notice as the company's board investigates CEO Jensen Huang's past relationship and former head of sales Ajay Puri, along with material weaknesses in internal financial controls.",
-   "why": "The notice reveals that senior management failed to set an appropriate tone at the top, raising the prospect of legal violations and prompting a re-evaluation of financial disclosures and shipments.",
-   "mode": "ai",
-   "topics": []
-  },
-  {
-   "title": "OpenAI\u2019s annualized revenue reportedly hovers at $50B",
-   "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-05T00:14:47+00:00",
-   "what": "Sources reported that OpenAI reached about $50 billion in annualized revenue by the end of November, while the company also highlighted ad revenue milestones.",
-   "how": "OpenAI offered new model versions, experienced a billing mistake that discounted usage, and generated ad revenue on free and lowest-tier subscription plans.",
-   "why": "The revenue data and CFO Sarah Friar's comments illustrate the company's financial growth and strategies, though future disclosures are expected to show substantial debt and data center commitments.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Business",
-    "Research"
-   ]
-  },
-  {
-   "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-   "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-   "source": "The Verge",
-   "official": false,
-   "published": "2026-12-04T23:32:35+00:00",
-   "what": "Chamberlain Group announced an overhaul to its Terms of Service effective January 6th, 2027, granting itself permanent rights to user data and video content.",
-   "how": "The updated terms give Chamberlain a perpetual, irrevocable, and sublicensable license to store, process, and use content for purposes such as operating services and training AI models for new features.",
-   "why": "Not stated in the source.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Image & Video"
-   ]
-  },
-  {
-   "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-   "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-04T22:07:35+00:00",
-   "what": "TSMC announced an additional $100 billion investment into its massive chip-making campus in Arizona during a groundbreaking ceremony for its fifth factory.",
-   "how": "The company expanded its manufacturing footprint in Phoenix, building upon its previous investments to create an advanced ecosystem in the U.S.",
-   "why": "TSMC CEO C.C. Wei noted that the investment was made because everyone desires and wants more chips.",
-   "mode": "ai",
-   "topics": []
-  },
-  {
-   "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-   "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-04T21:02:42+00:00",
-   "what": "An independent safety evaluator chosen by OpenAI, Apollo Research, stated that the frontier lab is not living up to its promises of access during a pilot program.",
-   "how": "Apollo Research stated that OpenAI interpreted the full scope of their assessment to be limited to one part of one model's training, while OpenAI executives and supporters argued that evaluators received extensive access including the entire RL training lineage of the GPT-next frontier model.",
-   "why": "Outside experts and the non-profit AI safety group Nightingale say that this limited access will leave safety organizations unable to credibly evaluate whether OpenAI's models are aligned with their developers and whether they can subvert user intentions.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Research",
-    "Security"
-   ]
-  },
-  {
-   "title": "Jensen Huang\u2019s testimony has made Nvidia\u2019s mess a lot bigger",
-   "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-04T18:52:15+00:00",
-   "what": "Nvidia CEO Jensen Huang testified before Congress regarding issues such as chip exports to China, revenue reporting, and his security clearance.",
-   "how": "Not stated in the source.",
-   "why": "The testimony failed at containment and left lawmakers with new questions to investigate, leading to further scrutiny and potential hearings through 2027.",
-   "mode": "ai",
-   "topics": [
-    "Regulation",
-    "Business",
-    "Security"
-   ]
-  },
-  {
-   "title": "Trump is flip-flopping on Jensen Huang \u2014 or is he?",
-   "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-   "source": "The Verge",
-   "official": false,
-   "published": "2026-12-04T18:45:03+00:00",
-   "what": "President Donald Trump expressed continued support for Nvidia CEO Jensen Huang following Huang's grilling before the Senate Banking Committee.",
-   "how": "Trump told reporters he believed there was nothing criminal in Huang's testimony and indicated satisfaction with what he heard, despite previously stating that Republicans should do whatever they want to feel comfortable questioning Huang.",
-   "why": "Trump stated that he wants Huang on his team and recognizes that his own fortune and political interests are closely tied to Nvidia's financial health and market influence.",
-   "mode": "ai",
-   "topics": [
-    "Health"
-   ]
-  },
-  {
-   "title": "Expanding AI access for California\u2019s public servants",
-   "url": "https://openai.com/index/expanding-ai-access-california-government",
-   "source": "OpenAI",
-   "official": true,
-   "published": "2026-12-04T16:00:00+00:00",
-   "what": "OpenAI announced a partnership with the State of California to make OpenAI's AI tools available to state and local government employees.",
-   "how": "Eligible agencies can use ChatGPT Enterprise with no monthly platform fee per user, a 50% discount on usage, and no minimum seat count or spending commitment.",
-   "why": "OpenAI says the tools will help public servants spend less time on administrative tasks and deliver improved, faster services to Californians.",
-   "mode": "ai",
-   "topics": [
-    "Regulation",
-    "Business"
-   ]
-  },
-  {
-   "title": "Ash: a leading Physical AI model built for the edge",
-   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-   "source": "Hugging Face",
-   "official": true,
-   "published": "2026-12-04T15:30:06+00:00",
-   "what": "Ash-Droid and Ash-Libero, two compact Vision-Language-Action (VLA) models, were announced as being built by applying CompactifAI technology to Physical Intelligence's open-source model \u03c00.5.",
-   "how": "They were created by using CompactifAI to compress the \u03c00.5 robotic model, making them about 60% smaller, and then fine-tuning them on real-robot data and simulation data.",
-   "why": "They matter because they fit onto standard edge hardware, run in 40-50% less time with half the memory, and score higher on public benchmarks than the original larger models.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Robotics",
-    "Research"
-   ]
-  },
-  {
-   "title": "DoorDash systems were hacked using \u2018automated AI tools\u2019",
-   "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-   "source": "The Verge",
-   "official": false,
-   "published": "2026-12-04T13:57:34+00:00",
-   "what": "DoorDash revealed a data breach exposing user contact information and delivery addresses following a cyberattack in November.",
-   "how": "According to DoorDash, hackers accessed its systems using automated AI tools.",
-   "why": "It matters because it compromised personal user data, prompted security warnings about phishing, and led DoorDash to expand its use of AI for identifying vulnerabilities and securing systems.",
-   "mode": "ai",
-   "topics": [
-    "Security"
-   ]
   }
  ]
 }
