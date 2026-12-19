@@ -1,22 +1,34 @@
 {
- "updated": "2026-12-19T09:18:00.737213+00:00",
+ "updated": "2026-12-19T13:15:41.437952+00:00",
  "sources": {
-  "TechCrunch": "ok",
+  "The Verge": "ok",
   "Hugging Face": "ok",
+  "MIT Technology Review": "ok",
+  "TechCrunch": "ok",
   "OpenAI": "ok",
   "Google AI": "ok",
-  "The Verge": "ok",
-  "Google DeepMind": "ok",
-  "MIT Technology Review": "ok"
+  "Google DeepMind": "ok"
  },
  "gemini_usage": {
   "calls": 2,
-  "prompt_tokens": 12533,
-  "candidates_tokens": 1298,
-  "total_tokens": 13831,
+  "prompt_tokens": 8013,
+  "candidates_tokens": 916,
+  "total_tokens": 8929,
   "estimated_cost_usd": null
  },
  "items": [
+  {
+   "title": "Our favorite Installer things of 2026",
+   "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-19T13:00:00+00:00",
+   "what": "Not stated in the source.",
+   "how": "Not stated in the source.",
+   "why": "Not stated in the source.",
+   "mode": "ai",
+   "topics": []
+  },
   {
    "title": "a16z star Martin Casado on why we shouldn\u2019t fear an AI security apocalypse",
    "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
@@ -248,6 +260,50 @@
    ]
   },
   {
+   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+   "url": "https://openai.com/business/customer-stories/qodo",
+   "source": "OpenAI",
+   "official": true,
+   "published": "2026-12-18T00:00:00+00:00",
+   "what": "Qodo reported performance improvements using OpenAI's GPT-5.6 and GPT-6 models for enterprise code review.",
+   "how": "Qodo combines OpenAI's reasoning models with its own multi-agent architecture and Context Engine to evaluate code, check standards, and route tasks to specialist agents.",
+   "why": "According to Qodo, GPT-5.6 cuts token usage per review in half and runs 1.5x faster than GPT-5.5, while moving to GPT-6 led to a 20% relative increase in bug findings that developers acted on.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Business"
+   ]
+  },
+  {
+   "title": "Market beyond your means",
+   "url": "https://openai.com/index/market-beyond-your-means",
+   "source": "OpenAI",
+   "official": true,
+   "published": "2026-12-18T00:00:00+00:00",
+   "what": "The introduction of ChatGPT for Marketing to help marketing teams plan, create, and measure campaigns.",
+   "how": "The new Marketing plugin connects ChatGPT to existing tools and draws on customer research, brand guidelines, and past campaigns.",
+   "why": "It helps teams take on more ambitious work with their current resources by maintaining brand consistency and streamlining the marketing process.",
+   "mode": "ai",
+   "topics": [
+    "Research"
+   ]
+  },
+  {
+   "title": "From better models to faster inference with Etched",
+   "url": "https://openai.com/index/faster-inference-with-etched",
+   "source": "OpenAI",
+   "official": true,
+   "published": "2026-12-18T00:00:00+00:00",
+   "what": "OpenAI and Etched collaborated to demonstrate that AI models can automatically develop and optimize inference software for new hardware architectures.",
+   "how": "Given documentation for Etched's programming model and architecture, OpenAI's models created and optimized a Kimi-K3 Gated MLA kernel and improved performance across prefill and decode for existing models.",
+   "why": "The approach demonstrates that models can generalize across heterogeneous compute platforms to accelerate software development on new hardware from weeks and months down to hours and days.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Research"
+   ]
+  },
+  {
    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
    "source": "OpenAI",
@@ -392,6 +448,48 @@
    ]
   },
   {
+   "title": "Lovable now lets you vibe-code native iOS and Android apps",
+   "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-17T18:09:35+00:00",
+   "what": "Lovable announced that its no-code AI builder now allows users to build and launch native iOS and Android apps using prompt-based experiences.",
+   "how": "The platform brings prompt-based app creation, back-end setup, testing, and store submission steps into one experience, utilizing Expo and React Native.",
+   "why": "It makes native app building simpler for people without programming or design skills by letting them turn web apps into native applications or create them from scratch.",
+   "mode": "ai",
+   "topics": []
+  },
+  {
+   "title": "Meta\u2019s Muse wants to be the voice of your app",
+   "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-17T18:00:31+00:00",
+   "what": "Meta added the Muse Realtime Voice model to its API, allowing developers to build voice agents into their applications.",
+   "how": "It uses a speech-to-speech model that provides fast replies with low-level reasoning, coming with over 200 preset voices that can be adjusted for personality and style.",
+   "why": "Meta hopes that low cost and strong benchmark scores will give the model a competitive edge as the industry shifts to emphasize voice controls.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Research"
+   ]
+  },
+  {
+   "title": "Claude will now let you trigger tasks and write emails by voice",
+   "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-17T18:00:08+00:00",
+   "what": "Anthropic updated Claude to give its voice mode new powers, including task triggering, dictation, Quick Write, and translations in 60 languages.",
+   "how": "Users can speak to give the assistant tasks like making presentations or updating spreadsheets while continuing to talk, dictate using the Claude app, or use a Quick Write command to draft and refine messages.",
+   "why": "Anthropic says the updates allow users to accomplish tasks more efficiently by voice while maintaining privacy safeguards, as no audio is stored, data is not used for training, and screenshots are not taken without permission.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Regulation"
+   ]
+  },
+  {
    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
    "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
    "source": "Hugging Face",
@@ -404,6 +502,20 @@
    "topics": [
     "Models",
     "Research"
+   ]
+  },
+  {
+   "title": "Nvidia\u2019s board told to testify publicly about chip smuggling next year",
+   "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-17T17:42:57+00:00",
+   "what": "Senators asked Nvidia chairman Harvey Jones and other board members to testify publicly in January regarding allegations that the company's advanced AI chips were smuggled into China.",
+   "how": "Senator Tim Scott and Senator Elizabeth Warren sent a letter to Nvidia's attorney requesting testimony at a public hearing, threatening subpoenas if the board members decline.",
+   "why": "It matters because the Senate Banking Committee oversees sensitive national security technology exports, and mounting evidence suggests Nvidia customers diverted restricted chips to China despite U.S. export controls.",
+   "mode": "ai",
+   "topics": [
+    "Security"
    ]
   },
   {
@@ -3459,18 +3571,6 @@
     "Robotics",
     "Image & Video"
    ]
-  },
-  {
-   "title": "A great new app for saving almost anything",
-   "url": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
-   "source": "The Verge",
-   "official": false,
-   "published": "2026-12-05T13:00:00+00:00",
-   "what": "Carrot Weather shipped a new feature called Almanac that lets users view past weather reports.",
-   "how": "Not stated in the source.",
-   "why": "David Pierce describes it as his favorite new look-back feature and a cool way to remember past locations and weather conditions.",
-   "mode": "ai",
-   "topics": []
   }
  ]
 }
