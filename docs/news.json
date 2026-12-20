@@ -1,22 +1,37 @@
 {
- "updated": "2026-12-20T09:27:40.320468+00:00",
+ "updated": "2026-12-20T13:22:30.510849+00:00",
  "sources": {
-  "The Verge": "ok",
   "MIT Technology Review": "ok",
   "TechCrunch": "ok",
+  "The Verge": "ok",
   "Hugging Face": "ok",
-  "Google AI": "ok",
   "OpenAI": "ok",
-  "Google DeepMind": "ok"
+  "Google DeepMind": "ok",
+  "Google AI": "ok"
  },
  "gemini_usage": {
   "calls": 1,
-  "prompt_tokens": 5498,
-  "candidates_tokens": 420,
-  "total_tokens": 5918,
+  "prompt_tokens": 1356,
+  "candidates_tokens": 118,
+  "total_tokens": 1474,
   "estimated_cost_usd": null
  },
  "items": [
+  {
+   "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-20T11:59:15+00:00",
+   "what": "OpenAI says it has solved the Birch and Swinnerton-Dyer conjecture, one of mathematics' Millennium Prize problems.",
+   "how": "OpenAI says the result was produced using an unnamed internal OpenAI model and a computational proof written in the Lean programming language, presented in a 900-page manuscript.",
+   "why": "If verified, it adds to a growing series of groundbreaking AI achievements that have rapidly upended the field of mathematics.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Research"
+   ]
+  },
   {
    "title": "FAA whistleblower says AI rollout is leaving air traffic controllers \u2018confused and frustrated\u2019",
    "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
