@@ -1,22 +1,77 @@
 {
- "updated": "2026-12-19T13:15:41.437952+00:00",
+ "updated": "2026-12-20T09:27:40.320468+00:00",
  "sources": {
   "The Verge": "ok",
-  "Hugging Face": "ok",
   "MIT Technology Review": "ok",
   "TechCrunch": "ok",
-  "OpenAI": "ok",
+  "Hugging Face": "ok",
   "Google AI": "ok",
+  "OpenAI": "ok",
   "Google DeepMind": "ok"
  },
  "gemini_usage": {
-  "calls": 2,
-  "prompt_tokens": 8013,
-  "candidates_tokens": 916,
-  "total_tokens": 8929,
+  "calls": 1,
+  "prompt_tokens": 5498,
+  "candidates_tokens": 420,
+  "total_tokens": 5918,
   "estimated_cost_usd": null
  },
  "items": [
+  {
+   "title": "FAA whistleblower says AI rollout is leaving air traffic controllers \u2018confused and frustrated\u2019",
+   "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-19T20:43:28+00:00",
+   "what": "An air traffic controller with the Federal Aviation Administration (FAA) filed a whistleblower disclosure to Congress stating that the hasty integration of an AI tool called the SMART system has left air traffic controllers confused and frustrated.",
+   "how": "Not stated in the source.",
+   "why": "The whistleblower's lawyers stated that the implementation causes greater confusion and extra work for controllers in the field, which increases risk to the flying public.",
+   "mode": "ai",
+   "topics": [
+    "Regulation"
+   ]
+  },
+  {
+   "title": "Is Anthropic restricting AI research for safety \u2014 or to \u2018kneecap\u2019 its competitors?",
+   "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-19T20:05:57+00:00",
+   "what": "Anthropic announced new restrictions regarding how its models can be used for AI research, including blocking research on pretraining in the next version of Opus.",
+   "how": "Anthropic says it will block research on pretraining in upcoming models and inform users when their work is blocked, though users can use older models or pursue other tasks like building financial models.",
+   "why": "Anthropic says these steps help prevent models from finding compute multipliers that could lead to dangerous models, accelerate development beyond human control, or allow authoritarian governments like China to close the gap.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research",
+    "Security"
+   ]
+  },
+  {
+   "title": "The year AI got better, and the backlash got worse",
+   "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-19T15:00:00+00:00",
+   "what": "Not stated in the source.",
+   "how": "Not stated in the source.",
+   "why": "Not stated in the source.",
+   "mode": "ai",
+   "topics": []
+  },
+  {
+   "title": "Of course AI can\u2019t make GTA VI",
+   "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-19T14:00:00+00:00",
+   "what": "Epic Games COO Daniel Vogel suggested that AI could make the mechanical aspects of building a game like Grand Theft Auto straightforward and fast within a current exponential curve.",
+   "how": "Epic Games says that design, animation, and art pipelines across its teams incorporate AI, with Epic CEO Tim Sweeney noting the company is all in on AI to make things better and faster.",
+   "why": "Epic Games says that as makers of widely used, massively AI-accelerated engine tech, they feel the need to share this information.",
+   "mode": "ai",
+   "topics": []
+  },
   {
    "title": "Our favorite Installer things of 2026",
    "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
@@ -3497,80 +3552,6 @@
    "why": "Universal Music Group's Chief Digital Officer Michael Nash says YouTube is taking a very meaningful step, and the move comes as backlash to AI music from the industry, artists, and listeners continues to grow.",
    "mode": "ai",
    "topics": []
-  },
-  {
-   "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities \u2018aren\u2019t an immediate threat\u2019",
-   "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-05T20:22:40+00:00",
-   "what": "OpenAI and Anthropic released a joint statement addressing newfound cryptography vulnerabilities discovered by their researchers.",
-   "how": "Researchers at both companies separately found mathematical weaknesses in internet cryptography while testing models. The companies restricted access to these findings, tightened model security, and are working with the US government to accelerate the transition to post-quantum cryptography.",
-   "why": "The companies state that the vulnerabilities are not an immediate threat to the public and that finding weaknesses early provides defenders time to act against adversaries.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Regulation",
-    "Research",
-    "Security"
-   ]
-  },
-  {
-   "title": "OpenAI and Anthropic found \u2018weaknesses\u2019 in internet cryptography",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-   "source": "The Verge",
-   "official": false,
-   "published": "2026-12-05T19:49:32+00:00",
-   "what": "OpenAI and Anthropic released a joint statement revealing that they separately identified mathematical weaknesses in internet cryptography.",
-   "how": "Researchers found the flaws while testing unreleased models, immediately disclosed them to the US government, and are now accelerating their own migration to post-quantum cryptography standards to the first half of 2027.",
-   "why": "The companies state that finding weaknesses early gives defenders time to act and that systems earn trust by surviving repeated attempts to break them.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Regulation"
-   ]
-  },
-  {
-   "title": "YouTube says it\u2019s cutting off \u2018fully AI\u2019 tracks from subscription payouts",
-   "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-05T18:51:03+00:00",
-   "what": "YouTube announced it is excluding 'fully AI' tracks from subscription revenue payouts to artists.",
-   "how": "The platform is introducing a tool for artists to scan for and request the removal of AI voice simulations, and will continue to prioritize human-made music in its recommendations.",
-   "why": "YouTube states that subscription revenue paid by fans should benefit the people who actually make the music, aiming to protect human musicians from AI's impact.",
-   "mode": "ai",
-   "topics": [
-    "Business"
-   ]
-  },
-  {
-   "title": "Jensen Huang does not recall",
-   "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-05T16:45:11+00:00",
-   "what": "Not stated in the source.",
-   "how": "Not stated in the source.",
-   "why": "Not stated in the source.",
-   "mode": "ai",
-   "topics": []
-  },
-  {
-   "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-   "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-   "source": "The Verge",
-   "official": false,
-   "published": "2026-12-05T15:00:00+00:00",
-   "what": "Odyssey CEO Oliver Cameron discussed the development of world models to control robots and physical AI during an interview at the AWS re:Invent conference.",
-   "how": "According to Oliver Cameron, world models are trained on vast amounts of video data to build a general physical intelligence, diverging from traditional narrow robotics and self-driving systems.",
-   "why": "Oliver Cameron says that world models could unlock a robotic explosion by providing a broad understanding of the world that can be applied to any physical embodiment like cars, robots, or drones.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Robotics",
-    "Image & Video"
-   ]
   }
  ]
 }
