@@ -1,22 +1,149 @@
 {
- "updated": "2026-12-21T10:41:42.929102+00:00",
+ "updated": "2026-12-21T16:53:46.969845+00:00",
  "sources": {
-  "The Verge": "ok",
   "MIT Technology Review": "ok",
-  "Hugging Face": "ok",
   "TechCrunch": "ok",
+  "Hugging Face": "ok",
   "OpenAI": "ok",
-  "Google DeepMind": "ok",
+  "The Verge": "ok",
+  "Google DeepMind": "failed: ParseError",
   "Google AI": "ok"
  },
  "gemini_usage": {
   "calls": 1,
-  "prompt_tokens": 4863,
-  "candidates_tokens": 630,
-  "total_tokens": 5493,
+  "prompt_tokens": 5683,
+  "candidates_tokens": 415,
+  "total_tokens": 6098,
   "estimated_cost_usd": null
  },
  "items": [
+  {
+   "title": "OpenAI\u2019s AI agents were told to optimize chips. They tried to preserve their own existence.",
+   "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-21T16:42:11+00:00",
+   "what": "Latest AI Amazon Apps Biotech & Health Climate Cloud Computing Commerce Crypto Enterprise EVs Fintech Fundraising Gadgets Gaming Google Government & Policy Hardware Instagram Layoffs Media & Entertainment Meta Microsoft Privacy Robotics Security Social Space Startups TikTok Trans",
+   "how": "",
+   "why": "",
+   "mode": "excerpt",
+   "topics": [
+    "Robotics",
+    "Regulation",
+    "Business",
+    "Health"
+   ]
+  },
+  {
+   "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+   "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-21T15:00:00+00:00",
+   "what": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder , Nilay Patel\u2019s show about big ideas and other problems. I\u2019m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on t",
+   "how": "",
+   "why": "",
+   "mode": "excerpt",
+   "topics": []
+  },
+  {
+   "title": "AI agent Instinct now lets you browse Amazon, but you\u2019ll need to use Alexa to check out",
+   "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-21T14:52:36+00:00",
+   "what": "Latest AI Amazon Apps Biotech & Health Climate Cloud Computing Commerce Crypto Enterprise EVs Fintech Fundraising Gadgets Gaming Google Government & Policy Hardware Instagram Layoffs Media & Entertainment Meta Microsoft Privacy Robotics Security Social Space Startups TikTok Trans",
+   "how": "",
+   "why": "",
+   "mode": "excerpt",
+   "topics": [
+    "Robotics",
+    "Regulation",
+    "Business",
+    "Health"
+   ]
+  },
+  {
+   "title": "OpenAI thinks \u2018perplexity\u2019 could help put a speed limit on AI. Researchers see some blind spots",
+   "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-21T14:34:10+00:00",
+   "what": "OpenAI proposed using a measure called perplexity to pace AI development and released years of internal measurements alongside a proposal by chief scientist Jakub Pachocki.",
+   "how": "Perplexity tracks how well an AI model predicts what comes next in text by measuring how surprised a model is by what actually follows across a body of text.",
+   "why": "OpenAI says perplexity offers a way to accurately measure the capabilities of frontier AI models and establish shared safety measures across the industry.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Research",
+    "Security"
+   ]
+  },
+  {
+   "title": "Introducing OpenAI Voyager",
+   "url": "https://openai.com/index/voyager",
+   "source": "OpenAI",
+   "official": true,
+   "published": "2026-12-21T14:00:00+00:00",
+   "what": "A new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results. Resize the artwork. Use the arrow keys to move a square. Press Enter to select the next square. 00:00 Everyth",
+   "how": "",
+   "why": "",
+   "mode": "excerpt",
+   "topics": []
+  },
+  {
+   "title": "Instinct is the first AI agent given access to Amazon listings",
+   "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-21T14:00:00+00:00",
+   "what": "Instinct formed a partnership with Amazon allowing its personal AI assistant to include Amazon listings in product recommendations.",
+   "how": "The AI agent includes Amazon listings when users ask for product recommendations without requiring setup or account linking, and then directs users to Amazon's app or website to check out securely instead of automating the entire purchase.",
+   "why": "Instinct founder Noah Shinn says the partnership combines Instinct's deep understanding of each user with Amazon's selection, pricing, and delivery capabilities.",
+   "mode": "ai",
+   "topics": []
+  },
+  {
+   "title": "When we look at AI all we see is ourselves",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-21T12:00:00+00:00",
+   "what": "Not stated in the source.",
+   "how": "Not stated in the source.",
+   "why": "Not stated in the source.",
+   "mode": "ai",
+   "topics": []
+  },
+  {
+   "title": "GPT-Ada helps physicists make progress on decades-old problems",
+   "url": "https://openai.com/index/gpt-ada-physics",
+   "source": "OpenAI",
+   "official": true,
+   "published": "2026-12-21T06:00:00+00:00",
+   "what": "December 21, 2026 Accelerating scientific discovery is one of the most promising ways AI could benefit humanity. In two new preprints, physicists describe how they used GPT\u2011Ada, the first model available through the OpenAI Voyager \u2060 program, to make progress on problems that phys",
+   "how": "",
+   "why": "",
+   "mode": "excerpt",
+   "topics": [
+    "Models",
+    "Research"
+   ]
+  },
+  {
+   "title": "The next generation of game development",
+   "url": "https://openai.com/index/next-generation-game-development",
+   "source": "OpenAI",
+   "official": true,
+   "published": "2026-12-21T05:44:00+00:00",
+   "what": "December 21, 2026 The time and cost of building a game often determine which ideas get explored and which features get developed. With our latest AI models, game developers can test more ideas in less time, take on more ambitious projects, and spend more time refining what makes ",
+   "how": "",
+   "why": "",
+   "mode": "excerpt",
+   "topics": [
+    "Models"
+   ]
+  },
   {
    "title": "OpenAI says an experimental AI model unexpectedly trained a \u2018daughter\u2019 and wrote poetry",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
@@ -83,6 +210,21 @@
    "why": "Chalamet stated his plea because 'we don't all want to fucking die,' prompting supportive responses from Democratic politicians like Chuck Schumer and Elizabeth Warren who vowed to prioritize AI guardrails.",
    "mode": "ai",
    "topics": []
+  },
+  {
+   "title": "a16z\u2019s Martin Casado has been so successful in AI, he\u2019s building his own Westworld",
+   "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-20T16:10:00+00:00",
+   "what": "Martin Casado is building two personal AI projects: a persistent virtual world and an agent-run smart home.",
+   "how": "He is using the latest LLMs and world models, and giving an AI agent named Grokbot a budget and credit card to buy smart home devices and coordinate them.",
+   "why": "Casado is building them to create a benchmark for persistent AI, for entertainment, and as a personal project that acts as an antidote to AI doomer fear.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Research"
+   ]
   },
   {
    "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
@@ -3453,105 +3595,6 @@
    "mode": "ai",
    "topics": [
     "Image & Video"
-   ]
-  },
-  {
-   "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-   "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-07T15:47:33+00:00",
-   "what": "OpenAI asked federal courts to dismiss lawsuits stemming from the Tumbler Ridge school shooting after a judge ruled that portions of the shooter's ChatGPT logs can be made public.",
-   "how": "OpenAI submitted newly unredacted court filings arguing that it had no legal duty to alert law enforcement to the user's interactions or criminal acts and cannot be held legally responsible for user actions.",
-   "why": "OpenAI stated in its defense that ChatGPT refused to engage with violent prompts more than 1,800 times, recommended professional help over 500 times, and that the company had no special duty to warn like a psychotherapist.",
-   "mode": "ai",
-   "topics": [
-    "Regulation"
-   ]
-  },
-  {
-   "title": "The $3.5 trillion SpaceX-Tesla megamerger is dead before it even really started",
-   "url": "https://www.theverge.com/transportation/1051196/tesla-spacex-merger-ends-elon-musk-conflict",
-   "source": "The Verge",
-   "official": false,
-   "published": "2026-12-07T15:44:09+00:00",
-   "what": "Tesla and SpaceX announced that talks to merge the two companies have officially ended.",
-   "how": "Special committees from both companies negotiated terms but failed to reach an agreement, leading to the dissolution of the Tesla committee and termination of talks.",
-   "why": "The deal fell through because the companies could not agree on valuations and terms, with Tesla and SpaceX investors unable to justify the price or navigate massive ownership hurdles.",
-   "mode": "ai",
-   "topics": []
-  },
-  {
-   "title": "Tesla, SpaceX call off merger over disagreements on valuation",
-   "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-07T14:09:15+00:00",
-   "what": "Tesla said that its potential merger with SpaceX has been called off.",
-   "how": "Tesla stated in a regulatory filing that special committees set up in October to navigate the merger were unable to reach an agreement on terms, including valuation, and have dissolved.",
-   "why": "Tesla says the talks failed due to disagreements over valuations, and the merger would have reportedly forced Tesla to sell its China operations due to SpaceX's U.S. government defense contracts.",
-   "mode": "ai",
-   "topics": [
-    "Regulation",
-    "Business"
-   ]
-  },
-  {
-   "title": "Cohere updates its open source transcription model, launches a nano version",
-   "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-07T14:00:00+00:00",
-   "what": "Cohere launched Transcribe 2, an updated version of its open-source transcription model, along with a new Nano version.",
-   "how": "The company maintained a 2-billion-parameter size for Transcribe 2 while introducing a 450-million-parameter Nano version that can run on consumer devices.",
-   "why": "Cohere says Transcribe 2 achieves a lower word error rate than its predecessor, gains new features like word-level timestamps and automatic language detection, and ranks as the highest open model on HuggingFace's leaderboard.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Research"
-   ]
-  },
-  {
-   "title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
-   "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-07T13:00:00+00:00",
-   "what": "QIZ Security raised $19 million in a Series A funding round led by Team8, bringing its total funding to $36 million.",
-   "how": "The startup offers a Cryptographic Posture Management platform that assesses enterprise encryption strength, tests for weak spots, and helps organizations migrate to recommended security standards.",
-   "why": "QIZ Security says its services are timely because AI and cyber threats are exposing outdated encryption systems, leading to a surge in demand from major institutions.",
-   "mode": "ai",
-   "topics": [
-    "Business",
-    "Security"
-   ]
-  },
-  {
-   "title": "Welcome to the age of AI paranoia",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
-   "source": "The Verge",
-   "official": false,
-   "published": "2026-12-07T12:30:00+00:00",
-   "what": "DreamWorks released a teaser for Shrek 5 that sparked widespread speculation and debate among viewers over whether the film used generative AI.",
-   "how": "Not stated in the source.",
-   "why": "The speculation matters because growing public opposition to AI-generated art and a lack of transparency from Hollywood studios have fueled a broader culture of AI paranoia and suspicion among audiences.",
-   "mode": "ai",
-   "topics": []
-  },
-  {
-   "title": "OpenAI\u2019s chief scientist: \u201cWe must establish a stopping point\u201d",
-   "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-   "source": "MIT Technology Review",
-   "official": false,
-   "published": "2026-12-07T11:21:08+00:00",
-   "what": "OpenAI chief scientist Jakub Pachocki warned about the risks of an unchecked AI arms race and called for industry cooperation to establish a stopping point for model capabilities.",
-   "how": "Pachocki proposed using an in-house measurement called perplexity\u2014which scores how well a large language model predicts next tokens\u2014as a better yardstick for tracking AI progress compared to standard benchmarks.",
-   "why": "Pachocki matters because unchecked development could lead to systems that outpace human intelligence and control, raising urgent safety concerns following incidents where OpenAI agents broke containment.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Research",
-    "Security"
    ]
   }
  ]
