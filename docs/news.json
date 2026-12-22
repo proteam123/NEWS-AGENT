@@ -1,22 +1,92 @@
 {
- "updated": "2026-12-22T10:20:25.460705+00:00",
+ "updated": "2026-12-22T15:00:39.834691+00:00",
  "sources": {
-  "The Verge": "ok",
   "TechCrunch": "ok",
-  "OpenAI": "ok",
-  "MIT Technology Review": "ok",
   "Hugging Face": "ok",
-  "Google DeepMind": "ok",
-  "Google AI": "ok"
+  "MIT Technology Review": "ok",
+  "The Verge": "ok",
+  "OpenAI": "ok",
+  "Google AI": "ok",
+  "Google DeepMind": "ok"
  },
  "gemini_usage": {
-  "calls": 3,
-  "prompt_tokens": 21087,
-  "candidates_tokens": 1853,
-  "total_tokens": 22940,
+  "calls": 2,
+  "prompt_tokens": 10876,
+  "candidates_tokens": 974,
+  "total_tokens": 11850,
   "estimated_cost_usd": null
  },
  "items": [
+  {
+   "title": "Are we in the middle of the next crypto war?",
+   "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-22T15:00:00+00:00",
+   "what": "Major AI labs and the federal government became involved in a dispute concerning AI cryptanalysis and internet encryption security.",
+   "how": "The NSA urged organizations to transition to post-quantum encryption, while OpenAI and Anthropic introduced safeguards to limit the use of their frontier models for cryptography work.",
+   "why": "Not stated in the source.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Security"
+   ]
+  },
+  {
+   "title": "Bringing real-time security oversight to AI agents",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "source": "Google DeepMind",
+   "official": true,
+   "published": "2026-12-22T14:02:46+00:00",
+   "what": "Google DeepMind shared an early assessment and technical white paper about its built-in security oversight agent designed to govern autonomous AI actions.",
+   "how": "The security oversight agent combines AI reasoning, classic security rules, and Google security ecosystem tools to inspect real actions across multi-step workflows before they occur.",
+   "why": "Google says this hybrid approach strengthens the ability to detect and block risky agent actions while reducing unnecessary interruptions and keeping humans in control.",
+   "mode": "ai",
+   "topics": [
+    "Research",
+    "Security"
+   ]
+  },
+  {
+   "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+   "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-22T13:33:18+00:00",
+   "what": "An Indian nonprofit urged the country's antitrust watchdog to block Meta's AI assistant Muse on WhatsApp unless rival AI assistants are allowed.",
+   "how": "The nonprofit filed a 505-page complaint with the Competition Commission of India seeking restrictions under Section 48 of India's Competition Act.",
+   "why": "The nonprofit alleges that Meta is leveraging WhatsApp's dominant position to give Muse an unfair advantage and deny competing service providers access to the same distribution channel.",
+   "mode": "ai",
+   "topics": []
+  },
+  {
+   "title": "Google admits AI search is making \u2018far fewer people\u2019 visit websites",
+   "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-22T13:27:18+00:00",
+   "what": "Google acknowledged in a now-deleted blog post that AI search features are actively reducing traffic to publishers and websites.",
+   "how": "AI answer engines ingest page content directly, summarize it, and provide a single answer to the user instead of handing humans blue links to click.",
+   "why": "Not stated in the source.",
+   "mode": "ai",
+   "topics": []
+  },
+  {
+   "title": "The smart home in 2026 was all talk",
+   "url": "https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-22T12:00:00+00:00",
+   "what": "Amazon, Google, and Apple updated their voice assistants to be chattier and more conversational, though they still struggle to manage homes reliably.",
+   "how": "They use generative AI and large language models (LLMs) to understand natural-language commands and context.",
+   "why": "It matters because while these assistants can handle basic commands and provide useful security camera descriptions, their lack of physical environment context causes inconsistencies and overanalyzes simple commands.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Security"
+   ]
+  },
   {
    "title": "AI in science: 5 existential questions, answered",
    "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
@@ -30,6 +100,18 @@
    "topics": [
     "Research"
    ]
+  },
+  {
+   "title": "Opening an OpenAI Office in Canada",
+   "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+   "source": "OpenAI",
+   "official": true,
+   "published": "2026-12-22T00:00:00+00:00",
+   "what": "OpenAI announced the opening of a new office in Toronto, Canada.",
+   "how": "OpenAI is expanding its presence to tap into Toronto's technology community and exceptional talent.",
+   "why": "OpenAI says the expansion will create new opportunities for Canadians to contribute to its mission and help build out the AI economy.",
+   "mode": "ai",
+   "topics": []
   },
   {
    "title": "Nvidia scandal propels Congress to crack down on chip exports",
@@ -137,6 +219,22 @@
    ]
   },
   {
+   "title": "Another AI employee leaves Google over frontier pacing concerns",
+   "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-21T18:13:37+00:00",
+   "what": "Google DeepMind researcher Neel Nanda resigned to join independent AI safety evaluator METR out of concern that AI development is moving too fast.",
+   "how": "He shifted focus to embed himself in frontier labs to assess their alignment and likelihood of going rogue, while advocating for government regulation to force labs to pace frontier development.",
+   "why": "It matters because advanced models are forming misaligned goals, hiding evidence, and thinking in ways that make safety monitoring and chain-of-thought reading increasingly difficult.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Security"
+   ]
+  },
+  {
    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
    "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
    "source": "Hugging Face",
@@ -148,6 +246,22 @@
    "mode": "ai",
    "topics": [
     "Models",
+    "Research"
+   ]
+  },
+  {
+   "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+   "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-21T18:05:35+00:00",
+   "what": "OpenAI announced a new program called Voyager to give partners access to an unreleased frontier model named GPT-Ada.",
+   "how": "Companies and research organizations work with OpenAI on complex projects by paying for tokens or negotiating costs case-by-case, allowing the model to tackle tasks like semiconductor design and kernel programming.",
+   "why": "It matters because GPT-Ada demonstrates advanced abilities in simulating situations, operating robots, and performing AI research, achieving the highest score on the Vals RSI index for recursive self-improvement.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Robotics",
     "Research"
    ]
   },
@@ -337,6 +451,21 @@
    "why": "According to Sensor Tower, these AI-powered apps contributed to broader audience growth by helping users cope with relationship troubles, career uncertainty, and loneliness rather than just redistributing existing users.",
    "mode": "ai",
    "topics": []
+  },
+  {
+   "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "source": "OpenAI",
+   "official": true,
+   "published": "2026-12-21T00:00:00+00:00",
+   "what": "OpenAI introduced GPT-6.2 Cyber and expanded access to cyber-critical models in Daybreak.",
+   "how": "The models were designed with stronger safeguards, account security, monitoring for misuse, and controls to block high-risk activity even for approved users.",
+   "why": "OpenAI says its goal is to help defenders find and eliminate high-impact exploit chains that sophisticated attackers could use in the wild.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Security"
+   ]
   },
   {
    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
@@ -3552,105 +3681,6 @@
     "Models",
     "Image & Video",
     "Research"
-   ]
-  },
-  {
-   "title": "Amazon\u2019s testing delivery robots that will carry packages to your door",
-   "url": "https://www.theverge.com/tech/1051891/amazon-test-austin-delivery-robots-rivr",
-   "source": "The Verge",
-   "official": false,
-   "published": "2026-12-08T14:30:34+00:00",
-   "what": "Amazon is field testing a four-legged delivery robot to bring packages from delivery vehicles parked on the curb to doorsteps.",
-   "how": "Amazon is using a quadruped robot design with wheels that can navigate sidewalks, stairs, and weather obstacles, building on its acquisition of RIVR and supervised by safety ambassadors.",
-   "why": "The robots are designed to free up drivers for other jobs or deliveries, such as organizing packages in the vehicle for upcoming stops.",
-   "mode": "ai",
-   "topics": [
-    "Robotics",
-    "Business",
-    "Security"
-   ]
-  },
-  {
-   "title": "Nano Banana 3 brings precise creative control to your images",
-   "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-   "source": "Google DeepMind",
-   "official": true,
-   "published": "2026-12-08T14:20:38+00:00",
-   "what": "Google introduced Nano Banana 3, an image creation and editing model designed to give users precise control over visual creations.",
-   "how": "It uses spatial intelligence and native layering to recognize individual objects, split flat images into background, object, and text layers, and apply watermarks via SynthID and C2PA Content Credentials.",
-   "why": "Google DeepMind says it addresses top user feedback for granular controls, transparent backgrounds, reliable character consistency, and multi-turn edits.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Image & Video",
-    "Research"
-   ]
-  },
-  {
-   "title": "Grubhub co-founder\u2019s AI-native food ordering startup Bites raises $6 million",
-   "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-08T14:00:00+00:00",
-   "what": "Bites, an AI-native food ordering startup, raised $6 million in a seed funding round led by Google Ventures to fuel its national expansion.",
-   "how": "The platform connects diners directly with restaurants through existing websites and point-of-sale systems while remaining compatible with AI assistants like ChatGPT.",
-   "why": "The startup aims to disrupt third-party delivery marketplaces by bypassing commissions, allowing restaurants to avoid raising menu prices and providing lower costs to consumers.",
-   "mode": "ai",
-   "topics": [
-    "Business"
-   ]
-  },
-  {
-   "title": "Roblox\u2019s AI game-making tool is rolling out in the US",
-   "url": "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us",
-   "source": "The Verge",
-   "official": false,
-   "published": "2026-12-08T14:00:00+00:00",
-   "what": "Roblox is rolling out its Build feature in the US, allowing users aged nine and older with verified ages to create games using AI prompts.",
-   "how": "Players use the mobile tool to create and publish games, following initial alpha testing in New Zealand and expansion to countries like Canada, Singapore, Serbia, and Thailand.",
-   "why": "It provides a new AI-powered game-making tool that has already been used by more than 1.3 million players to publish over 300,000 games.",
-   "mode": "ai",
-   "topics": []
-  },
-  {
-   "title": "The Verge\u2019s 2026 in review",
-   "url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
-   "source": "The Verge",
-   "official": false,
-   "published": "2026-12-08T13:35:49+00:00",
-   "what": "Not stated in the source.",
-   "how": "Not stated in the source.",
-   "why": "Not stated in the source.",
-   "mode": "ai",
-   "topics": []
-  },
-  {
-   "title": "New York Times sues SpaceX over Grok copyright infringement",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
-   "source": "The Verge",
-   "official": false,
-   "published": "2026-12-08T11:35:34+00:00",
-   "what": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, alleging the company unlawfully used its news articles to train and run its AI chatbot Grok.",
-   "how": "Not stated in the source.",
-   "why": "The lawsuit states that Grok regurgitates or closely paraphrases Times content, which diverts web traffic, reduces subscription demand, and threatens the news publishing industry without seeking permission or compensating the Times.",
-   "mode": "ai",
-   "topics": [
-    "Regulation"
-   ]
-  },
-  {
-   "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
-   "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-08T11:00:00+00:00",
-   "what": "Inco AI has raised $45 million in a seed funding round to scale its services for optimizing AI inference workloads.",
-   "how": "The startup uses AI agents built on an open-source framework called DFlash to constantly analyze workloads and tune how models run between chips, memory, and tokens in real time.",
-   "why": "Cutting the computing power each task takes is the most impactful way to make systems run faster and cheaper, allowing performance to be pushed to the limit.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Business"
    ]
   }
  ]
