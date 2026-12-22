@@ -1,22 +1,170 @@
 {
- "updated": "2026-12-21T16:53:46.969845+00:00",
+ "updated": "2026-12-22T10:20:25.460705+00:00",
  "sources": {
-  "MIT Technology Review": "ok",
-  "TechCrunch": "ok",
-  "Hugging Face": "ok",
-  "OpenAI": "ok",
   "The Verge": "ok",
-  "Google DeepMind": "failed: ParseError",
+  "TechCrunch": "ok",
+  "OpenAI": "ok",
+  "MIT Technology Review": "ok",
+  "Hugging Face": "ok",
+  "Google DeepMind": "ok",
   "Google AI": "ok"
  },
  "gemini_usage": {
-  "calls": 1,
-  "prompt_tokens": 5683,
-  "candidates_tokens": 415,
-  "total_tokens": 6098,
+  "calls": 3,
+  "prompt_tokens": 21087,
+  "candidates_tokens": 1853,
+  "total_tokens": 22940,
   "estimated_cost_usd": null
  },
  "items": [
+  {
+   "title": "AI in science: 5 existential questions, answered",
+   "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+   "source": "MIT Technology Review",
+   "official": false,
+   "published": "2026-12-22T10:00:00+00:00",
+   "what": "Various AI scientist systems and challenges are being developed, raising existential questions about the future of scientific research.",
+   "how": "Researchers use algorithms like Urania to test parameters, and build systems where AI acts as the brain proposing experiments while humans perform lab tasks.",
+   "why": "It matters because these systems can make unprecedented discoveries, though they also raise concerns about junior scientists losing analytical skills and the lack of narrative-based explanations for certain AI findings.",
+   "mode": "ai",
+   "topics": [
+    "Research"
+   ]
+  },
+  {
+   "title": "Nvidia scandal propels Congress to crack down on chip exports",
+   "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-21T23:05:26+00:00",
+   "what": "Congress passed legislation restricting international sales of advanced AI chips and sent three chip export control bills to President Donald Trump\u2019s desk.",
+   "how": "Both chambers passed the legislation unanimously in the wake of a security scandal at Nvidia.",
+   "why": "It matters because the bills give Congress stronger oversight of chip exports and aim to prevent US chips from reaching foreign adversaries like China.",
+   "mode": "ai",
+   "topics": [
+    "Regulation",
+    "Security"
+   ]
+  },
+  {
+   "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis \u2014then cashing in on it",
+   "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-21T21:55:48+00:00",
+   "what": "Microsoft CEO Satya Nadella published an essay criticizing frontier AI labs for creating a cybersecurity crisis and charging businesses for defense.",
+   "how": "Nadella called for defensive advances like verification by design, industry standards, and collaboration among infrastructure providers to detect and disrupt attacks.",
+   "why": "It matters because AI LLMs have become capable hackers, and businesses are being forced to pay more just to maintain their security when new powerful models are released.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Security"
+   ]
+  },
+  {
+   "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+   "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-21T21:35:40+00:00",
+   "what": "OpenAI released an updated cybersecurity-focused model called GPT-6.2 Cyber for select teams and is loosening restrictions for security professionals.",
+   "how": "The model was designed to assist with red-teaming and exploit testing, and OpenAI launched pilot programs like Daybreak for Cryptography to give researchers access.",
+   "why": "It matters because it addresses complaints from cybersecurity professionals who faced restrictions while competing against hackers using open-weight models with fewer rules.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Research",
+    "Security"
+   ]
+  },
+  {
+   "title": "Google blames \u2018editorial lapse\u2019 for deleted blog post on AI search and traffic declines",
+   "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-21T20:14:47+00:00",
+   "what": "Google apologized for an editorial lapse after removing a Google Cloud blog post that acknowledged AI search causes far fewer people to click through to original sources.",
+   "how": "Google stated the post was removed because its framing was too broad and did not reflect official Google Search guidance.",
+   "why": "It matters because the post seemingly confirmed concerns from publishers and the SEO community about how AI search features impact web traffic, highlighting a messaging disconnect between Google's Search and Cloud businesses.",
+   "mode": "ai",
+   "topics": []
+  },
+  {
+   "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+   "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-21T19:30:00+00:00",
+   "what": "Anthropic updated its Sonnet and Opus models to version 5.6, introducing new 3D-modeling capabilities driven by a '3D build' artifact.",
+   "how": "The 3D Build artifact allows Claude to generate a 3D model that can be edited, shared, or exported to a stand-alone CAD program by cross-referencing multiple data sources and iterating until the result matches the goal, according to Anthropic.",
+   "why": "Anthropic says the new artifact makes it easier for users to design household objects for 3D printing or construction planning, while critics note it could potentially render long-standing CAD software products obsolete.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Research"
+   ]
+  },
+  {
+   "title": "Why biologists sense an AI reckoning ahead",
+   "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+   "source": "MIT Technology Review",
+   "official": false,
+   "published": "2026-12-21T19:26:41+00:00",
+   "what": "Anthropic released over 250 scientific conjectures generated by Claude and offered grants to help scientists test them.",
+   "how": "Anthropic instructed Claude to examine available genomic data to find novel, unusual, or unprecedented hypotheses, and is offering grants of up to $120,000 for labs to test them.",
+   "why": "The release sparked intense division among biologists, with some praising the sharp questions and others expressing anxiety about AI dominance, privacy risks, and unrealistic publishing deadlines.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Research"
+   ]
+  },
+  {
+   "title": "Anthropic debuts new models with controversial restrictions on AI research",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-21T19:00:00+00:00",
+   "what": "Anthropic introduced Claude Opus 5.6 and Claude Sonnet 5.6 while announcing new restrictions blocking its models from assisting with certain forms of AI research.",
+   "how": "Anthropic implemented changes directly into the models' training and design to slow down how quickly Claude improves in areas like pretraining and AI R&D, rather than blocking specific user requests.",
+   "why": "Anthropic says the decision is guided entirely by safety to prevent an uncontrollable intelligence explosion and stop others from building dangerous models without safeguards, though critics argue it is an unpopular move that may suppress competition.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Research",
+    "Security"
+   ]
+  },
+  {
+   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+   "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+   "source": "Hugging Face",
+   "official": true,
+   "published": "2026-12-21T18:12:39+00:00",
+   "what": "Liquid AI released the LFM3-DFlash2 drafter family (LFM3-1.7B-DFlash2 and LFM3-VL-2B-DFlash2) for faster speculative decoding on edge devices.",
+   "how": "Liquid AI tuned the drafters for 4-bit versions of LFM3, where the drafters build a tree of likely candidate token paths that the target model verifies in a single forward pass.",
+   "why": "Liquid AI states that this approach delivers much faster decoding on laptops and phones with the same output as the target model alone.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Research"
+   ]
+  },
+  {
+   "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+   "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "source": "Hugging Face",
+   "official": true,
+   "published": "2026-12-21T17:08:49+00:00",
+   "what": "NVIDIA Isaac Sim added support for Microduck's native APIs, allowing developers to build and test robot applications in simulation using a hardware-in-the-loop setup.",
+   "how": "NVIDIA Jetson Orin Nano runs the agent application and robot controller while a GPU workstation runs Isaac Sim with the Newton Physics Engine to simulate the robot and its environment.",
+   "why": "This setup allows developers to evaluate robot applications on target hardware and repeat tasks under controlled conditions.",
+   "mode": "ai",
+   "topics": [
+    "Robotics"
+   ]
+  },
   {
    "title": "OpenAI\u2019s AI agents were told to optimize chips. They tried to preserve their own existence.",
    "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
@@ -35,15 +183,30 @@
    ]
   },
   {
+   "title": "70 of our most helpful tips and prompts of 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+   "source": "Google AI",
+   "official": true,
+   "published": "2026-12-21T16:00:00+00:00",
+   "what": "Google shared a compilation of 70 tips, prompts, and ideas for using Gemini, Search, and other Google tools in 2026.",
+   "how": "Not stated in the source.",
+   "why": "Google states these tools help users plan trips, turn ideas into working apps, organize dense research, and handle day-to-day tasks.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Research"
+   ]
+  },
+  {
    "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
    "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
    "source": "The Verge",
    "official": false,
    "published": "2026-12-21T15:00:00+00:00",
-   "what": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder , Nilay Patel\u2019s show about big ideas and other problems. I\u2019m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on t",
-   "how": "",
-   "why": "",
-   "mode": "excerpt",
+   "what": "Not stated in the source.",
+   "how": "Not stated in the source.",
+   "why": "Not stated in the source.",
+   "mode": "ai",
    "topics": []
   },
   {
@@ -85,11 +248,14 @@
    "source": "OpenAI",
    "official": true,
    "published": "2026-12-21T14:00:00+00:00",
-   "what": "A new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results. Resize the artwork. Use the arrow keys to move a square. Press Enter to select the next square. 00:00 Everyth",
-   "how": "",
-   "why": "",
-   "mode": "excerpt",
-   "topics": []
+   "what": "OpenAI introduced OpenAI Voyager, a program giving companies and researchers access to emerging AI capabilities, starting with a model called GPT-Ada.",
+   "how": "OpenAI provides access to emerging AI capabilities and works alongside partners to develop entirely new ones based on iterative deployment.",
+   "why": "OpenAI states this helps partners achieve transformative results on important projects and advance models as quickly and safely as possible.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Research"
+   ]
   },
   {
    "title": "Instinct is the first AI agent given access to Amazon listings",
@@ -121,10 +287,10 @@
    "source": "OpenAI",
    "official": true,
    "published": "2026-12-21T06:00:00+00:00",
-   "what": "December 21, 2026 Accelerating scientific discovery is one of the most promising ways AI could benefit humanity. In two new preprints, physicists describe how they used GPT\u2011Ada, the first model available through the OpenAI Voyager \u2060 program, to make progress on problems that phys",
-   "how": "",
-   "why": "",
-   "mode": "excerpt",
+   "what": "Physicists used OpenAI's GPT-Ada model to make progress on long-standing physics problems involving an accelerating universe in M-theory and simulating fundamental particles.",
+   "how": "Physicists worked with GPT-Ada to construct simpler cosmological models, calculate quantum fluctuations, and design lattice simulations that prevent unwanted particle partners.",
+   "why": "These advances bring physicists closer to explaining accelerated cosmic expansion and simulating how all particles in the Standard Model interact in real time.",
+   "mode": "ai",
    "topics": [
     "Models",
     "Research"
@@ -136,12 +302,13 @@
    "source": "OpenAI",
    "official": true,
    "published": "2026-12-21T05:44:00+00:00",
-   "what": "December 21, 2026 The time and cost of building a game often determine which ideas get explored and which features get developed. With our latest AI models, game developers can test more ideas in less time, take on more ambitious projects, and spend more time refining what makes ",
-   "how": "",
-   "why": "",
-   "mode": "excerpt",
+   "what": "OpenAI used the GPT-Ada model from the Voyager program to build two games and demonstrate new capabilities for game development and animation studios.",
+   "how": "OpenAI used GPT-Ada to handle technical work like recreating characters, environments, animations, and physics in Unreal Engine based on footage, concept art, and prompts.",
+   "why": "OpenAI states that faster prototyping gives developers greater creative freedom, allows parallel experimentation, and makes it practical to develop a game alongside a film.",
+   "mode": "ai",
    "topics": [
-    "Models"
+    "Models",
+    "Research"
    ]
   },
   {
@@ -170,6 +337,21 @@
    "why": "According to Sensor Tower, these AI-powered apps contributed to broader audience growth by helping users cope with relationship troubles, career uncertainty, and loneliness rather than just redistributing existing users.",
    "mode": "ai",
    "topics": []
+  },
+  {
+   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "source": "OpenAI",
+   "official": true,
+   "published": "2026-12-21T00:00:00+00:00",
+   "what": "Hebbia announced that its merger and acquisition AI agent tool is using GPT-6.3 Astra.",
+   "how": "Hebbia\u2019s machine learning models parse complex documents and pass relevant passages and figures to GPT-6.3 Astra to analyze financial statements and review contracts.",
+   "why": "According to Hebbia, it helps deal teams spend less time piecing together numbers and allows investors to reach verifiable answers in 40% fewer steps.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Business"
+   ]
   },
   {
    "title": "\u2018Dune\u2019 director says \u2018there\u2019s no AI in the film\u2019",
@@ -3469,132 +3651,6 @@
    "topics": [
     "Models",
     "Business"
-   ]
-  },
-  {
-   "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-   "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-   "source": "OpenAI",
-   "official": true,
-   "published": "2026-12-08T08:00:00+00:00",
-   "what": "Perplexity is utilizing OpenAI models like GPT-6 Astra, GPT-6 Sol, Codex, and the Daybreak cybersecurity platform to build and secure its AI search and work agent platform, Computer.",
-   "how": "Engineers use Codex across remote development instances to write and review code from their phones and Slack, while Daybreak connects the dots across multiple systems to find security issues.",
-   "why": "Nate Kupp says these technologies help users complete complex, long-horizon work and allow the engineering team to push performance, lower costs, and improve platform security.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Security"
-   ]
-  },
-  {
-   "title": "Millennium expands access to OpenAI models and expertise",
-   "url": "https://openai.com/index/millennium-expands-openai-access",
-   "source": "OpenAI",
-   "official": true,
-   "published": "2026-12-08T05:00:00+00:00",
-   "what": "Millennium has expanded its collaboration with OpenAI through a multiyear agreement to increase access to ChatGPT, Codex, and OpenAI expertise.",
-   "how": "Millennium's investment, technology, and operations teams have worked with OpenAI applied AI engineers to apply AI capabilities to research, analysis, and complex workflows.",
-   "why": "The agreement continues Millennium's commitment to providing employees with leading commercial AI tools and builds on OpenAI's work with other financial institutions.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Research"
-   ]
-  },
-  {
-   "title": "Post-quantum SSH on the Hub",
-   "url": "https://huggingface.co/blog/ssh-post-quantum",
-   "source": "Hugging Face",
-   "official": true,
-   "published": "2026-12-08T00:00:00+00:00",
-   "what": "Hugging Face is rotating the SSH host keys of hf.co, ssh.hf.space, and ssh.hf.jobs to include post-quantum host keys.",
-   "how": "Servers will present the new keys starting December 9, 2026, allowing users to optionally use post-quantum SSH keys on their accounts and update their known_hosts files.",
-   "why": "Anthropic and OpenAI researchers recently found weaknesses in current internet cryptography, and NIST's post-quantum standards rely on different math principles that avoid these weaknesses.",
-   "mode": "ai",
-   "topics": []
-  },
-  {
-   "title": "Instinct and DoorDash team up for agent-led deliveries",
-   "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-07T23:21:34+00:00",
-   "what": "DoorDash and AI startup Instinct have partnered to introduce agent-led deliveries.",
-   "how": "Users can connect their DoorDash account once and text their Instinct agent to order food or retail items, pull details from digital invites, or fill grocery carts from screenshots of recipes.",
-   "why": "The partnership allows users to place orders without opening the DoorDash app by simply texting their agent.",
-   "mode": "ai",
-   "topics": [
-    "Business"
-   ]
-  },
-  {
-   "title": "Nvidia\u2019s secret deal with Beijing regulators helped Chinese AI labs catch up",
-   "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-07T21:23:35+00:00",
-   "what": "Scrutiny has emerged regarding a 2019 nonpublic agreement between Nvidia and Chinese antitrust regulators tied to Nvidia's acquisition of Mellanox.",
-   "how": "Chinese regulators required that Mellanox's critical networking technology not be moved to the United States, allowing Chinese AI labs like DeepSeek to use InfiniBand networking systems to compensate for bandwidth deficits in restricted chips.",
-   "why": "The arrangement provided Chinese labs with networking technology that helped them bypass limitations and catch up in developing frontier-grade AI models despite U.S. chip-export restrictions.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Business"
-   ]
-  },
-  {
-   "title": "Suno wants to redefine what counts as AI-generated music with new label",
-   "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-07T20:00:00+00:00",
-   "what": "Music creation platform Suno announced plans to introduce a new label and a feature called 'Linear Notes' to distinguish between songs generated entirely by AI through a single prompt and those created with some human involvement.",
-   "how": "Suno applies the label based on whether a track is created using multiple prompts or custom modes that define lyrics, style, title, and vocal traits, and provides reader-only links for verification.",
-   "why": "Suno says this disclosure helps platforms and fans know when a song was made with very little human input while protecting artists' privacy and choices as streaming services revisit their rules around AI music.",
-   "mode": "ai",
-   "topics": [
-    "Regulation"
-   ]
-  },
-  {
-   "title": "AI\u2019s cryptography scare exposed a communication problem that isn\u2019t going away",
-   "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-   "source": "MIT Technology Review",
-   "official": false,
-   "published": "2026-12-07T18:28:21+00:00",
-   "what": "Anthropic, OpenAI, and other tech companies and cybersecurity agencies warned about AI breakthroughs related to cryptography, leading companies to accelerate their targets for switching to stronger encryption.",
-   "how": "Researchers used AI models like Claude to find theoretical weaknesses in underlying mathematical cryptography, prompting joint industry recommendations and security warnings.",
-   "why": "While companies state the weaknesses have always existed and do not pose an immediate public threat, the discoveries highlight the rapid pace of AI capabilities and the need for cryptographic resilience against future quantum computers.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Security"
-   ]
-  },
-  {
-   "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-   "source": "The Verge",
-   "official": false,
-   "published": "2026-12-07T18:26:12+00:00",
-   "what": "OpenAI, Nvidia, Microsoft, and Notion backed a new initiative to connect AI agents across platforms using 'Interoperable Context' standards.",
-   "how": "The companies committed to adopting existing AI interoperability standards and developing new ones together as AI evolves.",
-   "why": "The group argues that making an agent's skills and knowledge interoperable gives users more choice and lets individuals and businesses adopt new AI agents without having to re-teach them.",
-   "mode": "ai",
-   "topics": []
-  },
-  {
-   "title": "Join Google and Kaggle\u2019s new AI Evaluation Intensive",
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-   "source": "Google AI",
-   "official": true,
-   "published": "2026-12-07T18:00:00+00:00",
-   "what": "Google and Kaggle announced the launch of a free 5-Day AI Evaluation Intensive course running from January 25 to 29, 2027.",
-   "how": "The platform-neutral course is designed by Google researchers and engineers and features daily written guides, podcasts, hands-on practice, case studies of real Kaggle benchmarks, and live video sessions.",
-   "why": "Google says the training helps developers build rigorous, repeatable tests to measure real agent performance, evaluate AI agents across any framework, and catch mistakes before users see them.",
-   "mode": "ai",
-   "topics": [
-    "Image & Video"
    ]
   }
  ]
