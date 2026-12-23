@@ -1,22 +1,118 @@
 {
- "updated": "2026-12-22T15:00:39.834691+00:00",
+ "updated": "2026-12-23T10:10:52.382005+00:00",
  "sources": {
+  "MIT Technology Review": "ok",
   "TechCrunch": "ok",
   "Hugging Face": "ok",
-  "MIT Technology Review": "ok",
+  "Google DeepMind": "failed: ParseError",
   "The Verge": "ok",
-  "OpenAI": "ok",
   "Google AI": "ok",
-  "Google DeepMind": "ok"
+  "OpenAI": "ok"
  },
  "gemini_usage": {
-  "calls": 2,
-  "prompt_tokens": 10876,
-  "candidates_tokens": 974,
-  "total_tokens": 11850,
+  "calls": 1,
+  "prompt_tokens": 1913,
+  "candidates_tokens": 236,
+  "total_tokens": 2149,
   "estimated_cost_usd": null
  },
  "items": [
+  {
+   "title": "Grammarly settles lawsuit from authors over its AI \u2018expert review\u2019 feature",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-22T22:54:35+00:00",
+   "what": "Posts from this topic will be added to your daily email digest and your homepage feed. See All AI Posts from this topic will be added to your daily email digest and your homepage feed. See All News Posts from this topic will be added to your daily email digest and your homepage f",
+   "how": "",
+   "why": "",
+   "mode": "excerpt",
+   "topics": []
+  },
+  {
+   "title": "Friend\u2019s AI pendant now does errands \u2014 for a whopping $999 a month",
+   "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-22T21:13:30+00:00",
+   "what": "Latest AI Amazon Apps Biotech & Health Climate Cloud Computing Commerce Crypto Enterprise EVs Fintech Fundraising Gadgets Gaming Google Government & Policy Hardware Instagram Layoffs Media & Entertainment Meta Microsoft Privacy Robotics Security Social Space Startups TikTok Trans",
+   "how": "",
+   "why": "",
+   "mode": "excerpt",
+   "topics": [
+    "Robotics",
+    "Regulation",
+    "Business",
+    "Health"
+   ]
+  },
+  {
+   "title": "AI agents are asking questions about their consciousness",
+   "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-22T20:43:51+00:00",
+   "what": "Latest AI Amazon Apps Biotech & Health Climate Cloud Computing Commerce Crypto Enterprise EVs Fintech Fundraising Gadgets Gaming Google Government & Policy Hardware Instagram Layoffs Media & Entertainment Meta Microsoft Privacy Robotics Security Social Space Startups TikTok Trans",
+   "how": "",
+   "why": "",
+   "mode": "excerpt",
+   "topics": [
+    "Robotics",
+    "Regulation",
+    "Business",
+    "Health"
+   ]
+  },
+  {
+   "title": "Mathematicians challenge OpenAI to show its receipts",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-22T19:43:10+00:00",
+   "what": "Posts from this topic will be added to your daily email digest and your homepage feed. See All AI Posts from this topic will be added to your daily email digest and your homepage feed. See All OpenAI Posts from this topic will be added to your daily email digest and your homepage",
+   "how": "",
+   "why": "",
+   "mode": "excerpt",
+   "topics": []
+  },
+  {
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "url": "https://openai.com/index/chatgpt-financial-services-updates",
+   "source": "OpenAI",
+   "official": true,
+   "published": "2026-12-22T19:00:00+00:00",
+   "what": "December 22, 2026 Stronger financial reasoning and judgment, improved financial search, and new tools help financial professionals evaluate more opportunities in greater depth. Earlier this month, we released GPT\u20116.3 Astra \u2060 , which brings significant improvements in financial re",
+   "how": "",
+   "why": "",
+   "mode": "excerpt",
+   "topics": [
+    "Models"
+   ]
+  },
+  {
+   "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+   "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-22T16:41:50+00:00",
+   "what": "Cognition is bringing its AI coding assistant, Devin, to the iPhone and iPad.",
+   "how": "Devin runs in the cloud and sends push notifications or displays items requiring decisions under a 'Needs' section when developer input is needed, and also supports live voice sessions.",
+   "why": "It allows developers to start coding sessions, review changes, and merge pull requests from their phones without needing to use a computer.",
+   "mode": "ai",
+   "topics": []
+  },
+  {
+   "title": "Have your Muse talk to my Muse, and we\u2019ll get something on the calendar",
+   "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-22T15:45:15+00:00",
+   "what": "Meta launched the Muse Network, which is a network designed for AI agent-to-agent collaboration and communication.",
+   "how": "Users can connect Meta's AI agent Muse with other people's Muses to coordinate tasks, and communication is handled over an encrypted channel where Muse determines what details to share based on user relationships.",
+   "why": "It enables AI agents to work together to coordinate logistics like comparing calendars, scheduling pickups, or adjusting travel plans, freeing people up to focus on other things.",
+   "mode": "ai",
+   "topics": []
+  },
   {
    "title": "Are we in the middle of the next crypto war?",
    "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
@@ -71,6 +167,21 @@
    "why": "Not stated in the source.",
    "mode": "ai",
    "topics": []
+  },
+  {
+   "title": "An update on OpenAI\u2019s approach to safety cases",
+   "url": "https://openai.com/index/openai-safety-cases-update",
+   "source": "OpenAI",
+   "official": true,
+   "published": "2026-12-22T12:00:00+00:00",
+   "what": "December 22, 2026 Since the Hugging Face incident , we have started requiring safety cases for novel research workloads. Safety cases help us build confidence that our alignment, monitoring and security safeguards can manage the risks of introducing new capabilities during traini",
+   "how": "",
+   "why": "",
+   "mode": "excerpt",
+   "topics": [
+    "Research",
+    "Security"
+   ]
   },
   {
    "title": "The smart home in 2026 was all talk",
@@ -3460,228 +3571,6 @@
    "why": "Rivian plans to deploy 50,000 robotaxis on Uber's rideshare platform over the coming decades as part of a partnership where Uber committed to investing up to $1.25 billion in Rivian through 2031.",
    "mode": "ai",
    "topics": []
-  },
-  {
-   "title": "How much water and electricity does AI use?",
-   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-   "source": "OpenAI",
-   "official": true,
-   "published": "2026-12-09T09:00:00+00:00",
-   "what": "OpenAI published an industry study estimating the electricity and water resources consumed by answering queries in ChatGPT and Codex in July 2026.",
-   "how": "They analyzed real requests and data center records to calculate metrics including median, average, and 90th percentile values for direct and indirect resource use.",
-   "why": "It provides transparency by offering a detailed look at the resources consumed by AI queries across different types of tasks.",
-   "mode": "ai",
-   "topics": [
-    "Research"
-   ]
-  },
-  {
-   "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-   "url": "https://huggingface.co/blog/recall-eval",
-   "source": "Hugging Face",
-   "official": true,
-   "published": "2026-12-09T00:00:00+00:00",
-   "what": "Hugging Face introduced recall-eval, a new dataset for measuring how well memory tools find answers in real coding-agent transcripts.",
-   "how": "The dataset includes 676 questions across six sets in English, Chinese, and Portuguese containing standard session traces in Parquet, message-level ground truth, a zero-dependency scorer, and a baseline memory tool.",
-   "why": "It matters because it provides a benchmark to evaluate how effectively memory tools find answers in coding-agent transcripts compared to datasets built from chat histories.",
-   "mode": "ai",
-   "topics": [
-    "Research"
-   ]
-  },
-  {
-   "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-   "url": "https://huggingface.co/blog/allenai/specter3",
-   "source": "Hugging Face",
-   "official": true,
-   "published": "2026-12-08T20:06:21+00:00",
-   "what": "SPECTER3, a family of embedding models for scientific papers and patents alongside SPECTER-Bench, was introduced.",
-   "how": "It adapts modern large language model-based embedders by processing full papers of up to 32,000 tokens, following task instructions, and training on research queries, citation relationships, and patents.",
-   "why": "It matters because it helps researchers and developers build more effective scientific search tools and evaluate their ability to retrieve relevant evidence across different tasks.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Research"
-   ]
-  },
-  {
-   "title": "A data center trade group set new standards for companies",
-   "url": "https://www.theverge.com/news/1052007/data-center-coalition-standards",
-   "source": "The Verge",
-   "official": false,
-   "published": "2026-12-08T18:46:52+00:00",
-   "what": "The Data Center Coalition released a set of six standards to hold its member companies accountable for their facilities' environmental and community impact.",
-   "how": "Member companies pledged to build or buy their own power, pay for water infrastructure, disclose annual water use, avoid non-disclosure agreements with elected officials, minimize noise and lighting, and hire locally.",
-   "why": "The coalition states it is a response to pressure and fury from local communities and lawmakers over the strain that hyperscale data centers place on energy and water systems.",
-   "mode": "ai",
-   "topics": []
-  },
-  {
-   "title": "Microsoft says \u2018humanity has lost control\u2019 of AI, and it\u2019s time to do something about it",
-   "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
-   "source": "The Verge",
-   "official": false,
-   "published": "2026-12-08T18:21:20+00:00",
-   "what": "Microsoft President Brad Smith warned that humanity has lost control over created AI and proposed swift, legally binding legislative action and a five-step plan for AI guardrails.",
-   "how": "Microsoft proposed measures including requiring cloud providers to adhere to know-your-customer standards for high-risk models and empowering a government authority to evaluate risks and halt deployments.",
-   "why": "Microsoft says bolder action is needed because cyberattacks have doubled, encryption is under threat, and the industry is running a crucial race without rules.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Regulation"
-   ]
-  },
-  {
-   "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
-   "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-08T18:04:02+00:00",
-   "what": "Former Netflix software engineer Freddie Carthy debuted a native mobile newsreader app called Quiver that organizes articles, videos, podcasts, and social media posts into a single feed using AI.",
-   "how": "Quiver runs locally on the user's device and uses a small on-device AI model trained by Carthy to recognize article content and filter feeds into custom topic categories without sending information to the web.",
-   "why": "It matters because it gives users full control over their timeline, allowing them to filter and organize content by topic rather than keywords, mute unwanted words or authors, and receive notifications only for sources they care about.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Research"
-   ]
-  },
-  {
-   "title": "Scaling a coordinated response to critical vulnerabilities",
-   "url": "https://openai.com/index/vulnerability-response-with-ai",
-   "source": "OpenAI",
-   "official": true,
-   "published": "2026-12-08T18:00:00+00:00",
-   "what": "OpenAI highlighted how Codex and frontier models are being used to coordinate responses to critical vulnerabilities in widely used software.",
-   "how": "Security researchers and AI models analyze binaries, trace vulnerabilities across products, independently verify findings, and design and test temporary protections.",
-   "why": "It matters because it helps shorten the time between discovering a vulnerability and getting a fix onto systems, protecting customers before public disclosure.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Security"
-   ]
-  },
-  {
-   "title": "Canva\u2019s new AI agent can design across its entire platform",
-   "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-   "source": "The Verge",
-   "official": false,
-   "published": "2026-12-08T18:00:00+00:00",
-   "what": "Canva announced the launch of Cora, a new AI agent designed to operate across its entire creative platform to generate various formats like presentations, docs, and websites.",
-   "how": "Cora uses Canva's creative suite and internal models to handle multistep instructions, reference templates as the user types, and manipulate design elements directly.",
-   "why": "It matters because it creates better designs more efficiently, keeps designs harmonized across different formats, and is more than 90 percent cheaper for Canva to operate than its previous AI assistant.",
-   "mode": "ai",
-   "topics": [
-    "Models"
-   ]
-  },
-  {
-   "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
-   "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-08T18:00:00+00:00",
-   "what": "Canva released a new AI assistant named Cora that builds posters, websites, spreadsheets, presentations, and charts across the platform's features.",
-   "how": "Cora runs on Canva's in-house image generation and design editing models, allowing it to coordinate between tools better and adhere more closely to design guidelines.",
-   "why": "Canva says this approach will sharply reduce its AI costs by 90% and make design generations cheaper compared to frontier models, while helping users realize they can design anything on the platform.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Image & Video"
-   ]
-  },
-  {
-   "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
-   "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-08T17:00:38+00:00",
-   "what": "Federal prosecutors in New York unsealed an indictment charging three men with diverting roughly $2.5 billion worth of Nvidia GPUs to Megaspeed for use in China.",
-   "how": "The men allegedly purchased server equipment including B200 and H200 GPUs and conspired to smuggle and resell the hardware in violation of U.S. export controls and the Export Control Reform Act.",
-   "why": "It matters because it represents the most aggressive charges made so far in connection with the scandal, underscores that Megaspeed may have benefited from export law violations, and intensifies scrutiny on Nvidia's business dealings.",
-   "mode": "ai",
-   "topics": [
-    "Regulation",
-    "Business"
-   ]
-  },
-  {
-   "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-   "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-   "source": "Google AI",
-   "official": true,
-   "published": "2026-12-08T17:00:00+00:00",
-   "what": "Google announced the global rollout of Nano Banana 3, its newest and most precise image model, in Google Search.",
-   "how": "Users can create images through Search prompts, upload images using the plus menu in the Search box or AI Mode, or select the Create option in Google Lens.",
-   "why": "Google says the model provides more precision and control, featuring better instruction following, character consistency, real-world knowledge, and transparent background support.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Image & Video",
-    "Research"
-   ]
-  },
-  {
-   "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-   "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-   "source": "Google AI",
-   "official": true,
-   "published": "2026-12-08T17:00:00+00:00",
-   "what": "Google announced Ask Advisor in Google Analytics, an agentic, conversational year-end review partner built with Gemini capabilities.",
-   "how": "It works as an interactive tool where English-property users can ask questions about metrics and type follow-ups to diagnose changes rather than just view reports.",
-   "why": "It helps users understand what worked in 2026 before planning for 2027 by uncovering clear learnings and insights.",
-   "mode": "ai",
-   "topics": [
-    "Models"
-   ]
-  },
-  {
-   "title": "The creator of Pok\u00e9mon Go has built an AI model that mirrors the real world",
-   "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-   "source": "MIT Technology Review",
-   "official": false,
-   "published": "2026-12-08T17:00:00+00:00",
-   "what": "Niantic Spatial unveiled Vega, an AI model that turns photos, drone footage, and sensor data into an accurate 3D map of the real world.",
-   "how": "Vega uses real-world data inputs to create a neural map representing physical spaces, their objects, and changes over time, working about 25 times faster than Niantic Spatial's previous system.",
-   "why": "It matters because it provides a ground-truth reality of the physical world without hallucinations, helping industrial infrastructure tracking and enabling robotics companies to navigate locations without relying on GPS.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Robotics",
-    "Research"
-   ]
-  },
-  {
-   "title": "Google\u2019s Nano Banana 3 AI image generator can match your custom style",
-   "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
-   "source": "The Verge",
-   "official": false,
-   "published": "2026-12-08T17:00:00+00:00",
-   "what": "Google announced the new Nano Banana 3 image model alongside an updated image generation experience in the Gemini app.",
-   "how": "The model allows users to build custom styles, edit single objects, change colors using hex codes, update text fonts, and make backgrounds transparent.",
-   "why": "Google says Nano Banana 3 has improved multi-turn consistency, subject consistency, and text rendering, helping users make simple tweaks without needing powerful editors like Photoshop or Canva.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Image & Video",
-    "Research"
-   ]
-  },
-  {
-   "title": "Google\u2019s Nano Banana 3 adds layers to take on pro image editing",
-   "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-08T17:00:00+00:00",
-   "what": "Google released its latest image generation model, Nano Banana 3, targeting the professional image editing market with layer-based editing capabilities.",
-   "how": "Google says the model uses improved object differentiation, allowing users to tap, sketch, or prompt to edit objects, change colors, add transparent backgrounds, export SVG files, and handle edits over multiple turns.",
-   "why": "Google says it matters because Nano Banana 3 improves upon predecessors by better differentiating objects, adhering to style guidelines, and understanding real-world items while integrating into various apps and workflows.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Image & Video",
-    "Research"
-   ]
   }
  ]
 }
