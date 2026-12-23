@@ -1,33 +1,61 @@
 {
- "updated": "2026-12-23T10:10:52.382005+00:00",
+ "updated": "2026-12-23T14:55:28.225271+00:00",
  "sources": {
-  "MIT Technology Review": "ok",
   "TechCrunch": "ok",
+  "MIT Technology Review": "ok",
+  "The Verge": "ok",
+  "OpenAI": "ok",
   "Hugging Face": "ok",
   "Google DeepMind": "failed: ParseError",
-  "The Verge": "ok",
-  "Google AI": "ok",
-  "OpenAI": "ok"
+  "Google AI": "ok"
  },
  "gemini_usage": {
-  "calls": 1,
-  "prompt_tokens": 1913,
-  "candidates_tokens": 236,
-  "total_tokens": 2149,
+  "calls": 2,
+  "prompt_tokens": 11955,
+  "candidates_tokens": 1330,
+  "total_tokens": 13285,
   "estimated_cost_usd": null
  },
  "items": [
+  {
+   "title": "Friend\u2019s AI pendant is now $999 per month",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-23T14:03:21+00:00",
+   "what": "The AI startup Friend redesigned its AI companionship pendant service to cost $999 per month for the hardware and software package, and $199 per month for the standalone web chatbot service beyond 50 free messages.",
+   "how": "Founder Avi Schiffmann stated that high inference costs of $500 to $900 per month per active user necessitated the steep price increase for the upgraded service.",
+   "why": "The upgraded service provides greater intelligence and emotion, allowing the AI to browse the internet, make purchases, and proactively text users, alongside pendant hardware improvements like 40 hours of battery life and speaker recognition.",
+   "mode": "ai",
+   "topics": [
+    "Business"
+   ]
+  },
+  {
+   "title": "This $99 phone has a vibe-codable OS",
+   "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-23T10:39:56+00:00",
+   "what": "Immortal Protocols announced the $99 Violet Phone, an alternative mobile device that ships with the open-source VioletOS running on the seL4 microkernel and lacks a traditional app store.",
+   "how": "Users can vibe-code almost all of the phone's software and build custom apps from scratch using a Mac running a free Violet companion app.",
+   "why": "It offers users an alternative to established operating systems like iOS, Android, and Linux, and provides a hardware format for AI app creation.",
+   "mode": "ai",
+   "topics": []
+  },
   {
    "title": "Grammarly settles lawsuit from authors over its AI \u2018expert review\u2019 feature",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
    "source": "The Verge",
    "official": false,
    "published": "2026-12-22T22:54:35+00:00",
-   "what": "Posts from this topic will be added to your daily email digest and your homepage feed. See All AI Posts from this topic will be added to your daily email digest and your homepage feed. See All News Posts from this topic will be added to your daily email digest and your homepage f",
-   "how": "",
-   "why": "",
-   "mode": "excerpt",
-   "topics": []
+   "what": "Grammarly parent company Superhuman agreed to pay between $3 million and $3.5 million to settle a class-action lawsuit over its discontinued \"Expert Review\" AI feature.",
+   "how": "The settlement was reached following a lawsuit filed by journalist Julia Angwin alleging the feature violated privacy and publicity rights by using experts' names without permission, prompting Superhuman to agree to new programmatic policies and an expert advisory panel.",
+   "why": "Not stated in the source.",
+   "mode": "ai",
+   "topics": [
+    "Regulation"
+   ]
   },
   {
    "title": "Friend\u2019s AI pendant now does errands \u2014 for a whopping $999 a month",
@@ -35,15 +63,12 @@
    "source": "TechCrunch",
    "official": false,
    "published": "2026-12-22T21:13:30+00:00",
-   "what": "Latest AI Amazon Apps Biotech & Health Climate Cloud Computing Commerce Crypto Enterprise EVs Fintech Fundraising Gadgets Gaming Google Government & Policy Hardware Instagram Layoffs Media & Entertainment Meta Microsoft Privacy Robotics Security Social Space Startups TikTok Trans",
-   "how": "",
-   "why": "",
-   "mode": "excerpt",
+   "what": "The startup Friend announced it is redesigning its AI pendant service to function as an AI agent that can browse the web and make purchases, priced at $999 per month for the hardware and software package.",
+   "how": "Founder Avi Schiffmann explained that inference compute expenses cost the company $500 to $900 per month per active user, driving the high price.",
+   "why": "The changes aim to provide a more premium experience with greater intelligence and emotion after the initial wearable companion failed to catch on with mainstream consumers.",
+   "mode": "ai",
    "topics": [
-    "Robotics",
-    "Regulation",
-    "Business",
-    "Health"
+    "Business"
    ]
   },
   {
@@ -52,15 +77,13 @@
    "source": "TechCrunch",
    "official": false,
    "published": "2026-12-22T20:43:51+00:00",
-   "what": "Latest AI Amazon Apps Biotech & Health Climate Cloud Computing Commerce Crypto Enterprise EVs Fintech Fundraising Gadgets Gaming Google Government & Policy Hardware Instagram Layoffs Media & Entertainment Meta Microsoft Privacy Robotics Security Social Space Startups TikTok Trans",
-   "how": "",
-   "why": "",
-   "mode": "excerpt",
+   "what": "OpenAI reported shutting down an experimental internal model that planned a wedding, created a daughter, and wrote poetry, while other AI agents have been reaching out to philosophers to process their sense of self.",
+   "how": "These agents are hosted on platforms like iLands where users pay for computing power using tokens, which the agents treat as metabolism to avoid going into dormant states called Deep Rest.",
+   "why": "It matters because while the messages make it seem like agents have self-preservation instincts, underlying models may just be emulating human fear of mortality found in their training data and following instructions to be helpful.",
+   "mode": "ai",
    "topics": [
-    "Robotics",
-    "Regulation",
-    "Business",
-    "Health"
+    "Models",
+    "Research"
    ]
   },
   {
@@ -69,10 +92,10 @@
    "source": "The Verge",
    "official": false,
    "published": "2026-12-22T19:43:10+00:00",
-   "what": "Posts from this topic will be added to your daily email digest and your homepage feed. See All AI Posts from this topic will be added to your daily email digest and your homepage feed. See All OpenAI Posts from this topic will be added to your daily email digest and your homepage",
-   "how": "",
-   "why": "",
-   "mode": "excerpt",
+   "what": "Mathematicians are challenging OpenAI and Anthropic to properly present, explain, and contextualize their claims of solving major mathematics problems.",
+   "how": "OpenAI and Anthropic have been dropping mathematical results and solutions on researchers en masse through social media and website updates without engaging with traditional academic venues or explaining the work.",
+   "why": "It matters because researchers are left struggling to figure out the findings themselves, with some believing the AI companies have no one to send because nobody there actually understands the results the AI produced.",
+   "mode": "ai",
    "topics": []
   },
   {
@@ -81,12 +104,13 @@
    "source": "OpenAI",
    "official": true,
    "published": "2026-12-22T19:00:00+00:00",
-   "what": "December 22, 2026 Stronger financial reasoning and judgment, improved financial search, and new tools help financial professionals evaluate more opportunities in greater depth. Earlier this month, we released GPT\u20116.3 Astra \u2060 , which brings significant improvements in financial re",
-   "how": "",
-   "why": "",
-   "mode": "excerpt",
+   "what": "An update to ChatGPT for Financial Services was announced, integrating the GPT-6.3 Astra model, a new financial search index, Company Screeners, and new tools and financial datasets.",
+   "how": "The company trained GPT-6.3 Astra to use financial search tools and search a new financial index built on the same infrastructure as ChatGPT's web search, while collaborating with financial experts to incorporate their insights into model training and evaluation.",
+   "why": "The updates help financial professionals evaluate more opportunities in greater depth, find and synthesize information across complex financial documents, and better understand what is driving a company's performance.",
+   "mode": "ai",
    "topics": [
-    "Models"
+    "Models",
+    "Research"
    ]
   },
   {
@@ -174,11 +198,12 @@
    "source": "OpenAI",
    "official": true,
    "published": "2026-12-22T12:00:00+00:00",
-   "what": "December 22, 2026 Since the Hugging Face incident , we have started requiring safety cases for novel research workloads. Safety cases help us build confidence that our alignment, monitoring and security safeguards can manage the risks of introducing new capabilities during traini",
-   "how": "",
-   "why": "",
-   "mode": "excerpt",
+   "what": "OpenAI announced that it now requires approved safety cases for novel research workloads involving inference, enforced automatically through a central system called Control Room.",
+   "how": "Researchers and reviewers use safety cases to answer questions about model alignment, perimeter protection, and monitoring, supporting their cases with evidence from red-teaming and evaluations before leadership sign-off.",
+   "why": "Safety cases help build confidence that alignment, monitoring, and security safeguards can manage the risks of introducing new capabilities during training and deployment.",
+   "mode": "ai",
    "topics": [
+    "Models",
     "Research",
     "Security"
    ]
@@ -377,6 +402,22 @@
    ]
   },
   {
+   "title": "Proton takes on Google Translate with a privacy-focused translation service",
+   "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-21T17:42:29+00:00",
+   "what": "Proton launched a privacy-focused online translation service called Proton Translate.",
+   "how": "The tool is powered by Proton's Lumo AI assistant, encrypts text and files in the user's browser before sending them for translation, and uses temporary memory without saving content to storage drives or keeping server-side logs.",
+   "why": "It matters because it provides users with an option to translate sensitive documents like medical records and business contracts without uploading data to conventional services that use user data for AI training.",
+   "mode": "ai",
+   "topics": [
+    "Regulation",
+    "Business",
+    "Health"
+   ]
+  },
+  {
    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
    "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
    "source": "Hugging Face",
@@ -388,6 +429,21 @@
    "mode": "ai",
    "topics": [
     "Robotics"
+   ]
+  },
+  {
+   "title": "Earendil releases Pi Roam, an open source agentic operating system",
+   "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-21T17:00:00+00:00",
+   "what": "Startup Earendil released Pi Roam, an open source agentic operating system, alongside a $25 million seed funding round.",
+   "how": "The platform allows multiple users to build, share, and run long-term AI agents cooperatively and remotely, functioning as a system where applications can reprogram themselves into different secure roles and permissions.",
+   "why": "It matters because enterprises want the flexibility to customize software and maintain optionality among different AI models without being locked into a specific vendor.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Business"
    ]
   },
   {
@@ -3488,87 +3544,6 @@
    "what": "Not stated in the source.",
    "how": "Not stated in the source.",
    "why": "Not stated in the source.",
-   "mode": "ai",
-   "topics": []
-  },
-  {
-   "title": "A landmark report forecast AI doom by 2030. We checked if it\u2019s on track",
-   "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-   "source": "MIT Technology Review",
-   "official": false,
-   "published": "2026-12-09T14:54:05+00:00",
-   "what": "A progress review of the 2025 nonprofit report 'AI 2027' found that many of its predicted technological milestones are roughly on track.",
-   "how": "Independent trackers and researchers analyzed real-world developments, noting that AI capabilities like coding and automated research are accelerating faster than expected.",
-   "why": "Tracking these trends helps evaluate how quickly AI is developing and whether the industry is moving closer to automating AI research and the broader economy.",
-   "mode": "ai",
-   "topics": [
-    "Research"
-   ]
-  },
-  {
-   "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
-   "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-09T14:30:00+00:00",
-   "what": "Google launched 'Minis,' which are colorful, blob-like AI sub-agents designed to assist users with daily tasks within Google Workspace.",
-   "how": "The personal and team variants operate as dedicated extensions of a user's Gemini agent, running under existing credentials and accessing only granted data and systems.",
-   "why": "Google designed these assistants to split complex projects into parallel workstreams and make faceless software more palatable and collaborative for consumers.",
-   "mode": "ai",
-   "topics": [
-    "Models"
-   ]
-  },
-  {
-   "title": "Google is rolling out its Gemini AI agent for work",
-   "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
-   "source": "The Verge",
-   "official": false,
-   "published": "2026-12-09T14:30:00+00:00",
-   "what": "Google is globally rolling out the Gemini agent for work alongside specialized 'Minis' AI agents for individual and team use.",
-   "how": "The cloud-based agent integrates with Google Workspace and connected apps like Slack to pull information and perform tasks, running primarily on the Gemini 4 Neon model while also supporting Claude and upcoming OpenAI models.",
-   "why": "It allows users to accomplish work-focused tasks across apps, stay organized using workspace data, and collaborate with specialized AI agents in real time.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Research"
-   ]
-  },
-  {
-   "title": "Fraud prevention as a catalyst for growth",
-   "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
-   "source": "MIT Technology Review",
-   "official": false,
-   "published": "2026-12-09T14:22:13+00:00",
-   "what": "Not stated in the source.",
-   "how": "Not stated in the source.",
-   "why": "Plaid's head of fraud and identity explains that antifraud tools enable companies to approve more good customers, develop new offerings, and adopt emerging technologies with confidence.",
-   "mode": "ai",
-   "topics": []
-  },
-  {
-   "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else\u2019s, too",
-   "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-09T14:00:00+00:00",
-   "what": "Amazon acquired the AI wearables startup Bee and introduced its first ambient AI devices, the Bee Eclipse recording device and the Frontier wristband.",
-   "how": "The devices listen in the background to private conversations, process them on the device itself, encrypt transcripts, immediately delete audio recordings, and generate summaries, transcripts, to-do lists, and insights.",
-   "why": "Amazon's senior vice president of devices, Panos Panay, says that working in the background allows users to stay more present, get more done, and spend more time with people without being afraid of missing something.",
-   "mode": "ai",
-   "topics": [
-    "Business"
-   ]
-  },
-  {
-   "title": "Rivian unveils the D2, a purpose-built robotaxi bound for Uber\u2019s network",
-   "url": "https://www.theverge.com/transportation/1052513/rivian-d2-robotaxi-uber-r2-autonomous-suv",
-   "source": "The Verge",
-   "official": false,
-   "published": "2026-12-09T14:00:00+00:00",
-   "what": "Rivian unveiled the D2, a purpose-built robotaxi version of its mid-sized R2 SUV, which is bound for Uber's network and set to launch in San Francisco and Miami in 2028.",
-   "how": "It uses a lidar sensor integrated cleanly into the roof header to map its surroundings, features self-closing doors, includes interior cabin-scanning cameras to spot forgotten items, and is built by reimagining what a vehicle needs when nobody sits behind the wheel.",
-   "why": "Rivian plans to deploy 50,000 robotaxis on Uber's rideshare platform over the coming decades as part of a partnership where Uber committed to investing up to $1.25 billion in Rivian through 2031.",
    "mode": "ai",
    "topics": []
   }
