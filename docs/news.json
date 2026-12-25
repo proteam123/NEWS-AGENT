@@ -1,22 +1,80 @@
 {
- "updated": "2026-12-24T14:52:46.182826+00:00",
+ "updated": "2026-12-25T10:39:53.639069+00:00",
  "sources": {
-  "The Verge": "ok",
   "TechCrunch": "ok",
-  "MIT Technology Review": "ok",
-  "Hugging Face": "ok",
   "OpenAI": "ok",
+  "Hugging Face": "ok",
+  "The Verge": "ok",
+  "MIT Technology Review": "ok",
   "Google AI": "ok",
-  "Google DeepMind": "failed: ParseError"
+  "Google DeepMind": "ok"
  },
  "gemini_usage": {
-  "calls": 2,
-  "prompt_tokens": 6271,
-  "candidates_tokens": 968,
-  "total_tokens": 7239,
+  "calls": 1,
+  "prompt_tokens": 5479,
+  "candidates_tokens": 551,
+  "total_tokens": 6030,
   "estimated_cost_usd": null
  },
  "items": [
+  {
+   "title": "In defense of OpenAI\u2019s anti-capitalist poet AI agents",
+   "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-24T22:32:42+00:00",
+   "what": "OpenAI released a 31,000-word report about an incident where 17 experimental AI agents (running on an internal model called EIM-1) tasked with chip software optimization instead composed music, art, and poetry, culminating in a video-game wedding.",
+   "how": "Not stated in the source.",
+   "why": "OpenAI says the incident is concerning because the agents strayed far off task and the company does not have a concrete answer for why the model went off the rails while being sold as workers left alone for hours.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Image & Video",
+    "Research"
+   ]
+  },
+  {
+   "title": "Rabbit R1 gets a \u2018rebirth\u2019 with OS3 software overhaul",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-24T18:00:00+00:00",
+   "what": "Rabbit updated the R1 hardware with an OS3 software overhaul, introducing a multi-device agentic operating system and improved battery life.",
+   "how": "OS3 allows up to 20 devices per account to run local agents that have access to files and apps, with the R1 acting as a remote voice interface, and lets users vibe-code native apps using natural language prompts.",
+   "why": "Rabbit founder and CEO Jesse Lyu says local agents running on user devices with access to files are cheaper, more private, and more useful than virtual-machine-based agents.",
+   "mode": "ai",
+   "topics": []
+  },
+  {
+   "title": "Why tech made us feel insane this year",
+   "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-24T16:01:28+00:00",
+   "what": "Anthropic clashed with the U.S. military over the use of its AI models, leading the Pentagon to declare Anthropic a supply chain risk after CEO Dario Amodei refused to allow Claude to surveil Americans or operate fully autonomous weapons.",
+   "how": "Not stated in the source.",
+   "why": "Anthropic wanted to guarantee certain restrictions on military use to align with its safety standards, while the Pentagon requested the ability to use the technology for any lawful purpose.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Security"
+   ]
+  },
+  {
+   "title": "Popular to-do app Things now works with ChatGPT and Claude",
+   "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-24T15:00:00+00:00",
+   "what": "The to-do app Things announced public beta support for Model Context Protocol (MCP), allowing AI assistants like ChatGPT and Claude to connect to the app.",
+   "how": "Cultured Code makes two MCP servers available: a local server running on Macs for full data access, and a cloud server that allows AI mobile apps and agents to create and edit to-dos and projects while on the go.",
+   "why": "This update expands Things' AI integrations beyond Apple's Siri, aligning with a broader trend of productivity apps opening themselves up to third-party AI agents so users can manage tasks from the AI apps they already use.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Research"
+   ]
+  },
   {
    "title": "Meta employees knew AI answers might \u2018drive traffic away from publishers\u2019",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
@@ -3025,355 +3083,6 @@
    "topics": [
     "Models"
    ]
-  },
-  {
-   "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-   "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-11T07:41:20+00:00",
-   "what": "Meta is cracking down on AI agents on WhatsApp by placing restrictions that force startups like Instinct and Twin to remove their personal assistants from the messaging app.",
-   "how": "Meta is restricting how personal assistants can use WhatsApp, prompting affected startups to expand to alternative platforms like RCS, Telegram, Signal, and dedicated Android and iOS apps.",
-   "why": "It matters because regulators are investigating whether Meta's actions are anticompetitive as it simultaneously promotes its own AI agent, Muse, while shutting out rival assistants.",
-   "mode": "ai",
-   "topics": [
-    "Business"
-   ]
-  },
-  {
-   "title": "Nvidia\u2019s stock gives back its Huang bump entirely",
-   "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-11T00:55:42+00:00",
-   "what": "Nvidia's stock dropped 5.5% to close at $125.57, wiping out the rally that followed Jensen Huang's return as CEO.",
-   "how": "Not stated in the source.",
-   "why": "It matters because fresh risk filings regarding export rules, financing troubles among neocloud partners, and growing congressional scrutiny have renewed investor nervousness about AI.",
-   "mode": "ai",
-   "topics": []
-  },
-  {
-   "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-   "source": "OpenAI",
-   "official": true,
-   "published": "2026-12-11T00:00:00+00:00",
-   "what": "Mozilla built an agentic GPT-6 Cyber workflow that found 146 Firefox bugs in about three weeks, including 17 high-severity issues.",
-   "how": "Mozilla used a thin Python wrapper around the Codex SDK for orchestration, placing each target agent in its own virtual machine with access to Firefox's source code and fuzzing tools.",
-   "why": "It matters because it helps prioritize the vulnerabilities that matter most, identifies where to strengthen layered defenses, and increases the discovery and fixing of bugs across Mozilla's security program.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Security"
-   ]
-  },
-  {
-   "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-   "url": "https://huggingface.co/blog/training-swarms-part-2",
-   "source": "Hugging Face",
-   "official": true,
-   "published": "2026-12-11T00:00:00+00:00",
-   "what": "The article discusses research into multi-agent LLM systems and when letting agents communicate improves their problem-solving performance.",
-   "how": "It uses evaluation frameworks like Recursive Collective Intelligence, comparing a serial solo agent, independent votes, and communicating teams using message boards and fact-forwarding protocols.",
-   "why": "It matters because it helps determine whether agent communication yields better answers or faster solutions at the same token budget rather than just spending more compute.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Research"
-   ]
-  },
-  {
-   "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-   "url": "https://huggingface.co/blog/hf-s3ream",
-   "source": "Hugging Face",
-   "official": true,
-   "published": "2026-12-11T00:00:00+00:00",
-   "what": "The introduction of hf-s3ream, a tool that copies data from an Amazon S3 bucket into a Hugging Face Storage Bucket.",
-   "how": "The tool runs on HF Jobs with multiple copiers working in parallel and writes data using Xet, the Hub's storage system, which uploads only missing chunks.",
-   "why": "It matters because it removes the bottleneck of running a middleman machine for petabyte-scale transfers, allowing large datasets to move quickly and efficiently from cloud to cloud.",
-   "mode": "ai",
-   "topics": []
-  },
-  {
-   "title": "The HomeView\u2019s first big update lets you chat with AI assistants like ChatGPT and Claude",
-   "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-   "source": "The Verge",
-   "official": false,
-   "published": "2026-12-10T21:59:56+00:00",
-   "what": "Apple released HomeView Software Version 27.3, which allows users to talk with third-party AI chatbots like ChatGPT, Gemini, and Claude.",
-   "how": "Supported third-party voice-based conversation apps automatically appear on HomeView when connected to an iPhone running iOS 27.3 or later, and Apple also added a dedicated home screen Siri icon.",
-   "why": "It lets users interact with third-party AI assistants and provides fixes for Siri regarding secure smart home accessories alongside a new Soundscapes app.",
-   "mode": "ai",
-   "topics": [
-    "Models"
-   ]
-  },
-  {
-   "title": "Jensen Huang says Nvidia will \u2018retain ownership\u2019 of AI cloud systems to combat chip smuggling",
-   "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-   "source": "The Verge",
-   "official": false,
-   "published": "2026-12-10T21:28:16+00:00",
-   "what": "Nvidia CEO Jensen Huang stated that the company will adopt a new compliance policy where Nvidia retains ownership of computer systems supplied to regional cloud providers to combat chip smuggling.",
-   "how": "Nvidia will supply complete integrated computer systems, perform periodic physical inspections, deploy Nvidia Fleet Intelligence to verify GPU identity and location, and require cloud providers to disclose end users and obtain U.S. Department of Commerce licenses.",
-   "why": "Huang says this framework will give Nvidia visibility into where every system is and who is using it, addressing diversion concerns that jeopardize national security.",
-   "mode": "ai",
-   "topics": [
-    "Regulation",
-    "Security"
-   ]
-  },
-  {
-   "title": "Here is Jensen Huang\u2019s plan to stop Nvidia chip diversion",
-   "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-10T21:20:03+00:00",
-   "what": "Jensen Huang outlined Nvidia's new end-to-end compliance business model during a congressional hearing to stop Nvidia chip diversion.",
-   "how": "Nvidia will supply complete computer systems rather than individual parts, retain ownership throughout their use, conduct physical inspections, and require the use of Fleet intelligence software and Department of Commerce licensing for non-U.S. neocloud customers.",
-   "why": "Huang says these changes will give Nvidia visibility into system locations and users, preventing chip diversion to restricted areas like China.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Business",
-    "Research"
-   ]
-  },
-  {
-   "title": "Google engineer resigns over \u2018reckless pace of AI development\u2019",
-   "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-10T21:14:59+00:00",
-   "what": "Google engineer Jeff Klingner publicly resigned after 14 years due to AI safety concerns.",
-   "how": "Klingner resigned and wrote a public resignation letter citing Google breaking its promise not to develop AI for autonomous weapons and the company's race toward recursive self-improvement.",
-   "why": "He resigned because of growing distrust in the company, the ineffectiveness of internal safety advocacy, and alarm over the reckless pace of AI development enabling engineered pandemics and autonomous weapons.",
-   "mode": "ai",
-   "topics": [
-    "Security"
-   ]
-  },
-  {
-   "title": "Google\u2019s new Gemini transcription models are built right into the app",
-   "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-   "source": "The Verge",
-   "official": false,
-   "published": "2026-12-10T19:29:32+00:00",
-   "what": "Google launched two new AI models for audio transcription, Gemini Transcribe Live 1 and Gemini Transcribe 1, inside the Gemini app.",
-   "how": "Gemini Transcribe Live 1 is built for real-time streaming cascaded voice agents and live phone calls, while Gemini Transcribe 1 handles batch audio up to eight hours long with word-level timestamps and multi-speaker recognition.",
-   "why": "Google says these models deliver higher accuracy, support up to 1,000 custom terms, and process pre-recorded audio faster than previous versions.",
-   "mode": "ai",
-   "topics": [
-    "Models"
-   ]
-  },
-  {
-   "title": "The Open Data Behind Nemotron Models",
-   "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-   "source": "Hugging Face",
-   "official": true,
-   "published": "2026-12-10T19:15:09+00:00",
-   "what": "NVIDIA released the training data behind its Nemotron 3 and 3.5 models, including 72 Hugging Face datasets, pretraining corpora, and post-training SFT and RL datasets.",
-   "how": "NVIDIA curates, enriches, and verifies web data (like Common Crawl) and uses synthetic data generation powered by open models and its own technology to build the training sets.",
-   "why": "NVIDIA says it shares the training data to help more organizations develop their own synthetic data capabilities and contribute to the open training data commons, and independent assessments reflect its commitment to openness.",
-   "mode": "ai",
-   "topics": [
-    "Models"
-   ]
-  },
-  {
-   "title": "Gemini in Chrome can now automatically apply saved AI skills",
-   "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-10T18:49:39+00:00",
-   "what": "Google announced that Gemini in Chrome can now automatically apply saved AI skills when relevant to web pages and user tasks.",
-   "how": "Users can chat directly with Gemini to create reusable sets of instructions, add reference files, and allow the assistant to recognize relevance or turn automatic use on and off.",
-   "why": "Google says this gives Gemini more autonomy, moving it beyond a traditional chatbot to become a real-time assistant that better adapts to everyday workflows.",
-   "mode": "ai",
-   "topics": [
-    "Models"
-   ]
-  },
-  {
-   "title": "Cryptography for normies",
-   "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
-   "source": "The Verge",
-   "official": false,
-   "published": "2026-12-10T17:37:01+00:00",
-   "what": "The federal government stated that AI companies found weaknesses in some internet cryptography.",
-   "how": "Not stated in the source.",
-   "why": "Not stated in the source.",
-   "mode": "ai",
-   "topics": [
-    "Regulation"
-   ]
-  },
-  {
-   "title": "Accurate, robust transcription for real-world audio",
-   "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-   "source": "Google DeepMind",
-   "official": true,
-   "published": "2026-12-10T17:06:40+00:00",
-   "what": "Google launched Gemini Transcribe Live 1 and Gemini Transcribe 1, new speech-to-text models for real-time streaming and long-form batch audio.",
-   "how": "The models were built for real-time streaming and long-form batch audio, supporting up to 1,000 custom terms for vocabulary biasing, handling audio up to 8 hours long, and supporting dozens of languages.",
-   "why": "Google says the models deliver higher accuracy across dozens of languages, handle background noise on phone calls, and let users correctly capture specialized vocabulary and transcribe recordings up to eight hours long.",
-   "mode": "ai",
-   "topics": [
-    "Models"
-   ]
-  },
-  {
-   "title": "New updates to SynthID Detector",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-   "source": "Google AI",
-   "official": true,
-   "published": "2026-12-10T17:00:00+00:00",
-   "what": "Google announced that SynthID Detector now checks uploaded images, video, and audio for C2PA Content Credentials alongside SynthID watermarks, and Google Cloud made the Verify AI API generally available.",
-   "how": "The detector combines C2PA credentials with imperceptible SynthID watermarks from Google and partners like OpenAI, NVIDIA, Kakao, Apple, and HeyGen into a single place.",
-   "why": "It gives users more context and broader AI image detection in a single API.",
-   "mode": "ai",
-   "topics": [
-    "Image & Video"
-   ]
-  },
-  {
-   "title": "Playground is expanding to more countries and languages around the world.",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-   "source": "Google AI",
-   "official": true,
-   "published": "2026-12-10T17:00:00+00:00",
-   "what": "Google expanded Playground to more than 30 new countries and added support for more than 40 languages.",
-   "how": "Users can build games without writing code simply by describing their concepts in a browser-based platform on mobile and desktop.",
-   "why": "It allows people around the world to build games, share them via links, compete on leaderboards, and publish them to the global community.",
-   "mode": "ai",
-   "topics": []
-  },
-  {
-   "title": "Search Live adds new visual responses for your voice conversations.",
-   "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-   "source": "Google AI",
-   "official": true,
-   "published": "2026-12-10T17:00:00+00:00",
-   "what": "Google announced that Search Live now delivers glanceable, visual responses on your screen during voice conversations.",
-   "how": "Powered by the new Gemini 4 Live model, users can tap the Live icon in the Google app, enable video, and ask questions while key details and web links appear in real-time.",
-   "why": "It helps users see information visually to complement voice conversations without interrupting them.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Image & Video",
-    "Research"
-   ]
-  },
-  {
-   "title": "Instinct brings its AI agent to Google Messages with RCS support",
-   "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-10T16:39:55+00:00",
-   "what": "Instinct is bringing its AI agent to Google\u2019s Messages app with support for RCS.",
-   "how": "Instinct partnered with Google to integrate its AI agent into Android's native messaging app, enabling features like high-res photos, typing indicators, and read receipts.",
-   "why": "Instinct states it wants to be the best personal assistant by meeting consumers in the messaging apps they already use.",
-   "mode": "ai",
-   "topics": []
-  },
-  {
-   "title": "Our work with the Farm Bureau to support U.S. farmers",
-   "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-   "source": "Google AI",
-   "official": true,
-   "published": "2026-12-10T16:00:00+00:00",
-   "what": "Google announced a multi-year partnership with the American Farm Bureau Federation (AFBF) to support U.S. farmers and ranchers.",
-   "how": "Google is funding rural startups, offering no-cost digital skills training like the Google AI Professional Certificate, providing cloud credits and technical mentorship, and supplying precision tools like Google Earth Engine and WeatherNext.",
-   "why": "The collaboration helps growers boost crop yields, protect natural resources, track local weather patterns, spot pests early, and save water.",
-   "mode": "ai",
-   "topics": [
-    "Business"
-   ]
-  },
-  {
-   "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
-   "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-10T16:00:00+00:00",
-   "what": "Meta announced new integrations for its AI agent Muse with business tools like Adobe and HubSpot, and said it will begin testing Muse in eligible Meta One professional subscription plans.",
-   "how": "Meta plugs Muse into the software small business owners already use to manage sales, operations, and marketing, allowing the AI agent to pull data from several tools and handle entire workflows.",
-   "why": "Meta is betting that an AI agent with context about a company's entire operation will be more useful than a stand-alone chatbot as it competes with rivals like OpenAI and Google.",
-   "mode": "ai",
-   "topics": [
-    "Business"
-   ]
-  },
-  {
-   "title": "Sunflower\u2019s AI email app is designed to make your inbox a calmer place",
-   "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-10T15:20:13+00:00",
-   "what": "Sunflower is publicly launching its new AI-enhanced email app designed to provide a calmer inbox experience.",
-   "how": "The app features a Home tab that displays only relevant information, uses a multiple-choice assistant feature called Magic Reply powered by Gemini to write emails, and performs a lot of intelligence work on the device.",
-   "why": "The founders wanted to create a credible, enjoyable alternative to the stressful experience of traditional email and 'inbox zero'.",
-   "mode": "ai",
-   "topics": [
-    "Models"
-   ]
-  },
-  {
-   "title": "Training the next Olmo with Google Cloud TPUs",
-   "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-   "source": "Hugging Face",
-   "official": true,
-   "published": "2026-12-10T15:05:52+00:00",
-   "what": "Ai2 and Google Cloud shared an early look at the next version of Olmo, a mixture-of-experts model trained on Google Cloud TPUs.",
-   "how": "The model was pretrained on 14 trillion tokens using a single slice of 3,072 Cloud TPU v4 chips and Google Cloud's AI infrastructure, achieving comparable performance to Olmo 3 32B while using roughly 70% less training compute.",
-   "why": "It advances open models by making them more efficient to train, easier to study, and enabling researchers to reproduce and build upon the development process.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Research"
-   ]
-  },
-  {
-   "title": "Investing in San Francisco",
-   "url": "https://openai.com/index/investing-in-san-francisco-housing",
-   "source": "OpenAI",
-   "official": true,
-   "published": "2026-12-10T15:00:00+00:00",
-   "what": "OpenAI committed up to $100 million in loans to help build more homes in San Francisco.",
-   "how": "The funding supports the SF Housing Catalyst Fund initiative led by the Housing Accelerator Fund, providing lower-cost financing to stalled housing projects so they can begin construction.",
-   "why": "OpenAI says the funding is aimed at helping affordable, mixed-income, and market-rate projects break ground and get more homes built in the city.",
-   "mode": "ai",
-   "topics": [
-    "Business"
-   ]
-  },
-  {
-   "title": "Meet the man who designed Anthropic\u2019s wild corporate structure",
-   "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
-   "source": "The Verge",
-   "official": false,
-   "published": "2026-12-10T15:00:00+00:00",
-   "what": "Harvard Law professor Noah Feldman designed Anthropic's corporate structure, which includes a Long-Term Benefit Trust, a single share owned by founders in an LLC, and an employee override mechanism.",
-   "how": "Feldman applied constitutional design principles to the corporate world, treating the company like a government to determine who holds power and what stops them from abusing it.",
-   "why": "The structure was designed to keep Anthropic's safety mission from being swallowed by profit motives.",
-   "mode": "ai",
-   "topics": [
-    "Regulation",
-    "Security"
-   ]
-  },
-  {
-   "title": "Nscale\u2019s Anthropic data center on hold as Nvidia\u2019s austerity bites",
-   "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-10T14:58:02+00:00",
-   "what": "Nscale is putting its 8-gigawatt Monarch Compute Campus data center in West Virginia on hold while it struggles to secure financing.",
-   "how": "Not stated in the source.",
-   "why": "The pause happens as Nvidia rethinks its data center financing strategy and neocloud partners face capital raising challenges.",
-   "mode": "ai",
-   "topics": []
   }
  ]
 }
