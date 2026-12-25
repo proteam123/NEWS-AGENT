@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-25T10:39:53.639069+00:00",
+ "updated": "2026-12-25T14:48:45.903864+00:00",
  "sources": {
   "TechCrunch": "ok",
-  "OpenAI": "ok",
-  "Hugging Face": "ok",
   "The Verge": "ok",
-  "MIT Technology Review": "ok",
+  "OpenAI": "ok",
+  "Google DeepMind": "ok",
+  "Hugging Face": "ok",
   "Google AI": "ok",
-  "Google DeepMind": "ok"
+  "MIT Technology Review": "ok"
  },
  "gemini_usage": {
-  "calls": 1,
-  "prompt_tokens": 5479,
-  "candidates_tokens": 551,
-  "total_tokens": 6030,
+  "calls": 0,
+  "prompt_tokens": 0,
+  "candidates_tokens": 0,
+  "total_tokens": 0,
   "estimated_cost_usd": null
  },
  "items": [
