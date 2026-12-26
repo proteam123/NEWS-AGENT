@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-26T10:06:48.570030+00:00",
+ "updated": "2026-12-26T14:12:38.772685+00:00",
  "sources": {
-  "MIT Technology Review": "ok",
-  "Hugging Face": "ok",
-  "OpenAI": "ok",
   "TechCrunch": "ok",
-  "Google AI": "ok",
+  "OpenAI": "ok",
+  "Hugging Face": "ok",
   "The Verge": "ok",
-  "Google DeepMind": "ok"
+  "MIT Technology Review": "ok",
+  "Google AI": "ok",
+  "Google DeepMind": "failed: ParseError"
  },
  "gemini_usage": {
-  "calls": 1,
-  "prompt_tokens": 1551,
-  "candidates_tokens": 173,
-  "total_tokens": 1724,
+  "calls": 0,
+  "prompt_tokens": 0,
+  "candidates_tokens": 0,
+  "total_tokens": 0,
   "estimated_cost_usd": null
  },
  "items": [
@@ -2924,18 +2924,6 @@
    "what": "OpenAI published a new technical report and blog post revealing estimates that a single ChatGPT query uses a median of 0.33 watt-hours of energy and 0.002 milliliters of water.",
    "how": "OpenAI measured individual queries and analyzed pretraining energy usage divided by the number of answered queries.",
    "why": "It matters because it provides actual data on data center resource use, though critics note it omits the broader aggregate footprint and community impacts.",
-   "mode": "ai",
-   "topics": []
-  },
-  {
-   "title": "AI fan films have none of their low-budget predecessors\u2019 human charm",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-   "source": "The Verge",
-   "official": false,
-   "published": "2026-12-12T12:00:00+00:00",
-   "what": "A 23-year-old named Sujal Jaiswar created and posted 'Desi Batman,' a series of AI-generated fan videos inspired by DC Comics.",
-   "how": "The videos were generated using consumer-grade AI tools and reportedly cost between 2,500 and 5,000 rupees to produce.",
-   "why": "It matters because it highlights a growing trend of creators using AI to make low-budget fan films, which critics argue lack the homespun ingenuity and human charm of traditional amateur movies.",
    "mode": "ai",
    "topics": []
   }
