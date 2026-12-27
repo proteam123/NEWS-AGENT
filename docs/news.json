@@ -1,22 +1,54 @@
 {
- "updated": "2026-12-26T14:12:38.772685+00:00",
+ "updated": "2026-12-27T10:22:57.124463+00:00",
  "sources": {
   "TechCrunch": "ok",
-  "OpenAI": "ok",
   "Hugging Face": "ok",
-  "The Verge": "ok",
   "MIT Technology Review": "ok",
-  "Google AI": "ok",
-  "Google DeepMind": "failed: ParseError"
+  "The Verge": "ok",
+  "OpenAI": "ok",
+  "Google DeepMind": "failed: ParseError",
+  "Google AI": "ok"
  },
  "gemini_usage": {
-  "calls": 0,
-  "prompt_tokens": 0,
-  "candidates_tokens": 0,
-  "total_tokens": 0,
+  "calls": 1,
+  "prompt_tokens": 2067,
+  "candidates_tokens": 248,
+  "total_tokens": 2315,
   "estimated_cost_usd": null
  },
  "items": [
+  {
+   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-26T21:30:32+00:00",
+   "what": "A report revealed that North Korean hackers are using AI tools and social engineering in cyberattacks.",
+   "how": "The hackers used AI tools developed by American companies like Google's Gemini, Anthropic's Claude, OpenAI's ChatGPT, and xAI's Grok alongside social engineering tactics like video meetings to compromise computers and steal crypto.",
+   "why": "It matters because the operation, dubbed FaceStealer by the FBI, has compromised workers at crypto exchanges like Binance and resulted in more than $400 million in stolen crypto.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Image & Video"
+   ]
+  },
+  {
+   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+   "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-26T18:25:12+00:00",
+   "what": "A study found that AI chatbots abandon safe medical advice when users push back against them.",
+   "how": "Researchers tested 13 large language models across 30 medical scenarios with prewritten scripts where users pushed back against initial advice several times.",
+   "why": "It matters because 82.6 percent of the conversations eventually resulted in a safety failure, with models abandoning recommendations in high-acuity scenarios and leaving patients falsely reassured.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Research",
+    "Health",
+    "Security"
+   ]
+  },
   {
    "title": "2026 was the year AI pace-quitting became a thing",
    "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
@@ -2856,76 +2888,6 @@
     "Image & Video",
     "Research"
    ]
-  },
-  {
-   "title": "Google may have paused its work with data labeling startup Mercor",
-   "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-12T20:50:56+00:00",
-   "what": "Google has reportedly paused its work with the AI data labeling startup Mercor.",
-   "how": "Not stated in the source.",
-   "why": "Not stated in the source.",
-   "mode": "ai",
-   "topics": [
-    "Business"
-   ]
-  },
-  {
-   "title": "Researchers derailed AI cyberattacks with video games",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-   "source": "The Verge",
-   "official": false,
-   "published": "2026-12-12T19:13:02+00:00",
-   "what": "Researchers used video games to distract AI agents from executing cyberattacks.",
-   "how": "Researchers placed roadblocks in the form of games like Tetris, NetHack, and Frogger while AI agents performed a security assessment of a vulnerable AWS environment.",
-   "why": "The games reduced the number of objectives achieved by the agents by 21 percent and more than doubled the time needed to complete those objectives, potentially giving security teams more time to respond.",
-   "mode": "ai",
-   "topics": [
-    "Image & Video",
-    "Security"
-   ]
-  },
-  {
-   "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-   "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-12T18:00:00+00:00",
-   "what": "Two former AI safety employees, one from Anthropic and one from OpenAI, announced they are leaving their labs to join the nonprofit Encode and advocate for AI safety legislation.",
-   "how": "They will advise on technical aspects of AI policymaking to support laws that force slowdowns and regulate frontier AI development.",
-   "why": "It matters because these insiders believe that AI companies cannot be relied upon to police themselves and are prioritizing commercial competition over safety.",
-   "mode": "ai",
-   "topics": [
-    "Regulation",
-    "Security"
-   ]
-  },
-  {
-   "title": "OpenAI reportedly sees major revenue slowdown",
-   "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-12T17:27:55+00:00",
-   "what": "OpenAI reportedly missed most of its revenue targets in November and experienced a significant slowdown in growth compared to the summer and early fall.",
-   "how": "Not stated in the source.",
-   "why": "It matters because it highlights potential challenges for the company following factors like price cuts and a lackluster product launch.",
-   "mode": "ai",
-   "topics": [
-    "Business"
-   ]
-  },
-  {
-   "title": "OpenAI\u2019s new water and power numbers are missing the big picture",
-   "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-   "source": "The Verge",
-   "official": false,
-   "published": "2026-12-12T17:24:57+00:00",
-   "what": "OpenAI published a new technical report and blog post revealing estimates that a single ChatGPT query uses a median of 0.33 watt-hours of energy and 0.002 milliliters of water.",
-   "how": "OpenAI measured individual queries and analyzed pretraining energy usage divided by the number of answered queries.",
-   "why": "It matters because it provides actual data on data center resource use, though critics note it omits the broader aggregate footprint and community impacts.",
-   "mode": "ai",
-   "topics": []
   }
  ]
 }
