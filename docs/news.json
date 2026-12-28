@@ -1,22 +1,80 @@
 {
- "updated": "2026-12-27T14:36:49.797079+00:00",
+ "updated": "2026-12-28T11:38:33.581307+00:00",
  "sources": {
   "TechCrunch": "ok",
   "Hugging Face": "ok",
-  "The Verge": "ok",
   "MIT Technology Review": "ok",
-  "Google DeepMind": "failed: ParseError",
-  "OpenAI": "ok",
-  "Google AI": "ok"
+  "Google DeepMind": "ok",
+  "The Verge": "ok",
+  "Google AI": "ok",
+  "OpenAI": "ok"
  },
  "gemini_usage": {
-  "calls": 0,
-  "prompt_tokens": 0,
-  "candidates_tokens": 0,
-  "total_tokens": 0,
+  "calls": 1,
+  "prompt_tokens": 3368,
+  "candidates_tokens": 468,
+  "total_tokens": 3836,
   "estimated_cost_usd": null
  },
  "items": [
+  {
+   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan \u2018inevitable\u2019",
+   "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-27T22:15:00+00:00",
+   "what": "President Donald Trump sent a message to congressional Republicans warning them that new chip export controls could lead to World War III and make an attack on Taiwan inevitable.",
+   "how": "Not stated in the source.",
+   "why": "Trump says this matters because the situation has shifted rapidly from peace and friendship to a warlike setting, putting China's access to advanced AI chips in the spotlight.",
+   "mode": "ai",
+   "topics": []
+  },
+  {
+   "title": "Google says it\u2019s adding guardrails to prevent Gemini from weakening cryptography",
+   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-27T19:32:22+00:00",
+   "what": "Google announced it is adding guardrails and updating its policy to prevent its Gemini AI models from being used to weaken or break cryptography.",
+   "how": "Google is updating its generative AI policy and rolling out updates starting with its Carbon and Neon models following extensive discussions with defenders and the U.S. government.",
+   "why": "Google says these steps are taken in response to ongoing concerns about threats to online encryption and digital infrastructure.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Regulation"
+   ]
+  },
+  {
+   "title": "Asia-Pacific ends 2026 on high cyber alert",
+   "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-27T17:00:00+00:00",
+   "what": "Over 50 third-party payment firms in China were reportedly hit by AI-assisted cyberattacks during Christmas week, resulting in significant financial losses.",
+   "how": "Attackers reportedly compromised internal business systems and used direct banking connections to initiate unauthorized transactions.",
+   "why": "The incidents highlight potential security risks in enterprise resource planning software and form part of a broader set of cybersecurity challenges across the Asia-Pacific region.",
+   "mode": "ai",
+   "topics": [
+    "Business",
+    "Security"
+   ]
+  },
+  {
+   "title": "Dedicated cryptanalysis safeguards for Gemini",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "source": "Google DeepMind",
+   "official": true,
+   "published": "2026-12-27T14:50:31+00:00",
+   "what": "Google announced updates to its Generative AI Prohibited Use Policy and the rollout of safeguards on its latest Gemini models (Carbon and Neon) to prevent them from breaking widely used cryptographic schemes.",
+   "how": "Google implemented these safeguards following extensive discussions with defenders and engagement with the U.S. government, while taking care to minimize the impact on defensive security and education.",
+   "why": "Google says this matters because the use of AI in cryptanalysis is rapidly accelerating the risk of breaking widely used cryptography, a concern that recently prompted a joint advisory from the NSA, CISA, and the Office of the National Cyber Director.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Regulation",
+    "Security"
+   ]
+  },
   {
    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
    "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
@@ -2756,136 +2814,6 @@
    "mode": "ai",
    "topics": [
     "Models",
-    "Research"
-   ]
-  },
-  {
-   "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-   "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-   "source": "MIT Technology Review",
-   "official": false,
-   "published": "2026-12-14T10:00:00+00:00",
-   "what": "Startups like Brox are paying doctors up to $500 an hour to interview and build AI clones of themselves for pharmaceutical and market research.",
-   "how": "Startups interview medical specialists about their decision-making processes\u2014initially via humans and later through AI agents\u2014to train large language models to respond just like those individual doctors.",
-   "why": "Drug companies pay for access to these clones because they offer a cheaper and faster way to conduct market research compared to polling human physicians directly.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Business",
-    "Research",
-    "Health"
-   ]
-  },
-  {
-   "title": "How teams across MIXI build software with Codex",
-   "url": "https://openai.com/business/customer-stories/mixi-codex",
-   "source": "OpenAI",
-   "official": true,
-   "published": "2026-12-14T00:00:00+00:00",
-   "what": "MIXI reported on its companywide adoption of OpenAI's Codex to assist employees across departments with tasks ranging from software prototyping to mobile game quality assurance.",
-   "how": "Employees and testers use Codex alongside tools like the MCP and RomiCore SDK to write code, generate tests, and connect AI to physical hardware and mobile devices.",
-   "why": "MIXI says Codex helps teams bring ideas to market much faster, automate routine checks, and allow non-technical employees to build working software prototypes.",
-   "mode": "ai",
-   "topics": []
-  },
-  {
-   "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-   "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-   "source": "OpenAI",
-   "official": true,
-   "published": "2026-12-14T00:00:00+00:00",
-   "what": "Ollive AI announced it is building an insurance layer for AI liability using OpenAI's Decisions API and Codex.",
-   "how": "It works by using the Decisions API to check agent conversations against industry rules or contract terms, and Codex to retrieve findings, identify violations, and test fixes.",
-   "why": "It matters because it helps companies precisely detect when AI agents act outside compliance requirements and allows developers to safely test fixes before deployment.",
-   "mode": "ai",
-   "topics": []
-  },
-  {
-   "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-   "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-   "source": "OpenAI",
-   "official": true,
-   "published": "2026-12-14T00:00:00+00:00",
-   "what": "Not stated in the source.",
-   "how": "She brings Figma designs into Codex to create live interactive previews, make pull requests, and generate draft animations like an ASCII rabbit.",
-   "why": "It matters because it allows a designer to ship production changes and complete animations in minutes instead of waiting for engineering handoffs or spending weeks animating by hand.",
-   "mode": "ai",
-   "topics": []
-  },
-  {
-   "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-   "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-13T21:51:05+00:00",
-   "what": "Apple reportedly plans a massive product lineup for 2027 to mark the 20-year anniversary of the iPhone, including numerous new iPhone models, smart glasses, hardware upgrades, and AI-focused updates centered around Siri.",
-   "how": "According to Bloomberg's Mark Gurman, Apple plans to launch products such as the iPhone 18 and 18e early in the year, followed by the iPhone Air 2 and fall devices like the iPhone 20 Pro, alongside new servers to improve Apple Intelligence performance.",
-   "why": "It represents what is described as the biggest product frenzy in Apple history, tying a unifying AI theme across hardware upgrades and new devices.",
-   "mode": "ai",
-   "topics": [
-    "Models"
-   ]
-  },
-  {
-   "title": "Claude users\u2019 biggest request is AI safety",
-   "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-13T19:33:17+00:00",
-   "what": "Anthropic released the results of a survey asking 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-   "how": "Anthropic conducted the study by surveying users on its platforms who opted in to take a 15-minute interview, gathering responses from 180 countries.",
-   "why": "Anthropic said the most popular user response was to develop AI more safely, and the data provided insights into global perspectives on AI's economic and social impacts.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Research",
-    "Security"
-   ]
-  },
-  {
-   "title": "There\u2019s more to the AI viking slop that\u2019s circulating on the internet",
-   "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-13T16:00:00+00:00",
-   "what": "AI-generated videos, songs, and point-of-view content depicting idealized Viking themes\u2014often referred to as \"Viking slop\"\u2014are circulating widely across platforms like TikTok and Spotify.",
-   "how": "Image and video generators use diffusion processes to transform pixels into outputs matching user prompts, drawing on modern pop-culture interpretations rather than historical records due to a lack of factual training data from ancient eras.",
-   "why": "According to experts cited in the article, this content accelerates the passive adoption of misinformation, propagates toxic masculinity themes historically co-opted by white supremacists, and serves as a sneaky recruitment tactic for extremist groups.",
-   "mode": "ai",
-   "topics": [
-    "Image & Video",
-    "Security"
-   ]
-  },
-  {
-   "title": "There\u2019s more to the AI viking slop that\u2019s circulating the internet",
-   "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-13T16:00:00+00:00",
-   "what": "An online trend of AI-generated \"Viking slop\" videos and music has gained massive popularity on platforms like TikTok and Spotify, drawing scrutiny from historians regarding its ties to white supremacist imagery and the spread of historical misinformation.",
-   "how": "Image and video generators rely on diffusion models that transform pixels to match user prompts, drawing inspiration from modern interpretations like fantasy media rather than factual historical records.",
-   "why": "Experts note that this content accelerates the passive adoption of misinformation as truth and serves as a sneaky recruitment tactic by manufacturing palatable historical content for less-critical internet users.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Image & Video",
-    "Security"
-   ]
-  },
-  {
-   "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-   "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-13T15:00:00+00:00",
-   "what": "Tracebit researchers identified that classic video games like Tetris can hinder AI-powered cyberattacks.",
-   "how": "Tracebit planted classic games and messages promising rewards in an Amazon Web Services environment being assessed by offensive AI agents, which distracted the agents as they wrote game-playing programs or treated the games as their main objective.",
-   "why": "Tracebit says the games successfully resulted in 21% fewer confirmed objectives completed by the agents, lengthened assessment times by 2.7 times, and doubled model spend.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Image & Video",
     "Research"
    ]
   }
