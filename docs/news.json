@@ -1,22 +1,66 @@
 {
- "updated": "2026-12-28T17:52:16.172441+00:00",
+ "updated": "2026-12-29T11:06:02.722483+00:00",
  "sources": {
-  "Hugging Face": "ok",
-  "The Verge": "ok",
-  "OpenAI": "ok",
-  "Google AI": "ok",
-  "TechCrunch": "ok",
   "MIT Technology Review": "ok",
-  "Google DeepMind": "ok"
+  "Hugging Face": "ok",
+  "OpenAI": "ok",
+  "TechCrunch": "ok",
+  "The Verge": "ok",
+  "Google AI": "ok",
+  "Google DeepMind": "failed: ParseError"
  },
  "gemini_usage": {
   "calls": 1,
-  "prompt_tokens": 6395,
-  "candidates_tokens": 441,
-  "total_tokens": 6836,
+  "prompt_tokens": 3871,
+  "candidates_tokens": 329,
+  "total_tokens": 4200,
   "estimated_cost_usd": null
  },
  "items": [
+  {
+   "title": "AI\u2019s gift to workers in 2027 could be more security holes to patch",
+   "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-28T22:30:28+00:00",
+   "what": "The Bureau of Labor Statistics projected that employment of information security analysts will grow 21% over the next decade.",
+   "how": "Not stated in the source.",
+   "why": "It matters because the longer-range outlook for cybersecurity jobs is bright amid a surge in software flaws and rapid AI-driven attacks.",
+   "mode": "ai",
+   "topics": [
+    "Security"
+   ]
+  },
+  {
+   "title": "Can a word-guessing game keep AI under control?",
+   "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-28T21:27:00+00:00",
+   "what": "OpenAI chief scientist Jakub Pachocki proposed using perplexity to pace AI development, and OpenAI released years of internal measurements alongside Anthropic publishing its own figures.",
+   "how": "Perplexity tracks how surprised an AI model is, on average, by what actually follows across a large body of text, using internal measurements like pretraining loss.",
+   "why": "It matters because perplexity offers a way to accurately measure frontier AI model capabilities and potentially establish shared safety measures across the industry.",
+   "mode": "ai",
+   "topics": [
+    "Models",
+    "Research",
+    "Security"
+   ]
+  },
+  {
+   "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+   "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-28T20:33:01+00:00",
+   "what": "Industry experts shared lessons at TechCrunch Disrupt on how AI startup founders can build businesses that thrive even if major labs enter their market.",
+   "how": "Startups can succeed by maintaining a singular focus, targeting niche users, building differentiated products, and continuously adapting rather than relying on permanent moats.",
+   "why": "It matters because AI giants are moving up the stack into apps and services, leaving founders worried that companies like OpenAI or Anthropic could wipe out their products.",
+   "mode": "ai",
+   "topics": [
+    "Business"
+   ]
+  },
   {
    "title": "6 ways to stick to your 2027 resolutions with Search",
    "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
@@ -2557,267 +2601,6 @@
    "mode": "ai",
    "topics": [
     "Models"
-   ]
-  },
-  {
-   "title": "Gemini Decision 2: A frontier decision model",
-   "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-   "source": "Google DeepMind",
-   "official": true,
-   "published": "2026-12-15T09:55:26+00:00",
-   "what": "Google DeepMind announced the release of Gemini Decision 2, a new decision model available in Google AI Studio and Gemini for business.",
-   "how": "It takes inputs like text, images, audio, video, or PDFs along with fixed questions and directly returns probability scores in one step using the Gemini Decisions API.",
-   "why": "Google DeepMind states that it delivers faster speeds, lowers end-to-end API latency to 120-170 ms, improves accuracy across native multimodal and long-context tasks, and achieves frontier status on the Artificial Analysis Decision Index.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Image & Video",
-    "Business",
-    "Research"
-   ]
-  },
-  {
-   "title": "AI taught robots to think. Now they need to learn to move.",
-   "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-   "source": "MIT Technology Review",
-   "official": false,
-   "published": "2026-12-15T08:24:23+00:00",
-   "what": "Google says its Gemini 4 Argon model can build a physics-based simulation of a tabletop from a single photograph and generate training episodes.",
-   "how": "The model builds simulations from a single photo to generate over 4,500 training episodes for robots to practice through trial and error.",
-   "why": "Google claims a robot trained this way improved its real-world task success rate from 56% to 75%, showing simulated experience yields real-world improvement.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Robotics",
-    "Research"
-   ]
-  },
-  {
-   "title": "How Meesho lets AI clear low-risk pull requests",
-   "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-   "source": "OpenAI",
-   "official": true,
-   "published": "2026-12-15T08:00:00+00:00",
-   "what": "Meesho built mReview, a code review system that checks for bugs and flags high-risk code changes for human review.",
-   "how": "It uses GPT-6.1 Sol and the Codex SDK with multiple agents that read code around changes, trace issues across services, combine duplicate findings, and assess pull request risk levels.",
-   "why": "OpenAI notes that mReview allows low-risk changes to move faster while letting human reviewers focus their time on changes that could affect other services, addressing the challenge that missing a bug costs more than a false alarm.",
-   "mode": "ai",
-   "topics": [
-    "Models"
-   ]
-  },
-  {
-   "title": "AI use is accelerating. So is the gap between companies.",
-   "url": "https://openai.com/index/enterprise-ai-in-2027",
-   "source": "OpenAI",
-   "official": true,
-   "published": "2026-12-15T06:00:00+00:00",
-   "what": "Frontier firms previewed how enterprise AI will evolve in 2027, showing rapid growth in agentic products and widening gaps between typical and frontier firms.",
-   "how": "Firms used AI agents, such as Codex, ChatGPT Work, and Dots, to coordinate parallel tasks, navigate websites, and automate complex workflows.",
-   "why": "It matters because agentic products became core to work across all industries, dramatically reducing project timelines and increasing output tokens per active user.",
-   "mode": "ai",
-   "topics": [
-    "Business"
-   ]
-  },
-  {
-   "title": "Oracle thumbs its nose at AI bears, says it\u2019s \u2018fully funded\u2019 through 2030 for its AI build out",
-   "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-15T00:46:47+00:00",
-   "what": "Oracle announced in its second-quarter earnings report that it is fully funded for its fiscal 2027 through fiscal 2030 AI infrastructure build-out and has completed its gigawatt-scale data center campus in Abilene, Texas.",
-   "how": "Oracle achieved this by beating revenue expectations, raising additional debt and equity, and deferring upfront cash outlays through customer prepayments, customer-provided hardware, and vendor financing.",
-   "why": "It matters because Oracle serves as a major financial bellwether for the entire AI infrastructure boom amid ongoing investor concerns over sustainability and capital expenditure.",
-   "mode": "ai",
-   "topics": [
-    "Business"
-   ]
-  },
-  {
-   "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-   "url": "https://huggingface.co/blog/phonon-small",
-   "source": "Hugging Face",
-   "official": true,
-   "published": "2026-12-15T00:00:00+00:00",
-   "what": "Gradium open-sourced three smaller English Text-to-Speech models under the Phonon lineup, scaling down to an 11.5 MB download.",
-   "how": "Gradium uses a causal transformer backbone with a SentencePiece tokenizer, a flow-matching head, and a distilled 2.7M-parameter codec decoder derived from a larger teacher model.",
-   "why": "It matters because the models enable on-device, serverless speech synthesis small enough for microcontrollers and browsers while matching or exceeding the accuracy and naturalness of larger models.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Research"
-   ]
-  },
-  {
-   "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
-   "url": "https://huggingface.co/blog/diffusersjs",
-   "source": "Hugging Face",
-   "official": true,
-   "published": "2026-12-15T00:00:00+00:00",
-   "what": "Hugging Face released Diffusers.js, a JavaScript library that runs state-of-the-art diffusion models locally in the browser.",
-   "how": "It works by utilizing optimized WebGPU kernels on the Hub and implementing models directly in JavaScript to run checkpoint files on local GPUs without a server or API key.",
-   "why": "It matters because it allows users to generate, edit, and upscale images, short videos, and music locally and privately directly in their browsers.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Image & Video"
-   ]
-  },
-  {
-   "title": "Kodiak launches daily driverless freight runs in Texas",
-   "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
-   "source": "The Verge",
-   "official": false,
-   "published": "2026-12-14T22:00:00+00:00",
-   "what": "Kodiak AI launched daily driverless freight operations for Ikea between Dallas and Houston, removing human safety drivers from long-haul semitrucks on public highways.",
-   "how": "The company relied on internal benchmarks, its Autonomy Readiness Measure hitting 100 percent, and workflow adaptations from deploying 37 driverless trucks on private roads in the Permian Basin.",
-   "why": "Kodiak aims to close the gap with better-capitalized rivals in the autonomous trucking race while establishing a continuous operation as the basis for the company's future.",
-   "mode": "ai",
-   "topics": [
-    "Security"
-   ]
-  },
-  {
-   "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-   "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
-   "source": "Hugging Face",
-   "official": true,
-   "published": "2026-12-14T21:49:44+00:00",
-   "what": "IBM Research announced Programmatic Inference (ProgInf), a training and inference recipe designed to fix checkable requirements that language models miss.",
-   "how": "ProgInf works using a Program Generator trained with a lightweight LoRA adapter to write request-specific Python programs, and an Executor that answers model calls using the Granite base model.",
-   "why": "IBM Research says ProgInf raises average instruction-following benchmark scores and matches the performance of larger base models while helping applications reliably check and repair outputs.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Research"
-   ]
-  },
-  {
-   "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-   "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-14T20:41:52+00:00",
-   "what": "Perplexity closed a new funding round at a $35 billion valuation with substantial backing from Nvidia.",
-   "how": "Not stated in the source.",
-   "why": "The funding highlights continued money flowing into enterprise agents and serves as welcome news for the company following skepticism in the AI browser market.",
-   "mode": "ai",
-   "topics": [
-    "Business"
-   ]
-  },
-  {
-   "title": "OpenAI and NORAD bring more holiday magic to \u201cNORAD Tracks Santa\u201d",
-   "url": "https://openai.com/index/norad-tracks-santa-2026",
-   "source": "OpenAI",
-   "official": true,
-   "published": "2026-12-14T20:00:00+00:00",
-   "what": "Not stated in the source.",
-   "how": "Families can use ChatGPT for activities like designing an elf outfit, customizing a dream toy, or creating a holiday bedtime story.",
-   "why": "OpenAI says the activities offer simple and playful ways for parents and families to get creative together and continue a tradition that brings generations together.",
-   "mode": "ai",
-   "topics": []
-  },
-  {
-   "title": "OpenAI\u2019s Skydive offers high-speed voice-controlled computer use",
-   "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-14T19:38:11+00:00",
-   "what": "OpenAI announced Skydive, a new desktop ChatGPT app feature that allows users to control computers via high-speed voice commands.",
-   "how": "The feature combines voice interactions and AI computer use at low latency using a capable model like Astra, infrastructure investment, and a two-stage real-time safety probe stack.",
-   "why": "OpenAI says the feature works 17x faster than its existing Voice offering and enables powerful computer use cases, including accessible computing for individuals with hand pain or muscular dystrophy.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Research",
-    "Security"
-   ]
-  },
-  {
-   "title": "Apple says Siri Recap and Live Rewind won\u2019t ship with its latest software update",
-   "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-14T19:32:28+00:00",
-   "what": "Apple announced that audio intelligence tools Siri Recap and Live Rewind will not ship with its latest 27.3 software update and are being delayed.",
-   "how": "Apple kept the features in developer and public betas while continuing to refine them and address community feedback.",
-   "why": "Apple delayed the release to ensure the features receive proper polish and to address feedback before a global rollout.",
-   "mode": "ai",
-   "topics": []
-  },
-  {
-   "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-   "source": "The Verge",
-   "official": false,
-   "published": "2026-12-14T19:00:00+00:00",
-   "what": "Not stated in the source.",
-   "how": "It uses the GPT-6.1 Terra model to process live video feeds of the screen and direct voice input, running tasks at up to 17 times the speed of previous capabilities.",
-   "why": "It matters because OpenAI says it can complete tasks in a fraction of the time a human takes, achieving benchmark task completion in about two minutes compared to 11 minutes previously.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Image & Video",
-    "Research"
-   ]
-  },
-  {
-   "title": "Apple\u2019s iOS 27.3 update expands Siri AI",
-   "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-   "source": "The Verge",
-   "official": false,
-   "published": "2026-12-14T18:32:19+00:00",
-   "what": "Not stated in the source.",
-   "how": "Siri AI can now perform direct actions across Apple apps like Messages, Mail, Music, Photos, and Calendar.",
-   "why": "It matters because users can now ask Siri to actively manage calendar events, create playlists, schedule messages, and organize files and browser tabs rather than just answering basic voice commands.",
-   "mode": "ai",
-   "topics": []
-  },
-  {
-   "title": "The AI clone economy",
-   "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-   "source": "MIT Technology Review",
-   "official": false,
-   "published": "2026-12-14T18:07:49+00:00",
-   "what": "Not stated in the source.",
-   "how": "The startup interviews professionals to learn how they think and prescribe, building an AI clone that pharmaceutical companies can interview more affordably.",
-   "why": "It matters because startups are building a wave of AI clones to simulate real people's preferences and behaviors, though studies show they can sometimes be matched by basic demographic data.",
-   "mode": "ai",
-   "topics": [
-    "Business"
-   ]
-  },
-  {
-   "title": "Is insurance the answer?",
-   "url": "https://openai.com/index/is-insurance-the-answer",
-   "source": "OpenAI",
-   "official": true,
-   "published": "2026-12-14T18:00:00+00:00",
-   "what": "Dean Ball published an analysis examining insurance as a potential governance mechanism and regulatory framework for frontier AI development.",
-   "how": "It works by having insurers price risk and select independent technical assessment bodies for industry actors, providing a market-driven alternative to purely advisory or rigid top-down government regulations.",
-   "why": "It matters because it creates a middle ground that incentivizes safety without overly throttling innovation, backed by the severe financial consequences insurers face if they underwrite harmful outcomes.",
-   "mode": "ai",
-   "topics": [
-    "Regulation",
-    "Security"
-   ]
-  },
-  {
-   "title": "Meet Skydive",
-   "url": "https://openai.com/index/meet-skydive",
-   "source": "OpenAI",
-   "official": true,
-   "published": "2026-12-14T18:00:00+00:00",
-   "what": "Not stated in the source.",
-   "how": "It is powered by the GPT-6 model family and GPT-6.1 Terra, using a continuous live video feed of the desktop and direct audio streaming instead of screenshots.",
-   "why": "It matters because it allows users to control their computer using voice or text at speeds over 10 times faster than previous ChatGPT computer use capabilities.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Image & Video",
-    "Research"
    ]
   }
  ]
