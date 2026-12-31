@@ -1,22 +1,46 @@
 {
- "updated": "2026-12-31T11:03:08.461832+00:00",
+ "updated": "2026-12-31T15:19:17.453819+00:00",
  "sources": {
-  "MIT Technology Review": "ok",
+  "TechCrunch": "ok",
   "The Verge": "ok",
   "Hugging Face": "ok",
-  "TechCrunch": "ok",
+  "Google DeepMind": "failed: ParseError",
   "OpenAI": "ok",
-  "Google AI": "ok",
-  "Google DeepMind": "ok"
+  "MIT Technology Review": "ok",
+  "Google AI": "ok"
  },
  "gemini_usage": {
   "calls": 1,
-  "prompt_tokens": 1993,
-  "candidates_tokens": 143,
-  "total_tokens": 2136,
+  "prompt_tokens": 2931,
+  "candidates_tokens": 209,
+  "total_tokens": 3140,
   "estimated_cost_usd": null
  },
  "items": [
+  {
+   "title": "2026: a year in art on The Verge",
+   "url": "https://www.theverge.com/tech/1063368/art-2026-best",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-31T13:00:00+00:00",
+   "what": "Not stated in the source.",
+   "how": "Not stated in the source.",
+   "why": "Not stated in the source.",
+   "mode": "ai",
+   "topics": []
+  },
+  {
+   "title": "2026\u2019s biggest power play",
+   "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-31T12:00:00+00:00",
+   "what": "Meta's AI data center project in rural Louisiana expanded from a $27 billion project into a $50 billion project, with local utility Entergy planning to build 10 new gas plants to meet its massive electricity demands.",
+   "how": "Generative AI is driving the construction of massive data centers across the US, prompting tech companies to secure power through renewable projects, nuclear energy, fossil fuels, and on-site generation.",
+   "why": "It matters because tech companies are becoming major power brokers and energy producers, shifting the nation's energy systems and deepening America's reliance on fossil fuels while facing financial risks similar to traditional energy companies.",
+   "mode": "ai",
+   "topics": []
+  },
   {
    "title": "How to get the AI pop-ups in your Google Docs to go away",
    "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
@@ -2057,34 +2081,6 @@
    "why": "It makes it easier than ever to stay informed on the go with real-time market data and instant insights.",
    "mode": "ai",
    "topics": []
-  },
-  {
-   "title": "What artists taught us about creative tools in 2026",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-   "source": "Google AI",
-   "official": true,
-   "published": "2026-12-17T14:00:00+00:00",
-   "what": "Google discussed lessons learned from working with artists, filmmakers, musicians, and designers over the past year to build generative tools.",
-   "how": "Google collaborated directly with creators on film sets, studios, and museum galleries, using tools like Google Flow, Lyria 4, Veo, Gemini, and custom models fine-tuned on hand-painted art.",
-   "why": "These collaborations helped shape tool updates that give creators precise creative control while protecting artist rights and honoring lived experience.",
-   "mode": "ai",
-   "topics": [
-    "Models"
-   ]
-  },
-  {
-   "title": "Who\u2019s responsible for what an AI agent does with your money? No one\u2019s sure",
-   "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-   "source": "The Verge",
-   "official": false,
-   "published": "2026-12-17T13:30:00+00:00",
-   "what": "Financial institutions and retailers have updated their policies to state that customers are responsible for the actions and transactions carried out by AI agents.",
-   "how": "Banks like Citibank, Bank of America, JPMorgan Chase, and PNC Bank, along with retailers like Walmart, are adding specific terms to customer agreements explicitly placing the liability on users.",
-   "why": "It matters because the law is currently unsettled regarding agentic transactions, leaving no clear precedent for who bears responsibility when AI agents make errors, unauthorized purchases, or experience data leaks.",
-   "mode": "ai",
-   "topics": [
-    "Regulation"
-   ]
   }
  ]
 }
