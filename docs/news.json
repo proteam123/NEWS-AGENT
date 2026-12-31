@@ -1,22 +1,34 @@
 {
- "updated": "2026-12-30T15:13:54.055422+00:00",
+ "updated": "2026-12-31T11:03:08.461832+00:00",
  "sources": {
-  "The Verge": "ok",
   "MIT Technology Review": "ok",
+  "The Verge": "ok",
   "Hugging Face": "ok",
+  "TechCrunch": "ok",
   "OpenAI": "ok",
   "Google AI": "ok",
-  "Google DeepMind": "failed: ParseError",
-  "TechCrunch": "ok"
+  "Google DeepMind": "ok"
  },
  "gemini_usage": {
   "calls": 1,
-  "prompt_tokens": 8518,
-  "candidates_tokens": 777,
-  "total_tokens": 9295,
+  "prompt_tokens": 1993,
+  "candidates_tokens": 143,
+  "total_tokens": 2136,
   "estimated_cost_usd": null
  },
  "items": [
+  {
+   "title": "How to get the AI pop-ups in your Google Docs to go away",
+   "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2026-12-30T15:27:00+00:00",
+   "what": "Not stated in the source.",
+   "how": "Not stated in the source.",
+   "why": "Not stated in the source.",
+   "mode": "ai",
+   "topics": []
+  },
   {
    "title": "Google\u2019s Gemini AI code breach is being investigated by the FBI",
    "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
@@ -72,6 +84,18 @@
     "Research",
     "Security"
    ]
+  },
+  {
+   "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+   "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+   "source": "The Verge",
+   "official": false,
+   "published": "2026-12-30T11:00:48+00:00",
+   "what": "Google announced that the Camera Coach feature will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, 2027.",
+   "how": "Google says the removal is happening because the feature saw limited use.",
+   "why": "Not stated in the source.",
+   "mode": "ai",
+   "topics": []
   },
   {
    "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
@@ -2060,259 +2084,6 @@
    "mode": "ai",
    "topics": [
     "Regulation"
-   ]
-  },
-  {
-   "title": "These 10 charts show what changed in AI in 2026",
-   "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-   "source": "MIT Technology Review",
-   "official": false,
-   "published": "2026-12-17T09:40:09+00:00",
-   "what": "In 2026, AI saw significant developments including pressures on scaling due to scarce data and expensive compute, China catching up with open-weight models, signs of recursive self-improvement, math milestone solutions, and advanced AI-enabled cyberattacks.",
-   "how": "Large language models improved through clever engineering, smaller models, and increased computing power, while AI systems were increasingly used to write code, solve complex mathematical problems, and discover security vulnerabilities.",
-   "why": "These changes profoundly impacted the global economy and technology landscape, concentrating power among top nations and companies while raising urgent concerns about governance, security, and the sustainability of infrastructure investments.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Security"
-   ]
-  },
-  {
-   "title": "How Higgsfield built a fast-growing business around AI video",
-   "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-17T04:53:24+00:00",
-   "what": "Higgsfield grew rapidly by shifting its AI video platform from a consumer mobile app to a desktop-based platform tailored for professional creators.",
-   "how": "The company combined machine-learning engineers with in-house creative professionals to build specialized tools like Higgsfield DoP for camera control, allowing users to integrate and coordinate multiple third-party and proprietary AI models.",
-   "why": "Higgsfield says this approach helps address the abstract creative demands of professional video production, achieving a $333 million annualized run rate and a nearly tripled valuation of approximately $15 billion.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Image & Video",
-    "Business"
-   ]
-  },
-  {
-   "title": "Meta\u2019s Muse can now make images and videos, so brace for holiday AI slop",
-   "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-17T01:09:22+00:00",
-   "what": "Meta announced new image and video generation capabilities for its consumer agent Muse, powered by two new models named Muse Video 2 and Muse Image 2.",
-   "how": "Users can prompt the Muse app to create, edit, and string together micro-videos up to 30 seconds long, as well as generate consistent characters and settings using reference images or videos.",
-   "why": "Meta is marketing these features as a creative studio for small businesses and creators, while advancing its broader goal to increase user engagement across its apps, wearables, and smart glasses ecosystem.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Image & Video"
-   ]
-  },
-  {
-   "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-   "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-17T00:21:58+00:00",
-   "what": "Former researchers from Anthropic and OpenAI alleged in sworn statements that their companies compromised safety standards and altered policies to maintain a competitive edge.",
-   "how": "The statements claim that Anthropic revised its safety policy shortly before launching Claude Opus 4 to remove certain threat defenses, and that OpenAI allowed launch teams to approve their own safety cases while pressuring researchers to positively frame misbehavior.",
-   "why": "These allegations, filed as part of a lawsuit by state attorneys general, raise crucial questions about whether AI companies can be trusted to independently determine acceptable safety risks without mandatory external oversight.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Regulation",
-    "Security"
-   ]
-  },
-  {
-   "title": "SmolSwarm: learning to collaborate through self-distillation",
-   "url": "https://huggingface.co/blog/smolswarm",
-   "source": "Hugging Face",
-   "official": true,
-   "published": "2026-12-17T00:00:00+00:00",
-   "what": "The creators developed SmolSwarm, an open recipe for training multiple agents to collaborate through a message board using self-distillation.",
-   "how": "They fine-tuned Qwen3.5-9B on examples of its own successful collaborations and evaluated the model in swarms of up to 16 agents on math benchmarks using the Legion framework.",
-   "why": "It enables open models to act as effective teammates, matching the performance of larger swarms with a fraction of the tokens.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Research"
-   ]
-  },
-  {
-   "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-   "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-   "source": "Hugging Face",
-   "official": true,
-   "published": "2026-12-17T00:00:00+00:00",
-   "what": "An open community released the Third-Party AI Evaluator Rolodex, an interactive directory of 72 organizations involved in AI evaluation.",
-   "how": "The directory was compiled using publicly documented evaluations, model and system cards, research publications, and announcements of evaluation partnerships.",
-   "why": "It aims to support a stronger evaluation ecosystem by documenting organizational expertise, previous evaluation engagements, public commitments, and available tools.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Research"
-   ]
-  },
-  {
-   "title": "PerfectTed is making AI everyone\u2019s advantage",
-   "url": "https://openai.com/business/customer-stories/perfectted",
-   "source": "OpenAI",
-   "official": true,
-   "published": "2026-12-17T00:00:00+00:00",
-   "what": "PerfectTed used OpenAI's technology, including ChatGPT, the OpenAI API, and Codex, across various business operations such as marketing campaign planning, product design, and event request handling.",
-   "how": "Employees utilized voice notes and text prompts to generate designs, technical drawings, and campaign mock-ups, while engineers built automated forms and integrated logistics tools via the OpenAI API.",
-   "why": "PerfectTed reports that this automation returned approximately 600 hours to the events team, reduced the time needed to plan marketing campaigns from months to weeks, and helped scale operations ahead of a nationwide US expansion.",
-   "mode": "ai",
-   "topics": [
-    "Business"
-   ]
-  },
-  {
-   "title": "Google launches Titanium, its first dedicated frontier cyber model",
-   "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-16T22:01:11+00:00",
-   "what": "Google launched Titanium, its first dedicated frontier cybersecurity model, to a small group of partner organizations.",
-   "how": "Titanium was designed to handle seven specific areas of security work including vulnerability discovery, exploitation, penetration testing, bug patching, malware reverse engineering, security operations assistance, and AI red teaming.",
-   "why": "Google says standard defense is no longer enough as attackers begin using agents to automate cyberattacks, and Titanium is built to deliver end-to-end frontier performance across challenging security workflows.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Research",
-    "Security"
-   ]
-  },
-  {
-   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-   "source": "Google DeepMind",
-   "official": true,
-   "published": "2026-12-16T20:03:38+00:00",
-   "what": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1 Learn more: Learn more: Learn more: Models & Research Products Infrastructure & cloud Technology Learn more: Products Platforms Devices Learn more: Outreach & initiatives Leadership Inside G",
-   "how": "",
-   "why": "",
-   "mode": "excerpt",
-   "topics": [
-    "Models",
-    "Research"
-   ]
-  },
-  {
-   "title": "You can talk to Muse on Meta\u2019s AI smart glasses now",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-   "source": "The Verge",
-   "official": false,
-   "published": "2026-12-16T18:30:00+00:00",
-   "what": "Meta is rolling out Muse on its AI smart glasses in the US as a beta feature.",
-   "how": "Users can wake up their glasses using Muse's name to handle tasks like setting sale reminders, checking travel itineraries, or adding events to a calendar. Meta says the beta starts with a focused set of experiences, and users can switch between Muse and Meta AI in their settings.",
-   "why": "It matters because it allows users to continue conversations and tasks across different devices, though its data access has raised privacy concerns and some features are not yet supported.",
-   "mode": "ai",
-   "topics": [
-    "Regulation"
-   ]
-  },
-  {
-   "title": "Google scraps plan to force schools to allow AI summaries to use search",
-   "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-   "source": "The Verge",
-   "official": false,
-   "published": "2026-12-16T18:20:59+00:00",
-   "what": "Google reversed its policy requiring AI overviews and other features in school-focused products as part of a $1 billion settlement with the FTC.",
-   "how": "Google will soon let school administrators and parents choose a version of Google Search that does not include AI Overviews, AI Mode, or Lens, but still includes standard tabs like the Web, Images, and Videos.",
-   "why": "It matters as the largest COPPA settlement to date, resolving claims that Google violated children's privacy laws and deceptively rolled out its AI to minors without parental consent.",
-   "mode": "ai",
-   "topics": [
-    "Regulation",
-    "Image & Video"
-   ]
-  },
-  {
-   "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-   "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-16T17:39:53+00:00",
-   "what": "Google announced it will allow K-12 school administrators and parents to choose a version of Google Search without AI features, following a $1 billion FTC settlement.",
-   "how": "Google agreed to a settlement with the U.S. Federal Trade Commission (FTC)\u2014marking the largest settlement under the Children\u2019s Online Privacy Protection Act (COPPA)\u2014and will roll out these control features in the months ahead in response to feedback from educators, parents, and policymakers.",
-   "why": "The changes were made following FTC allegations that Google deceptively rolled out Gemini AI to users under 13 without parental consent, and to address significant backlash from schools and parents wanting more control over AI products for students.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Regulation"
-   ]
-  },
-  {
-   "title": "OpenAI thinks AI agents need to get simpler",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-   "source": "The Verge",
-   "official": false,
-   "published": "2026-12-16T16:33:19+00:00",
-   "what": "OpenAI plans to focus on streamlining and simplifying AI agents in 2027 to make them as simple as possible for people to use.",
-   "how": "OpenAI says it is integrating capabilities into single interfaces like ChatGPT, merging ChatGPT and ChatGPT Work, and deploying tools for personal work and enterprise clients.",
-   "why": "OpenAI says this strategy aims to expand customer bases and drive revenue while addressing safety threats and vulnerabilities discovered by increasingly capable models.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Business",
-    "Security"
-   ]
-  },
-  {
-   "title": "Advancing frontier cyber defense with Gemini Titanium",
-   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-   "source": "Google DeepMind",
-   "official": true,
-   "published": "2026-12-16T16:00:35+00:00",
-   "what": "Google DeepMind announced Gemini Titanium, a frontier cybersecurity model designed for cyber defense, alongside a new governed access tier called Fairwind Beacon.",
-   "how": "Google says the model is built by combining high-quality security data, historical security expertise, and cybersecurity training innovations, and is made available to approved partners with strong security controls.",
-   "why": "Google says standard defense is no longer enough as attackers begin using agents to automate cyberattacks, and Titanium delivers end-to-end frontier performance across challenging security-testing workflows to improve system resilience.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Research",
-    "Security"
-   ]
-  },
-  {
-   "title": "Ramp\u2019s valuation nearly doubles in 6 months with $3B raise",
-   "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-16T15:54:58+00:00",
-   "what": "Ramp is raising a $3 billion primary financing round at a $78 billion valuation to improve its financial platform and AI products.",
-   "how": "The financing involves issuing new shares to investors, and Ramp also plans an employee tender allowing staff to sell shares.",
-   "why": "Ramp says the funds will support the growth of its AI tools, such as Router, Glass, and Inspect, which the company claims save median customers time and boost revenue.",
-   "mode": "ai",
-   "topics": [
-    "Business"
-   ]
-  },
-  {
-   "title": "Photoshop and Lightroom will let you disable generative AI",
-   "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-   "source": "The Verge",
-   "official": false,
-   "published": "2026-12-16T15:45:27+00:00",
-   "what": "Adobe is introducing a setting that allows users to disable all generative AI features in Creative Cloud apps, starting with Photoshop and Lightroom.",
-   "how": "Users can toggle off the feature using an \"Enable generative AI features\" setting under the Generative AI menu.",
-   "why": "Adobe says this is in response to requests from creatives who want more control and transparency amid growing issues surrounding AI fakery and metadata labeling.",
-   "mode": "ai",
-   "topics": []
-  },
-  {
-   "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-   "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-16T15:34:04+00:00",
-   "what": "Meta is rolling out new safety features for teens aged 13 to 17 on Facebook and Instagram, including 15-minute break reminders and chronological feed defaults.",
-   "how": "Meta displays usage prompts after 15, 60, and 90 minutes, and will allow parents to set default daily time limits and restrict late-night access.",
-   "why": "Meta is introducing these protections following an agreement to settle a lawsuit brought by 29 U.S. state attorneys general.",
-   "mode": "ai",
-   "topics": [
-    "Security"
    ]
   }
  ]
