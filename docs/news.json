@@ -1,22 +1,72 @@
 {
- "updated": "2027-01-01T15:51:15.119389+00:00",
+ "updated": "2027-01-02T10:28:17.439832+00:00",
  "sources": {
+  "MIT Technology Review": "ok",
   "TechCrunch": "ok",
   "The Verge": "ok",
-  "OpenAI": "ok",
   "Hugging Face": "ok",
+  "OpenAI": "ok",
   "Google AI": "ok",
-  "MIT Technology Review": "ok",
   "Google DeepMind": "ok"
  },
  "gemini_usage": {
   "calls": 1,
-  "prompt_tokens": 3016,
-  "candidates_tokens": 278,
-  "total_tokens": 3294,
+  "prompt_tokens": 4291,
+  "candidates_tokens": 412,
+  "total_tokens": 4703,
   "estimated_cost_usd": null
  },
  "items": [
+  {
+   "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+   "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+   "source": "The Verge",
+   "official": false,
+   "published": "2027-01-01T21:08:31+00:00",
+   "what": "Plaud announced a data breach after a hacker accessed certain customer recordings, transcriptions, and AI summaries.",
+   "how": "Not stated in the source.",
+   "why": "It matters because a hacker now potentially has complete recordings, transcriptions, and AI summaries of private conversations belonging to a subset of Plaud's customers.",
+   "mode": "ai",
+   "topics": []
+  },
+  {
+   "title": "Google raises Pixel 11 prices by up to $350",
+   "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+   "source": "The Verge",
+   "official": false,
+   "published": "2027-01-01T18:03:32+00:00",
+   "what": "Google raised prices across its Pixel 11 lineup by up to $350.",
+   "how": "Not stated in the source.",
+   "why": "It matters because AI demands are putting a strain on the memory and storage markets, and it makes Google's Pixel 11 devices even more expensive compared to previous generations.",
+   "mode": "ai",
+   "topics": []
+  },
+  {
+   "title": "How to regain control of your feed if you\u2019re sticking with social media",
+   "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+   "source": "TechCrunch",
+   "official": false,
+   "published": "2027-01-01T18:00:00+00:00",
+   "what": "Social media platforms like Threads, Instagram, TikTok, and Bluesky introduced new AI-powered tools that let users personalize and control their recommendation algorithms.",
+   "how": "Through features like setting private keyword preferences, adjusting sliders for specific topics, or selecting custom feeds built by independent developers.",
+   "why": "It matters because it shifts power away from traditional recommendation algorithms, allowing users to tailor feeds to their interests while boosting engagement for social media companies.",
+   "mode": "ai",
+   "topics": []
+  },
+  {
+   "title": "Anthropic says it \u2018unintentionally\u2019 sent chat and location data to a third party",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+   "source": "The Verge",
+   "official": false,
+   "published": "2027-01-01T16:56:47+00:00",
+   "what": "Anthropic admitted it unintentionally sent Claude chat titles and location data to the third-party fraud prevention platform Sift for more than two years.",
+   "how": "The data was shared through Claude's web and desktop apps, as well as the mobile app when given location access.",
+   "why": "It matters because sensitive user information, including chat titles that can quote prompts word-for-word and location data, was improperly exposed to an outside platform.",
+   "mode": "ai",
+   "topics": [
+    "Models"
+   ]
+  },
   {
    "title": "Meet the new tech laws of 2027",
    "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
@@ -1610,106 +1660,6 @@
    "why": "Not stated in the source.",
    "mode": "ai",
    "topics": []
-  },
-  {
-   "title": "a16z star Martin Casado on why we shouldn\u2019t fear an AI security apocalypse",
-   "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-18T23:43:27+00:00",
-   "what": "Andreessen Horowitz investor Martin Casado stated that cybersecurity is a very low risk in the era of AI.",
-   "how": "Not stated in the source.",
-   "why": "Casado argues that while anyone can be the world's best hacker with AI, anyone can also be the world's best defender, making the industry well-prepared to handle threats through patching vulnerabilities.",
-   "mode": "ai",
-   "topics": [
-    "Security"
-   ]
-  },
-  {
-   "title": "ChatGPT\u2019s Skydive voice control is now on Windows",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-   "source": "The Verge",
-   "official": false,
-   "published": "2026-12-18T23:04:08+00:00",
-   "what": "OpenAI announced that its Skydive voice control tool for computers is now available on the ChatGPT desktop app for Windows and temporarily accessible to more affordable ChatGPT plans.",
-   "how": "Skydive allows users to control computer tasks using their voice by granting the application permission to record audio and capture screen contents.",
-   "why": "OpenAI has touted the speed of the feature, and testers have described it as quick and effective.",
-   "mode": "ai",
-   "topics": []
-  },
-  {
-   "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-   "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-   "source": "The Verge",
-   "official": false,
-   "published": "2026-12-18T22:37:33+00:00",
-   "what": "The FTC and DOJ issued a policy statement declaring that 'reverse acquihires' must go through antitrust review.",
-   "how": "The agencies state that tech companies cannot skip antitrust scrutiny when acquiring both talent and technology from competitors by failing to report transactions as required by the HSR Act.",
-   "why": "Failing to report these deals could result in legal action against the merging parties because such transactions involve both people and technology.",
-   "mode": "ai",
-   "topics": [
-    "Regulation"
-   ]
-  },
-  {
-   "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-   "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-18T22:19:44+00:00",
-   "what": "The Electronic Frontier Foundation (EFF) called on Google to let all users turn off AI in Search and launched a browser extension named Just the Links that removes AI overviews.",
-   "how": "The browser extension blocks AI summaries entirely across various browsers and devices without collecting or sharing user data.",
-   "why": "The EFF views Google's AI integration as self-preferencing from a monopolist that locks customers into its ecosystem and prevents users from visiting linked websites.",
-   "mode": "ai",
-   "topics": []
-  },
-  {
-   "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-   "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-18T20:48:26+00:00",
-   "what": "Two analyst reports initiated coverage of Anthropic with overweight ratings, projecting massive annual revenue by 2031, while safety researchers, lawmakers, and state attorneys general push for limits on AI acceleration.",
-   "how": "Wall Street projections rely on a self-reinforcing cycle where Anthropic monetizes its models and reinvests in compute power to maintain frontier AI leadership, while Anthropic has voluntarily delayed pre-training and experimented with waiting periods.",
-   "why": "Wall Street rewards the speed at which Anthropic develops increasingly powerful models, whereas safety experts warn that rapid capability progress and recursive self-improvement could lead to a loss of human control.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Business",
-    "Security"
-   ]
-  },
-  {
-   "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-   "source": "Google AI",
-   "official": true,
-   "published": "2026-12-18T16:00:00+00:00",
-   "what": "Google highlighted its 2026 research milestones across Gemini models, custom hardware, and scientific tools during its year-in-review.",
-   "how": "Google states it rapidly iterated on foundation models, designed specialized Tensor Processing Units (TPUs) for training and inference, and applied AI to advance scientific discovery.",
-   "why": "Google says these advances help accelerate medical discoveries, improve disaster alerts, bring safer tools to everyday workflows, and address problems once considered impossible to solve.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Research",
-    "Health"
-   ]
-  },
-  {
-   "title": "OpenAI adds live video chat to ChatGPT",
-   "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-   "source": "TechCrunch",
-   "official": false,
-   "published": "2026-12-18T16:00:00+00:00",
-   "what": "OpenAI launched a new version of its full-duplex model, GPT-Live-1.2, which introduces live video chat and screen sharing capabilities to ChatGPT.",
-   "how": "Users can show ChatGPT their surroundings through their phone camera or share their phone screen to receive answers based on what the model sees.",
-   "why": "The company stated this is useful for tasks like translating a menu, understanding appliance parts, or assembling furniture.",
-   "mode": "ai",
-   "topics": [
-    "Models",
-    "Image & Video",
-    "Research"
-   ]
   }
  ]
 }
